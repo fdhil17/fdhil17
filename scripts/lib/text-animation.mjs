@@ -1,3 +1,4 @@
+import { footerCycle, footerGameOver } from './footer-timeline.mjs';
 import { bitmapRun, escapeXml, glyphDefs, glyphId, measure, unescapeXml } from './bitmap-font.mjs';
 
 export const noise = '01X#%$@!?/[]<>';
@@ -30,7 +31,7 @@ export function animateTypography(input,{name='arcade',footer=false,numeric=fals
     if(!chars.some(alpha))return original;
     const i=sequence++;
     const id='bm-'+i;
-    const [period,start,duration]=timing??[18+(base%670)/100+(i%5)*.31,.18+(i%7)*.21,mode==='localized'?.32:1.08+(i%4)*.14];
+    const [period,start,duration]=timing??[11+(base%650)/100+(i%5)*.23,.18+(i%7)*.21,mode==='localized'?.32:chars.length>19?.68:.38+(i%4)*.09];
     const fraction=time=>+(100*time/period).toFixed(5);
     const begin=fraction(start),end=fraction(start+duration);
     styles.push('.'+id+'-real{animation:'+id+'-real '+period+'s step-end infinite}',
@@ -60,7 +61,7 @@ export function animateTypography(input,{name='arcade',footer=false,numeric=fals
     const title=slots.map(s=>s.char).join('');
     const gameOver=footer&&title==='GAMEOVER';
     const isChase=footer&&body.includes('chase-glyph');
-    const timing=gameOver?[19,16.18,.78]:isChase?[19,1.03,1.36]:footer?[19,.95,.85]:undefined;
+    const timing=gameOver?[footerCycle,footerGameOver+.03,.56]:isChase?[footerCycle,1.62,.74]:footer?[footerCycle,.95,.62]:undefined;
     const draw=row=>'<g transform="'+escapeXml(existing)+'" fill="'+escapeXml(attribute(attrs,'fill')??'#E4E4E7')+'">'+
       row.map((c,i)=>{
         if(!c)return '';
@@ -90,7 +91,7 @@ export function animateTypography(input,{name='arcade',footer=false,numeric=fals
       return '<g'+(fill?' fill="'+escapeXml(fill)+'"':'')+'>'+bitmapRun(line,options)+'</g>';
     };
     const stable='<g'+rowAttrs+' aria-label="'+escapeXml(text)+'">'+draw([...text])+'</g>';
-    if((name==='stats'||name==='languages')&&/^[\d,.%]+$/.test(text))return stable;
+    if((name==='stats'||name==='languages')&&(/^[\d,.%]+$/.test(text)||text==='N/A'))return stable;
     if(/decode-text/.test(attrs))return stable;
     const mode=name==='about'?(sequence%4===1?'localized':'typing'):name.startsWith('project')&&text.length>26?'localized':
       sequence%3===0?'reverse':'sequential';

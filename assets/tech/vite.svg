@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-labelledby="title description"><title id="title">Vite</title><desc id="description">Vite</desc><defs></defs>
+  <style>
+    .signal-sweep { animation: signal-sweep 14.803199999999999s linear -5.28s infinite; }
+    .signal-slice { animation: signal-gate 20.56s step-end -5.28s infinite; }
+    .signal-copy { animation: signal-shift 20.56s step-end -5.28s infinite; }
+    @keyframes signal-gate { 0%,75%,76.7%,100% { opacity:0 } 75.1%,76.55% { opacity:1 } }
+    @keyframes signal-shift {
+      0%,75%,76.7%,100% { transform:translate(0,0); }
+      75.1% { transform:translate(7px,-1px); }
+      75.7% { transform:translate(-5px,1px); }
+      76.1% { transform:translate(3px,0); }
+    }
+    @keyframes signal-sweep {
+      0%,50% { transform:translateY(0); opacity:0; }
+      56%,83% { opacity:.52; }
+      94%,100% { transform:translateY(72px); opacity:0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation:none!important; }
+      .signal-slice, .signal-sweep { display:none; }
+    }
+  </style>
+  <defs><linearGradient id="fdhil-crt-sweep" x2="0" y2="1"><stop stop-color="#A3FF12" stop-opacity="0"/><stop offset=".52" stop-color="#A3FF12" stop-opacity=".045"/><stop offset="1" stop-color="#A3FF12" stop-opacity="0"/></linearGradient><clipPath id="fdhil-crt-screen"><rect x="0" y="0" width="48" height="48"/></clipPath><clipPath id="fdhil-crt-bands"><rect x="0" y="15" width="48" height="2"/><rect x="0" y="28" width="48" height="2"/><rect x="0" y="36" width="48" height="2"/></clipPath></defs>
+  <g id="fdhil-crt-image"><style>.tech-logo{animation:tech-reveal .32s ease-out backwards}@keyframes tech-reveal{from{opacity:.65}to{opacity:1}}@media(prefers-reduced-motion:reduce){.tech-logo{animation:none}}</style><g class="tech-logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none" version="1.1" x="5" y="5" width="38" height="38">
+
+        <g transform="translate(0, 0)">
+          <svg width="256" height="256" viewBox="0 0 256 256" fill="none">
+<rect width="256" height="256" rx="60" fill="#242938" />
+<path d="M227.088 57.6016L133.256 225.389C131.318 228.854 126.341 228.874 124.375 225.427L28.6823 57.6177C26.54 53.861 29.7524 49.3105 34.0096 50.0715L127.942 66.8613C128.541 66.9684 129.155 66.9674 129.754 66.8582L221.722 50.0955C225.965 49.3222 229.192 53.8374 227.088 57.6016Z" fill="url(#mod-15-paint0_linear_307_179)" />
+<path d="M172.687 28.0492L103.249 41.6554C102.107 41.879 101.262 42.8462 101.194 44.007L96.9221 116.148C96.8216 117.847 98.3821 119.166 100.04 118.783L119.373 114.322C121.182 113.905 122.816 115.498 122.445 117.317L116.701 145.443C116.314 147.336 118.092 148.954 119.94 148.393L131.881 144.765C133.732 144.203 135.511 145.826 135.119 147.721L125.991 191.9C125.42 194.664 129.096 196.171 130.629 193.801L131.653 192.219L188.235 79.2992C189.183 77.4085 187.549 75.2526 185.472 75.6534L165.573 79.494C163.703 79.8545 162.112 78.113 162.639 76.2834L175.628 31.2582C176.156 29.4255 174.559 27.6825 172.687 28.0492Z" fill="url(#mod-15-paint1_linear_307_179)" />
+<defs>
+<linearGradient id="mod-15-paint0_linear_307_179" x1="26.3459" y1="44.075" x2="143.127" y2="202.673" gradientUnits="userSpaceOnUse">
+<stop stop-color="#41D1FF" />
+<stop offset="1" stop-color="#BD34FE" />
+</linearGradient>
+<linearGradient id="mod-15-paint1_linear_307_179" x1="122.551" y1="31.7433" x2="143.676" y2="176.66" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FFEA83" />
+<stop offset="0.0833333" stop-color="#FFDD35" />
+<stop offset="1" stop-color="#FFA800" />
+</linearGradient>
+</defs>
+</svg>
+
+        </g>
+
+  </svg></g>  </g>
+  <g clip-path="url(#fdhil-crt-screen)" aria-hidden="true"><rect class="signal-sweep" x="0" y="-24" width="48" height="24" opacity="0" fill="url(#fdhil-crt-sweep)"/></g>
+  <g class="signal-slice" clip-path="url(#fdhil-crt-bands)" opacity="0" aria-hidden="true" pointer-events="none">
+    <use href="#fdhil-crt-image" x="-3" opacity=".46"/>
+    <use class="signal-copy" href="#fdhil-crt-image"/>
+    <g fill="#A3FF12" opacity=".16"><rect x="0" y="15" width="48" height="1"/><rect x="0" y="28" width="48" height="1"/><rect x="0" y="36" width="48" height="1"/></g>
+    <rect x="4" y="15" width="2" height="1" fill="#E4E4E7" opacity=".64"/><rect x="13" y="29" width="3" height="1" fill="#A3FF12" opacity=".64"/><rect x="21" y="36" width="4" height="1" fill="#E4E4E7" opacity=".64"/><rect x="30" y="16" width="5" height="1" fill="#A3FF12" opacity=".64"/><rect x="38" y="28" width="6" height="1" fill="#E4E4E7" opacity=".64"/><rect x="47" y="37" width="2" height="1" fill="#A3FF12" opacity=".64"/><rect x="7" y="15" width="3" height="1" fill="#E4E4E7" opacity=".64"/><rect x="15" y="29" width="4" height="1" fill="#A3FF12" opacity=".64"/><rect x="24" y="36" width="5" height="1" fill="#E4E4E7" opacity=".64"/>
+  </g>
+<style>
+.lcd-particle { animation:lcd-drift var(--drift) ease-in-out var(--phase) infinite; }
+@keyframes lcd-drift {
+  0%,100% { transform:translate(0,0); opacity:.16; }
+  50% { transform:translate(var(--dx),var(--dy)); opacity:.67; }
+}
+@media (prefers-reduced-motion: reduce) { .lcd-particle { animation:none; } }</style><g aria-hidden="true" pointer-events="none"><rect data-particle="0" class="lcd-particle" x="3.86" y="5.05" width="2.02" height="2.02" fill="#A3FF12" opacity="0" stroke="#37421f" stroke-width=".55" style="--dx:0px;--dy:-1.35px;--drift:11.34s;--phase:-2.68s"/><rect data-particle="1" class="lcd-particle" x="44.77" y="18.59" width="1.88" height="1.88" fill="#E4E4E7" opacity="0" stroke="#37421f" stroke-width=".55" style="--dx:0px;--dy:-1.26px;--drift:6.32s;--phase:-0.40s"/><rect data-particle="2" class="lcd-particle" x="33.92" y="3.61" width="1.30" height="1.30" fill="#8A8A8A" opacity="0" stroke="#37421f" stroke-width=".55" style="--dx:2.08px;--dy:0px;--drift:10.97s;--phase:-5.88s"/></g></svg>

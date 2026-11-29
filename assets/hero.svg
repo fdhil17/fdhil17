@@ -23,21 +23,21 @@
 
     @keyframes resolve { from { visibility:hidden; } to { visibility:visible; } }
     @keyframes resolve-output { from, to { visibility:hidden; } }
-    @keyframes identity-cycle { 0% { visibility:hidden; } 11.22222%,100% { visibility:visible; } }
-    @keyframes decode-0 { 0% { visibility:hidden; } 1.11111% { visibility:visible; } 2.05556%,100% { visibility:hidden; } }
-    @keyframes decode-1 { 0% { visibility:hidden; } 2.05556% { visibility:visible; } 3.05556%,100% { visibility:hidden; } }
-    @keyframes decode-2 { 0% { visibility:hidden; } 3.05556% { visibility:visible; } 4.16667%,100% { visibility:hidden; } }
-    @keyframes decode-3 { 0% { visibility:hidden; } 4.16667% { visibility:visible; } 5.38889%,100% { visibility:hidden; } }
-    @keyframes decode-4 { 0% { visibility:hidden; } 5.38889% { visibility:visible; } 6.72222%,100% { visibility:hidden; } }
-    @keyframes decode-5 { 0% { visibility:hidden; } 6.72222% { visibility:visible; } 8.16667%,100% { visibility:hidden; } }
-    @keyframes decode-6 { 0% { visibility:hidden; } 8.16667% { visibility:visible; } 9.72222%,100% { visibility:hidden; } }
-    @keyframes decode-7 { 0% { visibility:hidden; } 9.72222% { visibility:visible; } 11.22222%,100% { visibility:hidden; } }
+    @keyframes identity-cycle { 0% { visibility:hidden; } 8.47667%,100% { visibility:visible; } }
+    @keyframes decode-0 { 0% { visibility:hidden; } 4.53333% { visibility:visible; } 4.90167%,100% { visibility:hidden; } }
+    @keyframes decode-1 { 0% { visibility:hidden; } 4.90167% { visibility:visible; } 5.29167%,100% { visibility:hidden; } }
+    @keyframes decode-2 { 0% { visibility:hidden; } 5.29167% { visibility:visible; } 5.72500%,100% { visibility:hidden; } }
+    @keyframes decode-3 { 0% { visibility:hidden; } 5.72500% { visibility:visible; } 6.20167%,100% { visibility:hidden; } }
+    @keyframes decode-4 { 0% { visibility:hidden; } 6.20167% { visibility:visible; } 6.72167%,100% { visibility:hidden; } }
+    @keyframes decode-5 { 0% { visibility:hidden; } 6.72167% { visibility:visible; } 7.28500%,100% { visibility:hidden; } }
+    @keyframes decode-6 { 0% { visibility:hidden; } 7.28500% { visibility:visible; } 7.89167%,100% { visibility:hidden; } }
+    @keyframes decode-7 { 0% { visibility:hidden; } 7.89167% { visibility:visible; } 8.47667%,100% { visibility:hidden; } }
     @keyframes blink { 0%, 64% { opacity:1; } 65%, 100% { opacity:.3; } }
     @keyframes drift { 0%, 100% { transform:translateY(0); } 50% { transform:translateY(-5px) scaleY(.96); } }
     @keyframes glance { 0%, 57%, 76% { transform:translateX(0); } 58% { transform:translateX(-3px); } 68% { transform:translateX(3px); } }
     @keyframes sweep { from { opacity:1; transform:translateY(-42px); } to { opacity:1; transform:translateY(346px); } }
     @keyframes flicker { 0%, 100% { opacity:.015; } 36% { opacity:.027; } 68% { opacity:.009; } }
-    
+
     @keyframes type-0 {
       0%, 0.000000% { transform:translateX(0); animation-timing-function:steps(30, end); }
       10.000000%, 100% { transform:translateX(450px); }
@@ -179,6 +179,29 @@
       <rect class="type motion" style="animation-name:type-2" x="-383" y="277" width="465" height="35"/>
     </clipPath>
   </defs>
+  <style>
+    .signal-sweep { animation: signal-sweep 11.282399999999999s linear -0.32s infinite; }
+    .signal-slice { animation: signal-gate 15.67s step-end -0.32s infinite; }
+    .signal-copy { animation: signal-shift 15.67s step-end -0.32s infinite; }
+    @keyframes signal-gate { 0%,75%,76.7%,100% { opacity:0 } 75.1%,76.55% { opacity:1 } }
+    @keyframes signal-shift {
+      0%,75%,76.7%,100% { transform:translate(0,0); }
+      75.1% { transform:translate(7px,-1px); }
+      75.7% { transform:translate(-5px,1px); }
+      76.1% { transform:translate(3px,0); }
+    }
+    @keyframes signal-sweep {
+      0%,50% { transform:translateY(0); opacity:0; }
+      56%,83% { opacity:.52; }
+      94%,100% { transform:translateY(404px); opacity:0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation:none!important; }
+      .signal-slice, .signal-sweep { display:none; }
+    }
+  </style>
+  <defs><linearGradient id="fdhil-crt-sweep" x2="0" y2="1"><stop stop-color="#A3FF12" stop-opacity="0"/><stop offset=".52" stop-color="#A3FF12" stop-opacity=".045"/><stop offset="1" stop-color="#A3FF12" stop-opacity="0"/></linearGradient><clipPath id="fdhil-crt-screen"><rect x="11" y="11" width="938" height="358"/></clipPath><clipPath id="fdhil-crt-bands"><rect x="11" y="118" width="938" height="10"/><rect x="11" y="224" width="938" height="10"/><rect x="11" y="289" width="938" height="10"/></clipPath></defs>
+  <g id="fdhil-crt-image">
 <defs><path id="bitmap-91" d=" M2.4 0h2.4v3h-2.4z M4.8 0h2.4v3h-2.4z M7.2 0h2.4v3h-2.4z   M2.4 3h2.4v3h-2.4z     M2.4 6h2.4v3h-2.4z     M2.4 9h2.4v3h-2.4z     M2.4 12h2.4v3h-2.4z     M2.4 15h2.4v3h-2.4z     M2.4 18h2.4v3h-2.4z M4.8 18h2.4v3h-2.4z M7.2 18h2.4v3h-2.4z "/>
 <path id="bitmap-49" d="M12 0h6v6h-6z M6 6h12v6h-12z M12 12h6v6h-6z M12 18h6v6h-6z M12 24h6v6h-6z M12 30h6v6h-6z M6 36h18v6h-18z" transform="scale(.4 .5)"/>
 <path id="bitmap-48" d="M6 0h18v6h-18z M0 6h6v6h-6z M24 6h6v6h-6z M0 12h6v6h-6z M18 12h12v6h-12z M0 18h6v6h-6z M12 18h6v6h-6z M24 18h6v6h-6z M0 24h12v6h-12z M24 24h6v6h-6z M0 30h6v6h-6z M24 30h6v6h-6z M6 36h18v6h-18z" transform="scale(.4 .5)"/>
@@ -193,141 +216,119 @@
 <path id="bitmap-37" d="M0 0h12v6h-12z M24 0h6v6h-6z M0 6h12v6h-12z M24 6h6v6h-6z M18 12h6v6h-6z M12 18h6v6h-6z M6 24h6v6h-6z M0 30h6v6h-6z M18 30h12v6h-12z M0 36h6v6h-6z M18 36h12v6h-12z" transform="scale(.4 .5)"/>
 <path id="bitmap-47" d="M9.6 0h2.4v3h-2.4z M9.6 3h2.4v3h-2.4z M7.2 6h2.4v3h-2.4z M4.8 9h2.4v3h-2.4z M2.4 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M0 18h2.4v3h-2.4z"/>
 <path id="bitmap-35" d="M6 0h6v6h-6z M18 0h6v6h-6z M6 6h6v6h-6z M18 6h6v6h-6z M0 12h30v6h-30z M6 18h6v6h-6z M18 18h6v6h-6z M0 24h30v6h-30z M6 30h6v6h-6z M18 30h6v6h-6z M6 36h6v6h-6z M18 36h6v6h-6z" transform="scale(.4 .5)"/></defs>
-<style id="bitmap-decoder">.bm-0-real{animation:bm-0-real 18.87s step-end infinite}
-@keyframes bm-0-real{0%{visibility:visible}0.9539%{visibility:hidden}6.67727%,100%{visibility:visible}}
-.bm-0-f0{animation:bm-0-f0 18.87s step-end infinite}
-@keyframes bm-0-f0{0%{visibility:hidden}0.9539%{visibility:visible}2.38474%,100%{visibility:hidden}}
-.bm-0-f1{animation:bm-0-f1 18.87s step-end infinite}
-@keyframes bm-0-f1{0%{visibility:hidden}2.38474%{visibility:visible}3.81558%,100%{visibility:hidden}}
-.bm-0-f2{animation:bm-0-f2 18.87s step-end infinite}
-@keyframes bm-0-f2{0%{visibility:hidden}3.81558%{visibility:visible}5.24642%,100%{visibility:hidden}}
-.bm-0-f3{animation:bm-0-f3 18.87s step-end infinite}
-@keyframes bm-0-f3{0%{visibility:hidden}5.24642%{visibility:visible}6.67727%,100%{visibility:hidden}}
-.bm-1-real{animation:bm-1-real 19.18s step-end infinite}
-@keyframes bm-1-real{0%{visibility:visible}2.03337%{visibility:hidden}8.39416%,100%{visibility:visible}}
-.bm-1-f0{animation:bm-1-f0 19.18s step-end infinite}
-@keyframes bm-1-f0{0%{visibility:hidden}2.03337%{visibility:visible}3.62357%,100%{visibility:hidden}}
-.bm-1-f1{animation:bm-1-f1 19.18s step-end infinite}
-@keyframes bm-1-f1{0%{visibility:hidden}3.62357%{visibility:visible}5.21376%,100%{visibility:hidden}}
-.bm-1-f2{animation:bm-1-f2 19.18s step-end infinite}
-@keyframes bm-1-f2{0%{visibility:hidden}5.21376%{visibility:visible}6.80396%,100%{visibility:hidden}}
-.bm-1-f3{animation:bm-1-f3 19.18s step-end infinite}
-@keyframes bm-1-f3{0%{visibility:hidden}6.80396%{visibility:visible}8.39416%,100%{visibility:hidden}}
-.bm-2-real{animation:bm-2-real 19.490000000000002s step-end infinite}
-@keyframes bm-2-real{0%{visibility:visible}3.0785%{visibility:hidden}10.05644%,100%{visibility:visible}}
-.bm-2-f0{animation:bm-2-f0 19.490000000000002s step-end infinite}
-@keyframes bm-2-f0{0%{visibility:hidden}3.0785%{visibility:visible}4.82299%,100%{visibility:hidden}}
-.bm-2-f1{animation:bm-2-f1 19.490000000000002s step-end infinite}
-@keyframes bm-2-f1{0%{visibility:hidden}4.82299%{visibility:visible}6.56747%,100%{visibility:hidden}}
-.bm-2-f2{animation:bm-2-f2 19.490000000000002s step-end infinite}
-@keyframes bm-2-f2{0%{visibility:hidden}6.56747%{visibility:visible}8.31195%,100%{visibility:hidden}}
-.bm-2-f3{animation:bm-2-f3 19.490000000000002s step-end infinite}
-@keyframes bm-2-f3{0%{visibility:hidden}8.31195%{visibility:visible}10.05644%,100%{visibility:hidden}}
-.bm-3-real{animation:bm-3-real 19.8s step-end infinite}
-@keyframes bm-3-real{0%{visibility:visible}4.09091%{visibility:hidden}11.66667%,100%{visibility:visible}}
-.bm-3-f0{animation:bm-3-f0 19.8s step-end infinite}
-@keyframes bm-3-f0{0%{visibility:hidden}4.09091%{visibility:visible}5.98485%,100%{visibility:hidden}}
-.bm-3-f1{animation:bm-3-f1 19.8s step-end infinite}
-@keyframes bm-3-f1{0%{visibility:hidden}5.98485%{visibility:visible}7.87879%,100%{visibility:hidden}}
-.bm-3-f2{animation:bm-3-f2 19.8s step-end infinite}
-@keyframes bm-3-f2{0%{visibility:hidden}7.87879%{visibility:visible}9.77273%,100%{visibility:hidden}}
-.bm-3-f3{animation:bm-3-f3 19.8s step-end infinite}
-@keyframes bm-3-f3{0%{visibility:hidden}9.77273%{visibility:visible}11.66667%,100%{visibility:hidden}}
-.bm-4-real{animation:bm-4-real 20.11s step-end infinite}
-@keyframes bm-4-real{0%{visibility:visible}5.0721%{visibility:hidden}10.44257%,100%{visibility:visible}}
-.bm-4-f0{animation:bm-4-f0 20.11s step-end infinite}
-@keyframes bm-4-f0{0%{visibility:hidden}5.0721%{visibility:visible}6.41472%,100%{visibility:hidden}}
-.bm-4-f1{animation:bm-4-f1 20.11s step-end infinite}
-@keyframes bm-4-f1{0%{visibility:hidden}6.41472%{visibility:visible}7.75733%,100%{visibility:hidden}}
-.bm-4-f2{animation:bm-4-f2 20.11s step-end infinite}
-@keyframes bm-4-f2{0%{visibility:hidden}7.75733%{visibility:visible}9.09995%,100%{visibility:hidden}}
-.bm-4-f3{animation:bm-4-f3 20.11s step-end infinite}
-@keyframes bm-4-f3{0%{visibility:hidden}9.09995%{visibility:visible}10.44257%,100%{visibility:hidden}}
-.bm-5-real{animation:bm-5-real 18.87s step-end infinite}
-@keyframes bm-5-real{0%{visibility:visible}6.51828%{visibility:hidden}12.98357%,100%{visibility:visible}}
-.bm-5-f0{animation:bm-5-f0 18.87s step-end infinite}
-@keyframes bm-5-f0{0%{visibility:hidden}6.51828%{visibility:visible}8.13461%,100%{visibility:hidden}}
-.bm-5-f1{animation:bm-5-f1 18.87s step-end infinite}
-@keyframes bm-5-f1{0%{visibility:hidden}8.13461%{visibility:visible}9.75093%,100%{visibility:hidden}}
-.bm-5-f2{animation:bm-5-f2 18.87s step-end infinite}
-@keyframes bm-5-f2{0%{visibility:hidden}9.75093%{visibility:visible}11.36725%,100%{visibility:hidden}}
-.bm-5-f3{animation:bm-5-f3 18.87s step-end infinite}
-@keyframes bm-5-f3{0%{visibility:hidden}11.36725%{visibility:visible}12.98357%,100%{visibility:hidden}}
-.bm-6-real{animation:bm-6-real 19.18s step-end infinite}
-@keyframes bm-6-real{0%{visibility:visible}7.50782%{visibility:hidden}14.59854%,100%{visibility:visible}}
-.bm-6-f0{animation:bm-6-f0 19.18s step-end infinite}
-@keyframes bm-6-f0{0%{visibility:hidden}7.50782%{visibility:visible}9.2805%,100%{visibility:hidden}}
-.bm-6-f1{animation:bm-6-f1 19.18s step-end infinite}
-@keyframes bm-6-f1{0%{visibility:hidden}9.2805%{visibility:visible}11.05318%,100%{visibility:hidden}}
-.bm-6-f2{animation:bm-6-f2 19.18s step-end infinite}
-@keyframes bm-6-f2{0%{visibility:hidden}11.05318%{visibility:visible}12.82586%,100%{visibility:hidden}}
-.bm-6-f3{animation:bm-6-f3 19.18s step-end infinite}
-@keyframes bm-6-f3{0%{visibility:hidden}12.82586%{visibility:visible}14.59854%,100%{visibility:hidden}}
-.bm-7-real{animation:bm-7-real 19.490000000000002s step-end infinite}
-@keyframes bm-7-real{0%{visibility:visible}0.92355%{visibility:hidden}8.61981%,100%{visibility:visible}}
-.bm-7-f0{animation:bm-7-f0 19.490000000000002s step-end infinite}
-@keyframes bm-7-f0{0%{visibility:hidden}0.92355%{visibility:visible}2.84761%,100%{visibility:hidden}}
-.bm-7-f1{animation:bm-7-f1 19.490000000000002s step-end infinite}
-@keyframes bm-7-f1{0%{visibility:hidden}2.84761%{visibility:visible}4.77168%,100%{visibility:hidden}}
-.bm-7-f2{animation:bm-7-f2 19.490000000000002s step-end infinite}
-@keyframes bm-7-f2{0%{visibility:hidden}4.77168%{visibility:visible}6.69574%,100%{visibility:hidden}}
-.bm-7-f3{animation:bm-7-f3 19.490000000000002s step-end infinite}
-@keyframes bm-7-f3{0%{visibility:hidden}6.69574%{visibility:visible}8.61981%,100%{visibility:hidden}}
-.bm-8-real{animation:bm-8-real 19.8s step-end infinite}
-@keyframes bm-8-real{0%{visibility:visible}1.9697%{visibility:hidden}7.42424%,100%{visibility:visible}}
-.bm-8-f0{animation:bm-8-f0 19.8s step-end infinite}
-@keyframes bm-8-f0{0%{visibility:hidden}1.9697%{visibility:visible}3.33333%,100%{visibility:hidden}}
-.bm-8-f1{animation:bm-8-f1 19.8s step-end infinite}
-@keyframes bm-8-f1{0%{visibility:hidden}3.33333%{visibility:visible}4.69697%,100%{visibility:hidden}}
-.bm-8-f2{animation:bm-8-f2 19.8s step-end infinite}
-@keyframes bm-8-f2{0%{visibility:hidden}4.69697%{visibility:visible}6.06061%,100%{visibility:hidden}}
-.bm-8-f3{animation:bm-8-f3 19.8s step-end infinite}
-@keyframes bm-8-f3{0%{visibility:hidden}6.06061%{visibility:visible}7.42424%,100%{visibility:hidden}}
-.bm-9-real{animation:bm-9-real 20.11s step-end infinite}
-@keyframes bm-9-real{0%{visibility:visible}2.98359%{visibility:hidden}9.05022%,100%{visibility:visible}}
-.bm-9-f0{animation:bm-9-f0 20.11s step-end infinite}
-@keyframes bm-9-f0{0%{visibility:hidden}2.98359%{visibility:visible}4.50025%,100%{visibility:hidden}}
-.bm-9-f1{animation:bm-9-f1 20.11s step-end infinite}
-@keyframes bm-9-f1{0%{visibility:hidden}4.50025%{visibility:visible}6.01691%,100%{visibility:hidden}}
-.bm-9-f2{animation:bm-9-f2 20.11s step-end infinite}
-@keyframes bm-9-f2{0%{visibility:hidden}6.01691%{visibility:visible}7.53357%,100%{visibility:hidden}}
-.bm-9-f3{animation:bm-9-f3 20.11s step-end infinite}
-@keyframes bm-9-f3{0%{visibility:hidden}7.53357%{visibility:visible}9.05022%,100%{visibility:hidden}}
-.bm-10-real{animation:bm-10-real 18.87s step-end infinite}
-@keyframes bm-10-real{0%{visibility:visible}4.29253%{visibility:hidden}11.49974%,100%{visibility:visible}}
-.bm-10-f0{animation:bm-10-f0 18.87s step-end infinite}
-@keyframes bm-10-f0{0%{visibility:hidden}4.29253%{visibility:visible}6.09433%,100%{visibility:hidden}}
-.bm-10-f1{animation:bm-10-f1 18.87s step-end infinite}
-@keyframes bm-10-f1{0%{visibility:hidden}6.09433%{visibility:visible}7.89613%,100%{visibility:hidden}}
-.bm-10-f2{animation:bm-10-f2 18.87s step-end infinite}
-@keyframes bm-10-f2{0%{visibility:hidden}7.89613%{visibility:visible}9.69793%,100%{visibility:hidden}}
-.bm-10-f3{animation:bm-10-f3 18.87s step-end infinite}
-@keyframes bm-10-f3{0%{visibility:hidden}9.69793%{visibility:visible}11.49974%,100%{visibility:hidden}}
+<style id="bitmap-decoder">.bm-0-real{animation:bm-0-real 12.27s step-end infinite}
+@keyframes bm-0-real{0%{visibility:visible}1.46700%{visibility:hidden}6.19398%,100%{visibility:visible}}
+.bm-0-f0{animation:bm-0-f0 12.27s step-end infinite}
+@keyframes bm-0-f0{0%{visibility:hidden}1.46700%{visibility:visible}2.64874%,100%{visibility:hidden}}
+.bm-0-f1{animation:bm-0-f1 12.27s step-end infinite}
+@keyframes bm-0-f1{0%{visibility:hidden}2.64874%{visibility:visible}3.83048%,100%{visibility:hidden}}
+.bm-0-f2{animation:bm-0-f2 12.27s step-end infinite}
+@keyframes bm-0-f2{0%{visibility:hidden}3.83048%{visibility:visible}5.01223%,100%{visibility:hidden}}
+.bm-0-f3{animation:bm-0-f3 12.27s step-end infinite}
+@keyframes bm-0-f3{0%{visibility:hidden}5.01223%{visibility:visible}6.19398%,100%{visibility:hidden}}
+.bm-1-real{animation:bm-1-real 12.79s step-end infinite}
+@keyframes bm-1-real{0%{visibility:visible}3.04926%{visibility:hidden}7.58405%,100%{visibility:visible}}
+.bm-1-f0{animation:bm-1-f0 12.79s step-end infinite}
+@keyframes bm-1-f0{0%{visibility:hidden}3.04926%{visibility:visible}4.18296%,100%{visibility:hidden}}
+.bm-1-f1{animation:bm-1-f1 12.79s step-end infinite}
+@keyframes bm-1-f1{0%{visibility:hidden}4.18296%{visibility:visible}5.31665%,100%{visibility:hidden}}
+.bm-1-f2{animation:bm-1-f2 12.79s step-end infinite}
+@keyframes bm-1-f2{0%{visibility:hidden}5.31665%{visibility:visible}6.45035%,100%{visibility:hidden}}
+.bm-1-f3{animation:bm-1-f3 12.79s step-end infinite}
+@keyframes bm-1-f3{0%{visibility:hidden}6.45035%{visibility:visible}7.58405%,100%{visibility:hidden}}
+.bm-2-real{animation:bm-2-real 13.31s step-end infinite}
+@keyframes bm-2-real{0%{visibility:visible}4.50789%{visibility:hidden}8.86551%,100%{visibility:visible}}
+.bm-2-f0{animation:bm-2-f0 13.31s step-end infinite}
+@keyframes bm-2-f0{0%{visibility:hidden}4.50789%{visibility:visible}5.59730%,100%{visibility:hidden}}
+.bm-2-f1{animation:bm-2-f1 13.31s step-end infinite}
+@keyframes bm-2-f1{0%{visibility:hidden}5.59730%{visibility:visible}6.68670%,100%{visibility:hidden}}
+.bm-2-f2{animation:bm-2-f2 13.31s step-end infinite}
+@keyframes bm-2-f2{0%{visibility:hidden}6.68670%{visibility:visible}7.77610%,100%{visibility:hidden}}
+.bm-2-f3{animation:bm-2-f3 13.31s step-end infinite}
+@keyframes bm-2-f3{0%{visibility:hidden}7.77610%{visibility:visible}8.86551%,100%{visibility:hidden}}
+.bm-3-real{animation:bm-3-real 13.2s step-end infinite}
+@keyframes bm-3-real{0%{visibility:visible}6.13637%{visibility:hidden}10.53031%,100%{visibility:visible}}
+.bm-3-f0{animation:bm-3-f0 13.2s step-end infinite}
+@keyframes bm-3-f0{0%{visibility:hidden}6.13637%{visibility:visible}7.23485%,100%{visibility:hidden}}
+.bm-3-f1{animation:bm-3-f1 13.2s step-end infinite}
+@keyframes bm-3-f1{0%{visibility:hidden}7.23485%{visibility:visible}8.33334%,100%{visibility:hidden}}
+.bm-3-f2{animation:bm-3-f2 13.2s step-end infinite}
+@keyframes bm-3-f2{0%{visibility:hidden}8.33334%{visibility:visible}9.43182%,100%{visibility:hidden}}
+.bm-3-f3{animation:bm-3-f3 13.2s step-end infinite}
+@keyframes bm-3-f3{0%{visibility:hidden}9.43182%{visibility:visible}10.53031%,100%{visibility:hidden}}
+.bm-4-real{animation:bm-4-real 13.72s step-end infinite}
+@keyframes bm-4-real{0%{visibility:visible}7.43440%{visibility:hidden}11.66181%,100%{visibility:visible}}
+.bm-4-f0{animation:bm-4-f0 13.72s step-end infinite}
+@keyframes bm-4-f0{0%{visibility:hidden}7.43440%{visibility:visible}8.49125%,100%{visibility:hidden}}
+.bm-4-f1{animation:bm-4-f1 13.72s step-end infinite}
+@keyframes bm-4-f1{0%{visibility:hidden}8.49125%{visibility:visible}9.54810%,100%{visibility:hidden}}
+.bm-4-f2{animation:bm-4-f2 13.72s step-end infinite}
+@keyframes bm-4-f2{0%{visibility:hidden}9.54810%{visibility:visible}10.60495%,100%{visibility:hidden}}
+.bm-4-f3{animation:bm-4-f3 13.72s step-end infinite}
+@keyframes bm-4-f3{0%{visibility:hidden}10.60495%{visibility:visible}11.66181%,100%{visibility:hidden}}
+.bm-5-real{animation:bm-5-real 12.69s step-end infinite}
+@keyframes bm-5-real{0%{visibility:visible}9.69267%{visibility:hidden}14.26320%,100%{visibility:visible}}
+.bm-5-f0{animation:bm-5-f0 12.69s step-end infinite}
+@keyframes bm-5-f0{0%{visibility:hidden}9.69267%{visibility:visible}10.83530%,100%{visibility:hidden}}
+.bm-5-f1{animation:bm-5-f1 12.69s step-end infinite}
+@keyframes bm-5-f1{0%{visibility:hidden}10.83530%{visibility:visible}11.97793%,100%{visibility:hidden}}
+.bm-5-f2{animation:bm-5-f2 12.69s step-end infinite}
+@keyframes bm-5-f2{0%{visibility:hidden}11.97793%{visibility:visible}13.12057%,100%{visibility:hidden}}
+.bm-5-f3{animation:bm-5-f3 12.69s step-end infinite}
+@keyframes bm-5-f3{0%{visibility:hidden}13.12057%{visibility:visible}14.26320%,100%{visibility:hidden}}
+.bm-6-real{animation:bm-6-real 12.58s step-end infinite}
+@keyframes bm-6-real{0%{visibility:visible}11.44674%{visibility:hidden}16.05723%,100%{visibility:visible}}
+.bm-6-f0{animation:bm-6-f0 12.58s step-end infinite}
+@keyframes bm-6-f0{0%{visibility:hidden}11.44674%{visibility:visible}12.59936%,100%{visibility:hidden}}
+.bm-6-f1{animation:bm-6-f1 12.58s step-end infinite}
+@keyframes bm-6-f1{0%{visibility:hidden}12.59936%{visibility:visible}13.75199%,100%{visibility:hidden}}
+.bm-6-f2{animation:bm-6-f2 12.58s step-end infinite}
+@keyframes bm-6-f2{0%{visibility:hidden}13.75199%{visibility:visible}14.90461%,100%{visibility:hidden}}
+.bm-6-f3{animation:bm-6-f3 12.58s step-end infinite}
+@keyframes bm-6-f3{0%{visibility:hidden}14.90461%{visibility:visible}16.05723%,100%{visibility:hidden}}
+.bm-7-real{animation:bm-7-real 13.1s step-end infinite}
+@keyframes bm-7-real{0%{visibility:visible}1.37405%{visibility:hidden}5.80153%,100%{visibility:visible}}
+.bm-7-f0{animation:bm-7-f0 13.1s step-end infinite}
+@keyframes bm-7-f0{0%{visibility:hidden}1.37405%{visibility:visible}2.48091%,100%{visibility:hidden}}
+.bm-7-f1{animation:bm-7-f1 13.1s step-end infinite}
+@keyframes bm-7-f1{0%{visibility:hidden}2.48091%{visibility:visible}3.58779%,100%{visibility:hidden}}
+.bm-7-f2{animation:bm-7-f2 13.1s step-end infinite}
+@keyframes bm-7-f2{0%{visibility:hidden}3.58779%{visibility:visible}4.69466%,100%{visibility:hidden}}
+.bm-7-f3{animation:bm-7-f3 13.1s step-end infinite}
+@keyframes bm-7-f3{0%{visibility:hidden}4.69466%{visibility:visible}5.80153%,100%{visibility:hidden}}
+.bm-8-real{animation:bm-8-real 13.62s step-end infinite}
+@keyframes bm-8-real{0%{visibility:visible}2.86344%{visibility:hidden}7.12188%,100%{visibility:visible}}
+.bm-8-f0{animation:bm-8-f0 13.62s step-end infinite}
+@keyframes bm-8-f0{0%{visibility:hidden}2.86344%{visibility:visible}3.92805%,100%{visibility:hidden}}
+.bm-8-f1{animation:bm-8-f1 13.62s step-end infinite}
+@keyframes bm-8-f1{0%{visibility:hidden}3.92805%{visibility:visible}4.99266%,100%{visibility:hidden}}
+.bm-8-f2{animation:bm-8-f2 13.62s step-end infinite}
+@keyframes bm-8-f2{0%{visibility:hidden}4.99266%{visibility:visible}6.05727%,100%{visibility:hidden}}
+.bm-8-f3{animation:bm-8-f3 13.62s step-end infinite}
+@keyframes bm-8-f3{0%{visibility:hidden}6.05727%{visibility:visible}7.12188%,100%{visibility:hidden}}
+.bm-9-real{animation:bm-9-real 13.51s step-end infinite}
+@keyframes bm-9-real{0%{visibility:visible}4.44115%{visibility:hidden}8.73427%,100%{visibility:visible}}
+.bm-9-f0{animation:bm-9-f0 13.51s step-end infinite}
+@keyframes bm-9-f0{0%{visibility:hidden}4.44115%{visibility:visible}5.51443%,100%{visibility:hidden}}
+.bm-9-f1{animation:bm-9-f1 13.51s step-end infinite}
+@keyframes bm-9-f1{0%{visibility:hidden}5.51443%{visibility:visible}6.58771%,100%{visibility:hidden}}
+.bm-9-f2{animation:bm-9-f2 13.51s step-end infinite}
+@keyframes bm-9-f2{0%{visibility:hidden}6.58771%{visibility:visible}7.66099%,100%{visibility:hidden}}
+.bm-9-f3{animation:bm-9-f3 13.51s step-end infinite}
+@keyframes bm-9-f3{0%{visibility:hidden}7.66099%{visibility:visible}8.73427%,100%{visibility:hidden}}
+.bm-10-real{animation:bm-10-real 12.48s step-end infinite}
+@keyframes bm-10-real{0%{visibility:visible}6.49039%{visibility:hidden}11.13783%,100%{visibility:visible}}
+.bm-10-f0{animation:bm-10-f0 12.48s step-end infinite}
+@keyframes bm-10-f0{0%{visibility:hidden}6.49039%{visibility:visible}7.65225%,100%{visibility:hidden}}
+.bm-10-f1{animation:bm-10-f1 12.48s step-end infinite}
+@keyframes bm-10-f1{0%{visibility:hidden}7.65225%{visibility:visible}8.81410%,100%{visibility:hidden}}
+.bm-10-f2{animation:bm-10-f2 12.48s step-end infinite}
+@keyframes bm-10-f2{0%{visibility:hidden}8.81410%{visibility:visible}9.97596%,100%{visibility:hidden}}
+.bm-10-f3{animation:bm-10-f3 12.48s step-end infinite}
+@keyframes bm-10-f3{0%{visibility:hidden}9.97596%{visibility:visible}11.13783%,100%{visibility:hidden}}
 @media (prefers-reduced-motion: reduce) { .bm-animate {animation:none!important} }</style>
 
-  <style>
-    .signal-sweep { animation: signal-sweep 12.959999999999999s linear -3.8s infinite; }
-    .signal-slice { animation: signal-gate 18s step-end -3.8s infinite; }
-    .signal-copy { animation: signal-shift 18s step-end -3.8s infinite; }
-    @keyframes signal-gate { 0%,75%,76.7%,100% { opacity:0 } 75.1%,76.55% { opacity:1 } }
-    @keyframes signal-shift {
-      0%,75%,76.7%,100% { transform:translate(0,0); }
-      75.1% { transform:translate(7px,-1px); }
-      75.7% { transform:translate(-5px,1px); }
-      76.1% { transform:translate(3px,0); }
-    }
-    @keyframes signal-sweep {
-      0%,50% { transform:translateY(0); opacity:0; }
-      56%,83% { opacity:.52; }
-      94%,100% { transform:translateY(404px); opacity:0; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      .signal-slice, .signal-copy, .signal-sweep { animation:none; }
-      .signal-slice, .signal-sweep { display:none; }
-    }
-  </style>
-  <defs><linearGradient id="fdhil-crt-sweep" x2="0" y2="1"><stop stop-color="#A3FF12" stop-opacity="0"/><stop offset=".52" stop-color="#A3FF12" stop-opacity=".045"/><stop offset="1" stop-color="#A3FF12" stop-opacity="0"/></linearGradient><clipPath id="fdhil-crt-screen"><rect x="11" y="11" width="938" height="358"/></clipPath><clipPath id="fdhil-crt-bands"><rect x="11" y="118" width="938" height="10"/><rect x="11" y="224" width="938" height="10"/><rect x="11" y="289" width="938" height="10"/></clipPath></defs>
-  <g id="fdhil-crt-image">
+
 
   <rect width="960" height="380" fill="#080808"/>
   <g fill="none" stroke="#2A2A2A">
@@ -340,19 +341,19 @@
 
   <g clip-path="url(#screen)" fill="#E4E4E7">
     <g class="dim" aria-label="FDHIL17">
-      <g data-decode="reverse" data-interval="18.87" data-duration="1.08"><g class="bm-0-real bm-animate"><g transform="translate(54 38)">
+      <g data-decode="reverse" data-interval="12.27" data-duration="0.58"><g class="bm-0-real bm-animate"><g transform="translate(54 38)">
         <use href="#terminal-70" x="0"/> <use href="#terminal-68" x="15"/> <use href="#terminal-72" x="30"/> <use href="#terminal-73" x="45"/>
         <use href="#terminal-76" x="60"/> <use href="#terminal-49" x="75"/> <use href="#terminal-55" x="90"/>
       </g></g><g class="bm-0-f0 bm-animate" visibility="hidden" aria-hidden="true"><g transform="translate(54 38)" fill="#E4E4E7"><use href="#bitmap-91" transform="translate(0 0)"/><use href="#bitmap-49" transform="translate(15 0)"/><use href="#bitmap-48" transform="translate(30 0)"/><use href="#bitmap-36" transform="translate(45 0)"/><use href="#bitmap-88" transform="translate(60 0)"/><use href="#bitmap-33" transform="translate(75 0)"/><use href="#bitmap-64" transform="translate(90 0)"/></g></g><g class="bm-0-f1 bm-animate" visibility="hidden" aria-hidden="true"><g transform="translate(54 38)" fill="#E4E4E7"><use href="#bitmap-49" transform="translate(0 0)"/><use href="#bitmap-64" transform="translate(15 0)"/><use href="#bitmap-36" transform="translate(30 0)"/><use href="#bitmap-91" transform="translate(45 0)"/><use href="#bitmap-33" transform="translate(60 0)"/><use href="#bitmap-60" transform="translate(75 0)"/><use href="#terminal-55" x="90"/></g></g><g class="bm-0-f2 bm-animate" visibility="hidden" aria-hidden="true"><g transform="translate(54 38)" fill="#E4E4E7"><use href="#bitmap-64" transform="translate(0 0)"/><use href="#bitmap-93" transform="translate(15 0)"/><use href="#bitmap-91" transform="translate(30 0)"/><use href="#bitmap-49" transform="translate(45 0)"/><use href="#terminal-76" x="60"/><use href="#terminal-49" x="75"/><use href="#terminal-55" x="90"/></g></g><g class="bm-0-f3 bm-animate" visibility="hidden" aria-hidden="true"><g transform="translate(54 38)" fill="#E4E4E7"><use href="#bitmap-93" transform="translate(0 0)"/><use href="#bitmap-88" transform="translate(15 0)"/><use href="#terminal-72" x="30"/><use href="#terminal-73" x="45"/><use href="#terminal-76" x="60"/><use href="#terminal-49" x="75"/><use href="#terminal-55" x="90"/></g></g></g>
     </g>
     <g class="dim" aria-label="PLAYER 1">
-      <g data-decode="sequential" data-interval="19.18" data-duration="1.2200000000000002"><g class="bm-1-real bm-animate"><g transform="translate(789 38)">
+      <g data-decode="sequential" data-interval="12.79" data-duration="0.58"><g class="bm-1-real bm-animate"><g transform="translate(789 38)">
         <use href="#terminal-80" x="0"/> <use href="#terminal-76" x="15"/> <use href="#terminal-65" x="30"/> <use href="#terminal-89" x="45"/>
         <use href="#terminal-69" x="60"/> <use href="#terminal-82" x="75"/> <use href="#terminal-49" x="105"/>
       </g></g><g class="bm-1-f0 bm-animate" visibility="hidden" aria-hidden="true"><g transform="translate(789 38)" fill="#E4E4E7"><use href="#bitmap-63" transform="translate(0 0)"/><use href="#bitmap-62" transform="translate(15 0)"/><use href="#bitmap-37" transform="translate(30 0)"/><use href="#bitmap-47" transform="translate(45 0)"/><use href="#bitmap-88" transform="translate(60 0)"/><use href="#bitmap-33" transform="translate(75 0)"/><use href="#bitmap-60" transform="translate(105 0)"/></g></g><g class="bm-1-f1 bm-animate" visibility="hidden" aria-hidden="true"><g transform="translate(789 38)" fill="#E4E4E7"><use href="#terminal-80" x="0"/><use href="#bitmap-37" transform="translate(15 0)"/><use href="#bitmap-47" transform="translate(30 0)"/><use href="#bitmap-48" transform="translate(45 0)"/><use href="#bitmap-33" transform="translate(60 0)"/><use href="#bitmap-60" transform="translate(75 0)"/><use href="#bitmap-35" transform="translate(105 0)"/></g></g><g class="bm-1-f2 bm-animate" visibility="hidden" aria-hidden="true"><g transform="translate(789 38)" fill="#E4E4E7"><use href="#terminal-80" x="0"/><use href="#terminal-76" x="15"/><use href="#terminal-65" x="30"/><use href="#bitmap-36" transform="translate(45 0)"/><use href="#bitmap-60" transform="translate(60 0)"/><use href="#bitmap-35" transform="translate(75 0)"/><use href="#bitmap-63" transform="translate(105 0)"/></g></g><g class="bm-1-f3 bm-animate" visibility="hidden" aria-hidden="true"><g transform="translate(789 38)" fill="#E4E4E7"><use href="#terminal-80" x="0"/><use href="#terminal-76" x="15"/><use href="#terminal-65" x="30"/><use href="#terminal-89" x="45"/><use href="#terminal-69" x="60"/><use href="#bitmap-63" transform="translate(75 0)"/><use href="#bitmap-62" transform="translate(105 0)"/></g></g></g>
     </g>
     <g class="accent" aria-label="fdhil17@arcade:~$">
-      <g data-decode="sequential" data-interval="19.490000000000002" data-duration="1.36"><g class="bm-2-real bm-animate"><g transform="translate(54 90)">
+      <g data-decode="sequential" data-interval="13.31" data-duration="0.58"><g class="bm-2-real bm-animate"><g transform="translate(54 90)">
         <use href="#terminal-102" x="0"/> <use href="#terminal-100" x="15"/> <use href="#terminal-104" x="30"/> <use href="#terminal-105" x="45"/>
         <use href="#terminal-108" x="60"/> <use href="#terminal-49" x="75"/> <use href="#terminal-55" x="90"/> <use href="#terminal-64" x="105"/>
         <use href="#terminal-97" x="120"/> <use href="#terminal-114" x="135"/> <use href="#terminal-99" x="150"/> <use href="#terminal-97" x="165"/>
@@ -361,7 +362,7 @@
       </g></g><g class="bm-2-f0 bm-animate" visibility="hidden" aria-hidden="true"><g transform="translate(54 90)" fill="#E4E4E7"><use href="#bitmap-88" transform="translate(0 0)"/><use href="#bitmap-33" transform="translate(15 0)"/><use href="#bitmap-60" transform="translate(30 0)"/><use href="#bitmap-35" transform="translate(45 0)"/><use href="#bitmap-91" transform="translate(60 0)"/><use href="#terminal-49" x="75"/><use href="#bitmap-64" transform="translate(90 0)"/><use href="#bitmap-93" transform="translate(105 0)"/><use href="#bitmap-37" transform="translate(120 0)"/><use href="#bitmap-47" transform="translate(135 0)"/><use href="#bitmap-36" transform="translate(150 0)"/><use href="#bitmap-48" transform="translate(165 0)"/><use href="#bitmap-47" transform="translate(180 0)"/><use href="#bitmap-37" transform="translate(195 0)"/><use href="#bitmap-62" transform="translate(210 0)"/><use href="#bitmap-63" transform="translate(225 0)"/><use href="#bitmap-35" transform="translate(240 0)"/></g></g><g class="bm-2-f1 bm-animate" visibility="hidden" aria-hidden="true"><g transform="translate(54 90)" fill="#E4E4E7"><use href="#terminal-102" x="0"/><use href="#terminal-100" x="15"/><use href="#terminal-104" x="30"/><use href="#terminal-105" x="45"/><use href="#bitmap-49" transform="translate(60 0)"/><use href="#bitmap-64" transform="translate(75 0)"/><use href="#bitmap-93" transform="translate(90 0)"/><use href="#bitmap-88" transform="translate(105 0)"/><use href="#bitmap-47" transform="translate(120 0)"/><use href="#bitmap-48" transform="translate(135 0)"/><use href="#bitmap-91" transform="translate(150 0)"/><use href="#bitmap-36" transform="translate(165 0)"/><use href="#bitmap-48" transform="translate(180 0)"/><use href="#bitmap-47" transform="translate(195 0)"/><use href="#bitmap-37" transform="translate(210 0)"/><use href="#bitmap-62" transform="translate(225 0)"/><use href="#bitmap-63" transform="translate(240 0)"/></g></g><g class="bm-2-f2 bm-animate" visibility="hidden" aria-hidden="true"><g transform="translate(54 90)" fill="#E4E4E7"><use href="#terminal-102" x="0"/><use href="#terminal-100" x="15"/><use href="#terminal-104" x="30"/><use href="#terminal-105" x="45"/><use href="#terminal-108" x="60"/><use href="#terminal-49" x="75"/><use href="#terminal-55" x="90"/><use href="#terminal-64" x="105"/><use href="#bitmap-48" transform="translate(120 0)"/><use href="#bitmap-36" transform="translate(135 0)"/><use href="#bitmap-49" transform="translate(150 0)"/><use href="#bitmap-91" transform="translate(165 0)"/><use href="#bitmap-36" transform="translate(180 0)"/><use href="#bitmap-48" transform="translate(195 0)"/><use href="#bitmap-47" transform="translate(210 0)"/><use href="#bitmap-37" transform="translate(225 0)"/><use href="#bitmap-62" transform="translate(240 0)"/></g></g><g class="bm-2-f3 bm-animate" visibility="hidden" aria-hidden="true"><g transform="translate(54 90)" fill="#E4E4E7"><use href="#terminal-102" x="0"/><use href="#terminal-100" x="15"/><use href="#terminal-104" x="30"/><use href="#terminal-105" x="45"/><use href="#terminal-108" x="60"/><use href="#terminal-49" x="75"/><use href="#terminal-55" x="90"/><use href="#terminal-64" x="105"/><use href="#terminal-97" x="120"/><use href="#terminal-114" x="135"/><use href="#terminal-99" x="150"/><use href="#terminal-97" x="165"/><use href="#bitmap-91" transform="translate(180 0)"/><use href="#bitmap-36" transform="translate(195 0)"/><use href="#bitmap-48" transform="translate(210 0)"/><use href="#bitmap-47" transform="translate(225 0)"/><use href="#bitmap-37" transform="translate(240 0)"/></g></g></g>
     </g>
     <g aria-label="whoami">
-      <g data-decode="reverse" data-interval="19.8" data-duration="1.5"><g class="bm-3-real bm-animate"><g transform="translate(324 90)">
+      <g data-decode="reverse" data-interval="13.2" data-duration="0.58"><g class="bm-3-real bm-animate"><g transform="translate(324 90)">
         <use href="#terminal-119" x="0"/> <use href="#terminal-104" x="15"/> <use href="#terminal-111" x="30"/> <use href="#terminal-97" x="45"/>
         <use href="#terminal-109" x="60"/> <use href="#terminal-105" x="75"/>
       </g></g><g class="bm-3-f0 bm-animate" visibility="hidden" aria-hidden="true"><g transform="translate(324 90)" fill="#E4E4E7"><use href="#bitmap-36" transform="translate(0 0)"/><use href="#bitmap-48" transform="translate(15 0)"/><use href="#bitmap-47" transform="translate(30 0)"/><use href="#bitmap-37" transform="translate(45 0)"/><use href="#bitmap-93" transform="translate(60 0)"/><use href="#bitmap-64" transform="translate(75 0)"/></g></g><g class="bm-3-f1 bm-animate" visibility="hidden" aria-hidden="true"><g transform="translate(324 90)" fill="#E4E4E7"><use href="#bitmap-91" transform="translate(0 0)"/><use href="#bitmap-36" transform="translate(15 0)"/><use href="#bitmap-48" transform="translate(30 0)"/><use href="#bitmap-47" transform="translate(45 0)"/><use href="#bitmap-88" transform="translate(60 0)"/><use href="#terminal-105" x="75"/></g></g><g class="bm-3-f2 bm-animate" visibility="hidden" aria-hidden="true"><g transform="translate(324 90)" fill="#E4E4E7"><use href="#bitmap-49" transform="translate(0 0)"/><use href="#bitmap-91" transform="translate(15 0)"/><use href="#bitmap-36" transform="translate(30 0)"/><use href="#terminal-97" x="45"/><use href="#terminal-109" x="60"/><use href="#terminal-105" x="75"/></g></g><g class="bm-3-f3 bm-animate" visibility="hidden" aria-hidden="true"><g transform="translate(324 90)" fill="#E4E4E7"><use href="#bitmap-64" transform="translate(0 0)"/><use href="#bitmap-49" transform="translate(15 0)"/><use href="#terminal-111" x="30"/><use href="#terminal-97" x="45"/><use href="#terminal-109" x="60"/><use href="#terminal-105" x="75"/></g></g></g>
@@ -605,7 +606,7 @@
       </g>
     </g>
     <g aria-label="BACKEND / DEVOPS / CLOUD">
-      <g data-decode="sequential" data-interval="20.11" data-duration="1.08"><g class="bm-4-real bm-animate"><g transform="translate(54 242)">
+      <g data-decode="sequential" data-interval="13.72" data-duration="0.58"><g class="bm-4-real bm-animate"><g transform="translate(54 242)">
         <use href="#terminal-66" x="0"/> <use href="#terminal-65" x="15"/> <use href="#terminal-67" x="30"/> <use href="#terminal-75" x="45"/>
         <use href="#terminal-69" x="60"/> <use href="#terminal-78" x="75"/> <use href="#terminal-68" x="90"/> <use href="#terminal-47" x="120"/>
         <use href="#terminal-68" x="150"/> <use href="#terminal-69" x="165"/> <use href="#terminal-86" x="180"/> <use href="#terminal-79" x="195"/>
@@ -624,7 +625,7 @@
       </g>
     </g>
     <g class="dim" aria-label="FDHIL17">
-      <g data-decode="sequential" data-interval="18.87" data-duration="1.2200000000000002"><g class="bm-5-real bm-animate"><g transform="translate(727 243)">
+      <g data-decode="sequential" data-interval="12.69" data-duration="0.58"><g class="bm-5-real bm-animate"><g transform="translate(727 243)">
         <use href="#terminal-70" x="0"/> <use href="#terminal-68" x="15"/> <use href="#terminal-72" x="30"/> <use href="#terminal-73" x="45"/>
         <use href="#terminal-76" x="60"/> <use href="#terminal-49" x="75"/> <use href="#terminal-55" x="90"/>
       </g></g><g class="bm-5-f0 bm-animate" visibility="hidden" aria-hidden="true"><g transform="translate(727 243)" fill="#E4E4E7"><use href="#bitmap-93" transform="translate(0 0)"/><use href="#bitmap-64" transform="translate(15 0)"/><use href="#bitmap-33" transform="translate(30 0)"/><use href="#bitmap-88" transform="translate(45 0)"/><use href="#bitmap-35" transform="translate(60 0)"/><use href="#bitmap-60" transform="translate(75 0)"/><use href="#bitmap-62" transform="translate(90 0)"/></g></g><g class="bm-5-f1 bm-animate" visibility="hidden" aria-hidden="true"><g transform="translate(727 243)" fill="#E4E4E7"><use href="#terminal-70" x="0"/><use href="#bitmap-93" transform="translate(15 0)"/><use href="#bitmap-60" transform="translate(30 0)"/><use href="#bitmap-33" transform="translate(45 0)"/><use href="#bitmap-63" transform="translate(60 0)"/><use href="#bitmap-35" transform="translate(75 0)"/><use href="#bitmap-37" transform="translate(90 0)"/></g></g><g class="bm-5-f2 bm-animate" visibility="hidden" aria-hidden="true"><g transform="translate(727 243)" fill="#E4E4E7"><use href="#terminal-70" x="0"/><use href="#terminal-68" x="15"/><use href="#terminal-72" x="30"/><use href="#bitmap-60" transform="translate(45 0)"/><use href="#bitmap-62" transform="translate(60 0)"/><use href="#bitmap-63" transform="translate(75 0)"/><use href="#bitmap-47" transform="translate(90 0)"/></g></g><g class="bm-5-f3 bm-animate" visibility="hidden" aria-hidden="true"><g transform="translate(727 243)" fill="#E4E4E7"><use href="#terminal-70" x="0"/><use href="#terminal-68" x="15"/><use href="#terminal-72" x="30"/><use href="#terminal-73" x="45"/><use href="#terminal-76" x="60"/><use href="#bitmap-62" transform="translate(75 0)"/><use href="#bitmap-48" transform="translate(90 0)"/></g></g></g>
@@ -639,7 +640,7 @@
       </g>
       <g class="fallback motion">
         <g aria-label="Building backend applications.">
-          <g data-decode="reverse" data-interval="19.18" data-duration="1.36"><g class="bm-6-real bm-animate"><g transform="translate(82 282)">
+          <g data-decode="reverse" data-interval="12.58" data-duration="0.58"><g class="bm-6-real bm-animate"><g transform="translate(82 282)">
             <use href="#terminal-66" x="0"/> <use href="#terminal-117" x="15"/> <use href="#terminal-105" x="30"/> <use href="#terminal-108" x="45"/>
             <use href="#terminal-100" x="60"/> <use href="#terminal-105" x="75"/> <use href="#terminal-110" x="90"/> <use href="#terminal-103" x="105"/>
             <use href="#terminal-98" x="135"/> <use href="#terminal-97" x="150"/> <use href="#terminal-99" x="165"/> <use href="#terminal-107" x="180"/>
@@ -655,7 +656,7 @@
         <g clip-path="url(#message-0-bounds)">
           <g clip-path="url(#message-0-reveal)">
             <g aria-label="Building backend applications.">
-              <g data-decode="sequential" data-interval="19.490000000000002" data-duration="1.5"><g class="bm-7-real bm-animate"><g transform="translate(82 282)">
+              <g data-decode="sequential" data-interval="13.1" data-duration="0.58"><g class="bm-7-real bm-animate"><g transform="translate(82 282)">
                 <use href="#terminal-66" x="0"/> <use href="#terminal-117" x="15"/> <use href="#terminal-105" x="30"/> <use href="#terminal-108" x="45"/>
                 <use href="#terminal-100" x="60"/> <use href="#terminal-105" x="75"/> <use href="#terminal-110" x="90"/> <use href="#terminal-103" x="105"/>
                 <use href="#terminal-98" x="135"/> <use href="#terminal-97" x="150"/> <use href="#terminal-99" x="165"/> <use href="#terminal-107" x="180"/>
@@ -675,7 +676,7 @@
         <g clip-path="url(#message-1-bounds)">
           <g clip-path="url(#message-1-reveal)">
             <g aria-label="Automating deployment pipelines.">
-              <g data-decode="sequential" data-interval="19.8" data-duration="1.08"><g class="bm-8-real bm-animate"><g transform="translate(82 282)">
+              <g data-decode="sequential" data-interval="13.62" data-duration="0.58"><g class="bm-8-real bm-animate"><g transform="translate(82 282)">
                 <use href="#terminal-65" x="0"/> <use href="#terminal-117" x="15"/> <use href="#terminal-116" x="30"/> <use href="#terminal-111" x="45"/>
                 <use href="#terminal-109" x="60"/> <use href="#terminal-97" x="75"/> <use href="#terminal-116" x="90"/> <use href="#terminal-105" x="105"/>
                 <use href="#terminal-110" x="120"/> <use href="#terminal-103" x="135"/> <use href="#terminal-100" x="165"/> <use href="#terminal-101" x="180"/>
@@ -696,7 +697,7 @@
         <g clip-path="url(#message-2-bounds)">
           <g clip-path="url(#message-2-reveal)">
             <g aria-label="Exploring cloud infrastructure.">
-              <g data-decode="reverse" data-interval="20.11" data-duration="1.2200000000000002"><g class="bm-9-real bm-animate"><g transform="translate(82 282)">
+              <g data-decode="reverse" data-interval="13.51" data-duration="0.58"><g class="bm-9-real bm-animate"><g transform="translate(82 282)">
                 <use href="#terminal-69" x="0"/> <use href="#terminal-120" x="15"/> <use href="#terminal-112" x="30"/> <use href="#terminal-108" x="45"/>
                 <use href="#terminal-111" x="60"/> <use href="#terminal-114" x="75"/> <use href="#terminal-105" x="90"/> <use href="#terminal-110" x="105"/>
                 <use href="#terminal-103" x="120"/> <use href="#terminal-99" x="150"/> <use href="#terminal-108" x="165"/> <use href="#terminal-111" x="180"/>
@@ -715,7 +716,7 @@
       </g>
     </g>
     <g class="dim" aria-label="ARCADE TERMINAL / 01">
-      <g data-decode="sequential" data-interval="18.87" data-duration="1.36"><g class="bm-10-real bm-animate"><g transform="translate(54 328)">
+      <g data-decode="sequential" data-interval="12.48" data-duration="0.58"><g class="bm-10-real bm-animate"><g transform="translate(54 328)">
         <use href="#terminal-65" x="0"/> <use href="#terminal-82" x="15"/> <use href="#terminal-67" x="30"/> <use href="#terminal-65" x="45"/>
         <use href="#terminal-68" x="60"/> <use href="#terminal-69" x="75"/> <use href="#terminal-84" x="105"/> <use href="#terminal-69" x="120"/>
         <use href="#terminal-82" x="135"/> <use href="#terminal-77" x="150"/> <use href="#terminal-73" x="165"/> <use href="#terminal-78" x="180"/>
@@ -736,7 +737,7 @@
       <rect class="flicker motion" x="23" y="22" width="914" height="336" fill="#080808" opacity=".015"/>
     </g>
   </g>
-  </g>
+    </g>
   <g clip-path="url(#fdhil-crt-screen)" aria-hidden="true"><rect class="signal-sweep" x="11" y="-24" width="938" height="24" opacity="0" fill="url(#fdhil-crt-sweep)"/></g>
   <g class="signal-slice" clip-path="url(#fdhil-crt-bands)" opacity="0" aria-hidden="true" pointer-events="none">
     <use href="#fdhil-crt-image" x="-3" opacity=".46"/>
@@ -744,4 +745,24 @@
     <g fill="#A3FF12" opacity=".16"><rect x="11" y="118" width="938" height="1"/><rect x="11" y="224" width="938" height="1"/><rect x="11" y="289" width="938" height="1"/></g>
     <rect x="98" y="118" width="2" height="1" fill="#E4E4E7" opacity=".64"/><rect x="262" y="225" width="3" height="1" fill="#A3FF12" opacity=".64"/><rect x="427" y="289" width="4" height="1" fill="#E4E4E7" opacity=".64"/><rect x="591" y="119" width="5" height="1" fill="#A3FF12" opacity=".64"/><rect x="756" y="224" width="6" height="1" fill="#E4E4E7" opacity=".64"/><rect x="920" y="290" width="2" height="1" fill="#A3FF12" opacity=".64"/><rect x="146" y="118" width="3" height="1" fill="#E4E4E7" opacity=".64"/><rect x="311" y="225" width="4" height="1" fill="#A3FF12" opacity=".64"/><rect x="475" y="289" width="5" height="1" fill="#E4E4E7" opacity=".64"/>
   </g>
-</svg>
+<defs><pattern id="fdhil-lcd-matrix" width="5" height="5" patternUnits="userSpaceOnUse"><path d="M0 0H5" stroke="#E4E4E7" opacity=".065"/><path d="M0 0V5" stroke="#A3FF12" opacity=".065"/></pattern></defs><rect data-lcd-matrix="" x="11" y="11" width="938" height="358" fill="url(#fdhil-lcd-matrix)" aria-hidden="true" pointer-events="none"/><defs><linearGradient id="fdhil-lcd-reflection" x2="0" y2="1"><stop stop-color="#E4E4E7" stop-opacity=".045"/><stop offset=".14" stop-color="#E4E4E7" stop-opacity="0"/></linearGradient></defs><rect x="11" y="11" width="938" height="358" fill="url(#fdhil-lcd-reflection)" aria-hidden="true" pointer-events="none"/><style>
+.lcd-particle { animation:lcd-drift var(--drift) ease-in-out var(--phase) infinite; }
+@keyframes lcd-drift {
+  0%,100% { transform:translate(0,0); opacity:.16; }
+  50% { transform:translate(var(--dx),var(--dy)); opacity:.67; }
+}
+@media (prefers-reduced-motion: reduce) { .lcd-particle { animation:none; } }</style><g aria-hidden="true" pointer-events="none"><rect data-particle="0" class="lcd-particle" x="20.07" y="125.80" width="1.82" height="1.82" fill="#A3FF12" opacity="0" style="--dx:0px;--dy:-2.13px;--drift:8.94s;--phase:-5.50s"/><rect data-particle="1" class="lcd-particle" x="938.70" y="122.04" width="2.07" height="2.07" fill="#E4E4E7" opacity="0" style="--dx:0px;--dy:-4.03px;--drift:7.56s;--phase:-2.21s"/><rect data-particle="2" class="lcd-particle" x="388.32" y="18.00" width="1.67" height="1.67" fill="#8A8A8A" opacity="0" style="--dx:6.77px;--dy:0px;--drift:6.70s;--phase:-1.26s"/><rect data-particle="3" class="lcd-particle" x="527.16" y="360.56" width="1.46" height="1.46" fill="#A3FF12" opacity="0" style="--dx:5.14px;--dy:0px;--drift:9.28s;--phase:-1.13s"/><rect data-particle="4" class="lcd-particle" x="16.80" y="115.28" width="2.19" height="2.19" fill="#E4E4E7" opacity="0" style="--dx:0px;--dy:-2.10px;--drift:11.11s;--phase:-8.11s"/><rect data-particle="5" class="lcd-particle" x="942.31" y="335.02" width="1.34" height="1.34" fill="#8A8A8A" opacity="0" style="--dx:0px;--dy:-6.84px;--drift:6.60s;--phase:-7.38s"/><rect data-particle="6" class="lcd-particle" x="660.00" y="17.52" width="2.17" height="2.17" fill="#A3FF12" opacity="0" style="--dx:2.67px;--dy:0px;--drift:8.70s;--phase:-6.55s"/><rect data-particle="7" class="lcd-particle" x="149.55" y="358.68" width="1.46" height="1.46" fill="#E4E4E7" opacity="0" style="--dx:7.93px;--dy:0px;--drift:12.99s;--phase:-1.58s"/><rect data-particle="8" class="lcd-particle" x="13.81" y="284.59" width="1.43" height="1.43" fill="#8A8A8A" opacity="0" style="--dx:0px;--dy:-6.81px;--drift:12.26s;--phase:-3.62s"/><rect data-particle="9" class="lcd-particle" x="944.32" y="234.04" width="1.64" height="1.64" fill="#A3FF12" opacity="0" style="--dx:0px;--dy:-5.13px;--drift:5.33s;--phase:-0.08s"/><rect data-particle="10" class="lcd-particle" x="828.46" y="16.55" width="1.33" height="1.33" fill="#E4E4E7" opacity="0" style="--dx:4.48px;--dy:0px;--drift:11.58s;--phase:-3.64s"/><rect data-particle="11" class="lcd-particle" x="620.48" y="365.94" width="2.25" height="2.25" fill="#8A8A8A" opacity="0" style="--dx:2.57px;--dy:0px;--drift:11.28s;--phase:-5.52s"/><rect data-particle="12" class="lcd-particle" x="20.04" y="237.35" width="1.53" height="1.53" fill="#A3FF12" opacity="0" style="--dx:0px;--dy:-6.79px;--drift:8.08s;--phase:-4.07s"/><rect data-particle="13" class="lcd-particle" x="938.91" y="212.10" width="1.89" height="1.89" fill="#E4E4E7" opacity="0" style="--dx:0px;--dy:-4.81px;--drift:5.53s;--phase:-2.61s"/><rect data-particle="14" class="lcd-particle" x="246.99" y="16.01" width="2.44" height="2.44" fill="#8A8A8A" opacity="0" style="--dx:1.96px;--dy:0px;--drift:4.74s;--phase:-2.20s"/><rect data-particle="15" class="lcd-particle" x="688.55" y="365.31" width="2.45" height="2.45" fill="#A3FF12" opacity="0" style="--dx:3.65px;--dy:0px;--drift:9.76s;--phase:-0.72s"/><rect data-particle="16" class="lcd-particle" x="19.73" y="297.19" width="2.31" height="2.31" fill="#E4E4E7" opacity="0" style="--dx:0px;--dy:-2.76px;--drift:5.33s;--phase:-0.42s"/><rect data-particle="17" class="lcd-particle" x="944.61" y="114.44" width="1.69" height="1.69" fill="#8A8A8A" opacity="0" style="--dx:0px;--dy:-5.94px;--drift:10.22s;--phase:-7.67s"/><rect data-particle="18" class="lcd-particle" x="129.11" y="20.98" width="2.41" height="2.41" fill="#A3FF12" opacity="0" style="--dx:2.63px;--dy:0px;--drift:6.98s;--phase:-0.76s"/><rect data-particle="19" class="lcd-particle" x="357.76" y="362.52" width="1.96" height="1.96" fill="#E4E4E7" opacity="0" style="--dx:4.31px;--dy:0px;--drift:11.22s;--phase:-1.31s"/><rect data-particle="20" class="lcd-particle" x="17.81" y="82.17" width="1.71" height="1.71" fill="#8A8A8A" opacity="0" style="--dx:0px;--dy:-2.06px;--drift:8.52s;--phase:-1.38s"/><rect data-particle="21" class="lcd-particle" x="942.52" y="287.64" width="1.52" height="1.52" fill="#A3FF12" opacity="0" style="--dx:0px;--dy:-4.40px;--drift:4.99s;--phase:-8.04s"/><rect data-particle="22" class="lcd-particle" x="835.10" y="14.24" width="2.04" height="2.04" fill="#E4E4E7" opacity="0" style="--dx:2.98px;--dy:0px;--drift:5.11s;--phase:-0.85s"/><rect data-particle="23" class="lcd-particle" x="393.95" y="362.29" width="2.30" height="2.30" fill="#8A8A8A" opacity="0" style="--dx:7.03px;--dy:0px;--drift:9.59s;--phase:-0.28s"/><rect data-particle="24" class="lcd-particle" x="18.26" y="62.17" width="2.26" height="2.26" fill="#A3FF12" opacity="0" style="--dx:0px;--dy:-3.16px;--drift:5.05s;--phase:-7.81s"/><rect data-particle="25" class="lcd-particle" x="939.97" y="291.83" width="1.36" height="1.36" fill="#E4E4E7" opacity="0" style="--dx:0px;--dy:-6.38px;--drift:5.05s;--phase:-6.72s"/><rect data-particle="26" class="lcd-particle" x="550.47" y="15.98" width="1.94" height="1.94" fill="#8A8A8A" opacity="0" style="--dx:3.87px;--dy:0px;--drift:7.96s;--phase:-6.77s"/><rect data-particle="27" class="lcd-particle" x="535.31" y="361.93" width="1.58" height="1.58" fill="#A3FF12" opacity="0" style="--dx:4.18px;--dy:0px;--drift:4.64s;--phase:-2.44s"/><rect data-particle="28" class="lcd-particle" x="16.58" y="323.31" width="1.87" height="1.87" fill="#E4E4E7" opacity="0" style="--dx:0px;--dy:-3.43px;--drift:11.56s;--phase:-2.82s"/></g><defs><path id="lcd-status-78" d="M0 0h6v6h-6z M24 0h6v6h-6z M0 6h12v6h-12z M24 6h6v6h-6z M0 12h12v6h-12z M24 12h6v6h-6z M0 18h6v6h-6z M12 18h6v6h-6z M24 18h6v6h-6z M0 24h6v6h-6z M18 24h12v6h-12z M0 30h6v6h-6z M18 30h12v6h-12z M0 36h6v6h-6z M24 36h6v6h-6z" transform="scale(.4 .5)"/>
+<path id="lcd-status-79" d="M2.4 0h7.2v3h-7.2z M0 3h2.4v3h-2.4z M9.6 3h2.4v3h-2.4z M0 6h2.4v3h-2.4z M9.6 6h2.4v3h-2.4z M0 9h2.4v3h-2.4z M9.6 9h2.4v3h-2.4z M0 12h2.4v3h-2.4z M9.6 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M9.6 15h2.4v3h-2.4z M2.4 18h7.2v3h-7.2z"/>
+<path id="lcd-status-83" d="M2.4 0h9.6v3h-9.6z M0 3h2.4v3h-2.4z M0 6h2.4v3h-2.4z M2.4 9h7.2v3h-7.2z M9.6 12h2.4v3h-2.4z M9.6 15h2.4v3h-2.4z M0 18h9.6v3h-9.6z"/>
+<path id="lcd-status-73" d="M0 0h30v6h-30z M12 6h6v6h-6z M12 12h6v6h-6z M12 18h6v6h-6z M12 24h6v6h-6z M12 30h6v6h-6z M0 36h30v6h-30z" transform="scale(.4 .5)"/>
+<path id="lcd-status-71" d=" M2.4 0h2.4v3h-2.4z M4.8 0h2.4v3h-2.4z M7.2 0h2.4v3h-2.4z M9.6 0h2.4v3h-2.4z M0 3h2.4v3h-2.4z     M0 6h2.4v3h-2.4z     M0 9h2.4v3h-2.4z   M7.2 9h2.4v3h-2.4z M9.6 9h2.4v3h-2.4z M0 12h2.4v3h-2.4z    M9.6 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z    M9.6 15h2.4v3h-2.4z  M2.4 18h2.4v3h-2.4z M4.8 18h2.4v3h-2.4z M7.2 18h2.4v3h-2.4z M9.6 18h2.4v3h-2.4z"/>
+<path id="lcd-status-65" d="M6 0h18v6h-18z M0 6h6v6h-6z M24 6h6v6h-6z M0 12h6v6h-6z M24 12h6v6h-6z M0 18h30v6h-30z M0 24h6v6h-6z M24 24h6v6h-6z M0 30h6v6h-6z M24 30h6v6h-6z M0 36h6v6h-6z M24 36h6v6h-6z" transform="scale(.4 .5)"/>
+<path id="lcd-status-76" d="M0 0h6v6h-6z M0 6h6v6h-6z M0 12h6v6h-6z M0 18h6v6h-6z M0 24h6v6h-6z M0 30h6v6h-6z M0 36h30v6h-30z" transform="scale(.4 .5)"/>
+<path id="lcd-status-82" d="M0 0h24v6h-24z M0 6h6v6h-6z M24 6h6v6h-6z M0 12h6v6h-6z M24 12h6v6h-6z M0 18h24v6h-24z M0 24h6v6h-6z M12 24h6v6h-6z M0 30h6v6h-6z M18 30h6v6h-6z M0 36h6v6h-6z M24 36h6v6h-6z" transform="scale(.4 .5)"/>
+<path id="lcd-status-69" d="M0 0h12v3h-12z M0 3h2.4v3h-2.4z M0 6h2.4v3h-2.4z M0 9h9.6v3h-9.6z M0 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M0 18h12v3h-12z"/>
+<path id="lcd-status-67" d="M2.4 0h9.6v3h-9.6z M0 3h2.4v3h-2.4z M0 6h2.4v3h-2.4z M0 9h2.4v3h-2.4z M0 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M2.4 18h9.6v3h-9.6z"/>
+<path id="lcd-status-84" d="M0 0h12v3h-12z M4.8 3h2.4v3h-2.4z M4.8 6h2.4v3h-2.4z M4.8 9h2.4v3h-2.4z M4.8 12h2.4v3h-2.4z M4.8 15h2.4v3h-2.4z M4.8 18h2.4v3h-2.4z"/>
+<path id="lcd-status-46" d="M2.4 15h4.8v3h-4.8z M2.4 18h4.8v3h-4.8z"/></defs><style>.lcd-static{animation:lcd-static 38.97s step-end infinite}@keyframes lcd-static{0%,37.74698%,100%{opacity:0}33.61560%{opacity:1}}
+.lcd-lost{animation:lcd-lost 38.97s step-end infinite}@keyframes lcd-lost{0%,36.33564%,100%{opacity:0}33.87221%{opacity:1}}
+.lcd-reconnecting{animation:lcd-reconnecting 38.97s step-end infinite}@keyframes lcd-reconnecting{0%,37.43906%,100%{opacity:0}36.33564%{opacity:1}}
+.lcd-recovery{animation:lcd-recovery 38.97s step-end infinite}@keyframes lcd-recovery{0%,38.26020%,100%{opacity:0}37.43906%{opacity:1}}.lcd-pretear{animation:lcd-pretear 38.97s step-end infinite}@keyframes lcd-pretear{0%,33.61560%,100%{opacity:0}33.05106%{opacity:1}}@keyframes lcd-static-drift{to{transform:translate(11px,3px)}}.lcd-static-noise{animation:lcd-static-drift .2s steps(3,end) infinite alternate}@media (prefers-reduced-motion:reduce){.lcd-state,.lcd-pretear,.lcd-static-noise{animation:none;display:none}}</style><g aria-hidden="true" data-signal-interval="38.97" pointer-events="none"><g class="lcd-pretear" opacity="0" clip-path="url(#fdhil-crt-bands)"><use href="#fdhil-crt-image" x="9" y="-1"/></g><g data-signal-state="static" class="lcd-state lcd-static" opacity="0"><rect x="11" y="11" width="938" height="358" fill="#080808"/><g class="lcd-static-noise" fill="#8A8A8A" opacity=".25"><rect x="626" y="224" width="8" height="1"/><rect x="275" y="44" width="9" height="1"/><rect x="402" y="229" width="6" height="1"/><rect x="51" y="48" width="7" height="1"/><rect x="148" y="216" width="2" height="1"/><rect x="723" y="36" width="3" height="1"/><rect x="850" y="220" width="10" height="1"/><rect x="499" y="40" width="1" height="1"/><rect x="596" y="208" width="6" height="1"/><rect x="245" y="27" width="7" height="1"/><rect x="603" y="197" width="1" height="1"/><rect x="28" y="21" width="10" height="1"/><rect x="379" y="201" width="9" height="1"/><rect x="730" y="25" width="8" height="1"/><rect x="125" y="188" width="5" height="1"/><rect x="476" y="13" width="4" height="1"/><rect x="827" y="193" width="3" height="1"/><rect x="252" y="17" width="2" height="1"/><rect x="633" y="214" width="3" height="1"/><rect x="58" y="38" width="2" height="1"/><rect x="22" y="342" width="8" height="1"/><rect x="597" y="162" width="9" height="1"/><rect x="724" y="347" width="6" height="1"/><rect x="373" y="166" width="7" height="1"/><rect x="470" y="334" width="2" height="1"/><rect x="119" y="154" width="3" height="1"/><rect x="246" y="338" width="10" height="1"/><rect x="821" y="158" width="1" height="1"/><rect x="918" y="326" width="6" height="1"/><rect x="567" y="145" width="7" height="1"/><rect x="833" y="294" width="9" height="1"/><rect x="258" y="118" width="8" height="1"/><rect x="131" y="290" width="1" height="1"/><rect x="482" y="114" width="10" height="1"/><rect x="385" y="302" width="5" height="1"/><rect x="736" y="126" width="4" height="1"/><rect x="609" y="298" width="7" height="1"/><rect x="34" y="122" width="6" height="1"/><rect x="803" y="277" width="7" height="1"/><rect x="228" y="101" width="6" height="1"/><rect x="476" y="362" width="6" height="1"/><rect x="125" y="182" width="7" height="1"/><rect x="700" y="358" width="8" height="1"/><rect x="349" y="178" width="9" height="1"/><rect x="28" y="14" width="2" height="1"/><rect x="603" y="190" width="3" height="1"/><rect x="252" y="366" width="4" height="1"/><rect x="827" y="186" width="5" height="1"/><rect x="446" y="345" width="4" height="1"/><rect x="95" y="165" width="5" height="1"/><rect x="807" y="45" width="5" height="1"/><rect x="232" y="225" width="4" height="1"/><rect x="583" y="49" width="3" height="1"/><rect x="934" y="229" width="2" height="1"/><rect x="359" y="53" width="1" height="1"/><rect x="710" y="233" width="10" height="1"/><rect x="135" y="57" width="9" height="1"/><rect x="486" y="238" width="8" height="1"/></g></g><g data-signal-state="lost" class="lcd-state lcd-lost" opacity="0"><g fill="#E4E4E7"><g transform="translate(397.5 176.25) scale(1.25)"><use href="#lcd-status-78" x="0"/><use href="#lcd-status-79" x="15"/><use href="#lcd-status-83" x="45"/><use href="#lcd-status-73" x="60"/><use href="#lcd-status-71" x="75"/><use href="#lcd-status-78" x="90"/><use href="#lcd-status-65" x="105"/><use href="#lcd-status-76" x="120"/></g></g></g><g data-signal-state="reconnecting" class="lcd-state lcd-reconnecting" opacity="0"><g fill="#A3FF12"><g transform="translate(341.25 176.25) scale(1.25)"><use href="#lcd-status-82" x="0"/><use href="#lcd-status-69" x="15"/><use href="#lcd-status-67" x="30"/><use href="#lcd-status-79" x="45"/><use href="#lcd-status-78" x="60"/><use href="#lcd-status-78" x="75"/><use href="#lcd-status-69" x="90"/><use href="#lcd-status-67" x="105"/><use href="#lcd-status-84" x="120"/><use href="#lcd-status-73" x="135"/><use href="#lcd-status-78" x="150"/><use href="#lcd-status-71" x="165"/><use href="#lcd-status-46" x="180"/><use href="#lcd-status-46" x="195"/><use href="#lcd-status-46" x="210"/></g></g></g><g data-signal-state="recovery" class="lcd-state lcd-recovery" opacity="0"><g clip-path="url(#fdhil-crt-bands)"><use href="#fdhil-crt-image" x="-7" y="1"/></g></g></g><style>.lcd-shutter{transform-box:fill-box;animation:lcd-shutter 1.45s ease-out both}.lcd-shutter-top{transform-origin:top}.lcd-shutter-bottom{transform-origin:bottom}.lcd-power-line{transform-box:fill-box;transform-origin:center;animation:lcd-power-line 1.45s ease-out both}.lcd-dim{animation:lcd-dim 1.45s ease-out both}.lcd-power-tear{animation:lcd-power-tear 1.45s step-end both}@keyframes lcd-power-tear{0%,57%,100%{opacity:0}44%{opacity:.82}}@keyframes lcd-shutter{0%,19%{transform:scaleY(1)}57%,100%{transform:scaleY(0)}}@keyframes lcd-power-line{0%{opacity:0;transform:scaleX(.05)}12%{opacity:.8;transform:scaleX(.92)}33%{opacity:.62}58%,100%{opacity:0}}@keyframes lcd-dim{0%,33%{opacity:.32}62%,100%{opacity:0}}@media(prefers-reduced-motion:reduce){[data-lcd-power]{display:none}.lcd-particle{animation:none}}</style><g data-lcd-power="on" aria-hidden="true" pointer-events="none"><g class="lcd-power-tear" opacity="0" clip-path="url(#fdhil-crt-bands)"><use href="#fdhil-crt-image" x="8" y="-1"/></g><rect class="lcd-dim" x="11" y="11" width="938" height="358" fill="#080808" opacity="0"/><rect class="lcd-shutter lcd-shutter-top" x="11" y="11" width="938" height="179" fill="#080808" opacity="1" style="transform:scaleY(0)"/><rect class="lcd-shutter lcd-shutter-bottom" x="11" y="190" width="938" height="179" fill="#080808" opacity="1" style="transform:scaleY(0)"/><rect class="lcd-power-line" x="11" y="189" width="938" height="2" fill="#A3FF12" opacity="0"/></g></svg>

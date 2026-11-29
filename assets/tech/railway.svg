@@ -1,8 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" width="48" height="48" role="img" aria-labelledby="title">
-  <title id="title">Railway</title>
-  <!-- Source: https://github.com/devicons/devicon/blob/32fe1d3b3f36ad11f90ab94f7db59738139c2bf6/icons/railway/railway-original.svg -->
-  <rect width="48" height="48" rx="11.25" fill="#242938"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-labelledby="title description"><title id="title">Railway</title><desc id="description">Railway</desc><defs></defs>
+  <style>
+    .signal-sweep { animation: signal-sweep 16.5744s linear -7.260000000000001s infinite; }
+    .signal-slice { animation: signal-gate 23.02s step-end -7.260000000000001s infinite; }
+    .signal-copy { animation: signal-shift 23.02s step-end -7.260000000000001s infinite; }
+    @keyframes signal-gate { 0%,75%,76.7%,100% { opacity:0 } 75.1%,76.55% { opacity:1 } }
+    @keyframes signal-shift {
+      0%,75%,76.7%,100% { transform:translate(0,0); }
+      75.1% { transform:translate(7px,-1px); }
+      75.7% { transform:translate(-5px,1px); }
+      76.1% { transform:translate(3px,0); }
+    }
+    @keyframes signal-sweep {
+      0%,50% { transform:translateY(0); opacity:0; }
+      56%,83% { opacity:.52; }
+      94%,100% { transform:translateY(72px); opacity:0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation:none!important; }
+      .signal-slice, .signal-sweep { display:none; }
+    }
+  </style>
+  <defs><linearGradient id="fdhil-crt-sweep" x2="0" y2="1"><stop stop-color="#A3FF12" stop-opacity="0"/><stop offset=".52" stop-color="#A3FF12" stop-opacity=".045"/><stop offset="1" stop-color="#A3FF12" stop-opacity="0"/></linearGradient><clipPath id="fdhil-crt-screen"><rect x="0" y="0" width="48" height="48"/></clipPath><clipPath id="fdhil-crt-bands"><rect x="0" y="15" width="48" height="2"/><rect x="0" y="28" width="48" height="2"/><rect x="0" y="36" width="48" height="2"/></clipPath></defs>
+  <g id="fdhil-crt-image"><style>.tech-logo{animation:tech-reveal .32s ease-out backwards}@keyframes tech-reveal{from{opacity:.65}to{opacity:1}}@media(prefers-reduced-motion:reduce){.tech-logo{animation:none}}</style><g class="tech-logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-labelledby="title" x="5" y="5" width="38" height="38">
+  <title id="mod-21-title">Railway</title>
+
+  <rect width="48" height="48" rx="11.25" fill="#242938" />
   <svg viewBox="0 0 128 128" x="7" y="7" width="34" height="34" aria-hidden="true">
     <path fill="#fff" d="M63.9316 0C39.994 0 19.1642 13.1447 8.1641 32.5762c8.5963-.018 25.3379-.0274 25.3379-.0274h.0039v-.0078c19.7886 0 20.523.0886 24.3886.25l2.3946.088c8.3375.278 18.585 1.1746 26.6484 7.2753 4.3769 3.3089 10.6958 10.6115 14.4629 15.8145 3.4826 4.8123 4.485 10.3442 2.1172 15.6445-2.1795 4.8712-6.868 7.7773-12.5469 7.7773H2.0859s.529 2.2429 1.3223 4.7188h121.33A63.7981 63.7981 0 0 0 128 64.0274C128.0012 28.6694 99.3164 0 63.9316 0zM33.4863 38.9668c-9.0846 0-18.9606.0232-28.5781.0488-1.245 3.3605-2.4447 6.6179-3.0293 9.2676h49.8203v6.4883H.5938A65.0891 65.0891 0 0 0 0 61.2168h97.2246c-.3395-.6633-.7959-1.2605-1.2558-1.8457-16.6213-21.4739-25.5615-19.6127-38.3516-20.1582-4.2643-.1754-7.1574-.2461-24.1309-.2461zM.0508 67.7128c.1025 1.7315.2628 3.4379.496 5.1231h90.4239c4.031 0 6.2867-2.2853 7.0195-5.123H.0508zM5.627 90.5392S20.6168 127.3462 63.9316 128c25.889 0 48.1338-15.375 58.2383-37.461H5.627z" />
   </svg>
-</svg>
+</svg></g>  </g>
+  <g clip-path="url(#fdhil-crt-screen)" aria-hidden="true"><rect class="signal-sweep" x="0" y="-24" width="48" height="24" opacity="0" fill="url(#fdhil-crt-sweep)"/></g>
+  <g class="signal-slice" clip-path="url(#fdhil-crt-bands)" opacity="0" aria-hidden="true" pointer-events="none">
+    <use href="#fdhil-crt-image" x="-3" opacity=".46"/>
+    <use class="signal-copy" href="#fdhil-crt-image"/>
+    <g fill="#A3FF12" opacity=".16"><rect x="0" y="15" width="48" height="1"/><rect x="0" y="28" width="48" height="1"/><rect x="0" y="36" width="48" height="1"/></g>
+    <rect x="4" y="15" width="2" height="1" fill="#E4E4E7" opacity=".64"/><rect x="13" y="29" width="3" height="1" fill="#A3FF12" opacity=".64"/><rect x="21" y="36" width="4" height="1" fill="#E4E4E7" opacity=".64"/><rect x="30" y="16" width="5" height="1" fill="#A3FF12" opacity=".64"/><rect x="38" y="28" width="6" height="1" fill="#E4E4E7" opacity=".64"/><rect x="47" y="37" width="2" height="1" fill="#A3FF12" opacity=".64"/><rect x="7" y="15" width="3" height="1" fill="#E4E4E7" opacity=".64"/><rect x="15" y="29" width="4" height="1" fill="#A3FF12" opacity=".64"/><rect x="24" y="36" width="5" height="1" fill="#E4E4E7" opacity=".64"/>
+  </g>
+<style>
+.lcd-particle { animation:lcd-drift var(--drift) ease-in-out var(--phase) infinite; }
+@keyframes lcd-drift {
+  0%,100% { transform:translate(0,0); opacity:.16; }
+  50% { transform:translate(var(--dx),var(--dy)); opacity:.67; }
+}
+@media (prefers-reduced-motion: reduce) { .lcd-particle { animation:none; } }</style><g aria-hidden="true" pointer-events="none"><rect data-particle="0" class="lcd-particle" x="3.89" y="26.28" width="1.03" height="1.03" fill="#A3FF12" opacity="0" stroke="#37421f" stroke-width=".55" style="--dx:0px;--dy:-2.56px;--drift:6.62s;--phase:-6.93s"/><rect data-particle="1" class="lcd-particle" x="44.77" y="32.67" width="1.82" height="1.82" fill="#E4E4E7" opacity="0" stroke="#37421f" stroke-width=".55" style="--dx:0px;--dy:-1.09px;--drift:11.25s;--phase:-9.35s"/><rect data-particle="2" class="lcd-particle" x="28.69" y="3.98" width="1.23" height="1.23" fill="#8A8A8A" opacity="0" stroke="#37421f" stroke-width=".55" style="--dx:2.86px;--dy:0px;--drift:5.94s;--phase:-2.31s"/></g></svg>

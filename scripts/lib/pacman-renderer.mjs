@@ -171,5 +171,5 @@ export function renderArena(calendar = null, game = { tracks: [], consumed: [] }
     ${nodes.join('\n    ')}
   </g>
 </svg>
-`, { width:960, height:285, cycle:31, delay:-5 }), { name:'contribution', numeric:true });
+`, { width:960, height:285, name:'contribution', count:20, fullSignal:true, cycle:31, delay:-5 }), { name:'contribution', numeric:true });
 }

@@ -65,7 +65,7 @@ function card(title, description, body, hero, metadata = '') {
     '  </g>',
     '</svg>',
     '',
-  ].join('\n'), { width:480, height:340, cycle:name === 'stats' ? 19 : 23 }), { name, numeric:true });
+  ].join('\n'), { width:480, height:340, name, count:12, fullSignal:true, cycle:name === 'stats' ? 19 : 23 }), { name, numeric:true });
 }
 
 const format = new Intl.NumberFormat('en-US');

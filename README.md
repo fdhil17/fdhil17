@@ -15,7 +15,62 @@
 </p>
 
 <p align="center">
-  <img src="./assets/headers/tech-stack.svg" width="100%" alt="fdhil17@arcade:~$ ls ./tech-stack. CORE TECH STACKS: PHP, Laravel, Python, MySQL, PostgreSQL, Redis, Docker, Jenkins, Azure, Linux, Node.js. OTHER TECH STACKS: HTML, CSS, JavaScript, Three.js, Vite, GraphQL, Nginx, Bootstrap, Hasura, Streamlit, Railway, Tailwind CSS, React. DEVELOPMENT TOOLS: Git, GitHub, VS Code, Postman, Figma, GitHub Actions, PowerShell, Visual Studio, Bash, npm.">
+  <img src="./assets/headers/tech-stack.svg" width="100%" alt="fdhil17@arcade:~$ ls ./tech-stack. Section 02.">
+</p>
+
+<p align="center">
+  <img src="./assets/tech/core-heading.svg" width="344" alt="CORE TECH STACKS">
+</p>
+
+<p align="center">
+  <a href="https://www.php.net/"><img src="./assets/tech/php.svg" width="48" height="48" alt="PHP"></a>
+  <a href="https://laravel.com/"><img src="./assets/tech/laravel.svg" width="48" height="48" alt="Laravel"></a>
+  <a href="https://www.python.org/"><img src="./assets/tech/python.svg" width="48" height="48" alt="Python"></a>
+  <a href="https://www.mysql.com/"><img src="./assets/tech/mysql.svg" width="48" height="48" alt="MySQL"></a>
+  <a href="https://www.postgresql.org/"><img src="./assets/tech/postgresql.svg" width="48" height="48" alt="PostgreSQL"></a>
+  <a href="https://redis.io/"><img src="./assets/tech/redis.svg" width="48" height="48" alt="Redis"></a>
+  <a href="https://www.docker.com/"><img src="./assets/tech/docker.svg" width="48" height="48" alt="Docker"></a>
+  <a href="https://www.jenkins.io/"><img src="./assets/tech/jenkins.svg" width="48" height="48" alt="Jenkins"></a>
+  <a href="https://azure.microsoft.com/"><img src="./assets/tech/azure.svg" width="48" height="48" alt="Azure"></a>
+  <a href="https://www.kernel.org/"><img src="./assets/tech/linux.svg" width="48" height="48" alt="Linux"></a>
+  <a href="https://nodejs.org/"><img src="./assets/tech/node-js.svg" width="48" height="48" alt="Node.js"></a>
+</p>
+
+<p align="center">
+  <img src="./assets/tech/other-heading.svg" width="344" alt="OTHER TECH STACKS">
+</p>
+
+<p align="center">
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="./assets/tech/html.svg" width="48" height="48" alt="HTML"></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="./assets/tech/css.svg" width="48" height="48" alt="CSS"></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="./assets/tech/javascript.svg" width="48" height="48" alt="JavaScript"></a>
+  <a href="https://threejs.org/"><img src="./assets/tech/three-js.svg" width="48" height="48" alt="Three.js"></a>
+  <a href="https://vite.dev/"><img src="./assets/tech/vite.svg" width="48" height="48" alt="Vite"></a>
+  <a href="https://graphql.org/"><img src="./assets/tech/graphql.svg" width="48" height="48" alt="GraphQL"></a>
+  <a href="https://nginx.org/"><img src="./assets/tech/nginx.svg" width="48" height="48" alt="Nginx"></a>
+  <a href="https://getbootstrap.com/"><img src="./assets/tech/bootstrap.svg" width="48" height="48" alt="Bootstrap"></a>
+  <a href="https://hasura.io/"><img src="./assets/tech/hasura.svg" width="48" height="48" alt="Hasura"></a>
+  <a href="https://streamlit.io/"><img src="./assets/tech/streamlit.svg" width="48" height="48" alt="Streamlit"></a>
+  <a href="https://railway.com/"><img src="./assets/tech/railway.svg" width="48" height="48" alt="Railway"></a>
+  <a href="https://tailwindcss.com/"><img src="./assets/tech/tailwind-css.svg" width="48" height="48" alt="Tailwind CSS"></a>
+  <a href="https://react.dev/"><img src="./assets/tech/react.svg" width="48" height="48" alt="React"></a>
+</p>
+
+<p align="center">
+  <img src="./assets/tech/tools-heading.svg" width="344" alt="DEVELOPMENT TOOLS">
+</p>
+
+<p align="center">
+  <a href="https://git-scm.com/"><img src="./assets/tech/git.svg" width="48" height="48" alt="Git"></a>
+  <a href="https://github.com/"><img src="./assets/tech/github.svg" width="48" height="48" alt="GitHub"></a>
+  <a href="https://code.visualstudio.com/"><img src="./assets/tech/vs-code.svg" width="48" height="48" alt="VS Code"></a>
+  <a href="https://www.postman.com/"><img src="./assets/tech/postman.svg" width="48" height="48" alt="Postman"></a>
+  <a href="https://www.figma.com/"><img src="./assets/tech/figma.svg" width="48" height="48" alt="Figma"></a>
+  <a href="https://docs.github.com/en/actions"><img src="./assets/tech/github-actions.svg" width="48" height="48" alt="GitHub Actions"></a>
+  <a href="https://learn.microsoft.com/powershell/"><img src="./assets/tech/powershell.svg" width="48" height="48" alt="PowerShell"></a>
+  <a href="https://visualstudio.microsoft.com/"><img src="./assets/tech/visual-studio.svg" width="48" height="48" alt="Visual Studio"></a>
+  <a href="https://www.gnu.org/software/bash/manual/bash.html"><img src="./assets/tech/bash.svg" width="48" height="48" alt="Bash"></a>
+  <a href="https://docs.npmjs.com/"><img src="./assets/tech/npm.svg" width="48" height="48" alt="npm"></a>
 </p>
 
 <p align="center">

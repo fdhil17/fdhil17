@@ -1,11 +1,13 @@
+import { lcdLayers } from './lcd-effects.mjs';
+
 // The native image is always present. Short-lived, clipped copies carry the signal distortion.
-export function withCrt(svg, { width, height, cycle = 19, delay = 0 }) {
+export function withCrt(svg, { width, height, cycle = 19, delay = 0, name = 'arcade', count = 8, transparent = false, fullSignal = false }) {
   const split = svg.indexOf('</defs>') + '</defs>'.length;
   if (split < '</defs>'.length || !svg.trimEnd().endsWith('</svg>')) {
     throw new Error('CRT effects require a standalone SVG with defs');
   }
   const band = Math.max(2, Math.round(height * .026));
-  const inset = width > 300 ? 11 : 6;
+  const inset = transparent ? 0 : width > 300 ? 11 : 6;
   const y = [Math.round(height * .31), Math.round(height * .59), Math.round(height * .76)];
   const gate = '0%,75%,76.7%,100% { opacity:0 } 75.1%,76.55% { opacity:1 }';
   const styles = `<style>
@@ -25,7 +27,7 @@ export function withCrt(svg, { width, height, cycle = 19, delay = 0 }) {
       94%,100% { transform:translateY(${height + 24}px); opacity:0; }
     }
     @media (prefers-reduced-motion: reduce) {
-      .signal-slice, .signal-copy, .signal-sweep { animation:none; }
+      * { animation:none!important; }
       .signal-slice, .signal-sweep { display:none; }
     }
   </style>`;
@@ -51,5 +53,5 @@ export function withCrt(svg, { width, height, cycle = 19, delay = 0 }) {
     '    <use class="signal-copy" href="#fdhil-crt-image"/>\n' +
     '    <g fill="#A3FF12" opacity=".16">' + y.map(top => '<rect x="' + inset + '" y="' + top +
       '" width="' + (width - inset * 2) + '" height="1"/>').join('') + '</g>\n' +
-    '    ' + pixels + '\n  </g>\n' + svg.slice(end);
+    '    ' + pixels + '\n  </g>\n' + lcdLayers({name,width,height,inset,count,transparent,fullSignal}) + svg.slice(end);
 }

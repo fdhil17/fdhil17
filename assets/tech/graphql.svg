@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-labelledby="title description"><title id="title">GraphQL</title><desc id="description">GraphQL</desc><defs></defs>
+  <style>
+    .signal-sweep { animation: signal-sweep 15.098399999999998s linear -5.61s infinite; }
+    .signal-slice { animation: signal-gate 20.97s step-end -5.61s infinite; }
+    .signal-copy { animation: signal-shift 20.97s step-end -5.61s infinite; }
+    @keyframes signal-gate { 0%,75%,76.7%,100% { opacity:0 } 75.1%,76.55% { opacity:1 } }
+    @keyframes signal-shift {
+      0%,75%,76.7%,100% { transform:translate(0,0); }
+      75.1% { transform:translate(7px,-1px); }
+      75.7% { transform:translate(-5px,1px); }
+      76.1% { transform:translate(3px,0); }
+    }
+    @keyframes signal-sweep {
+      0%,50% { transform:translateY(0); opacity:0; }
+      56%,83% { opacity:.52; }
+      94%,100% { transform:translateY(72px); opacity:0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation:none!important; }
+      .signal-slice, .signal-sweep { display:none; }
+    }
+  </style>
+  <defs><linearGradient id="fdhil-crt-sweep" x2="0" y2="1"><stop stop-color="#A3FF12" stop-opacity="0"/><stop offset=".52" stop-color="#A3FF12" stop-opacity=".045"/><stop offset="1" stop-color="#A3FF12" stop-opacity="0"/></linearGradient><clipPath id="fdhil-crt-screen"><rect x="0" y="0" width="48" height="48"/></clipPath><clipPath id="fdhil-crt-bands"><rect x="0" y="15" width="48" height="2"/><rect x="0" y="28" width="48" height="2"/><rect x="0" y="36" width="48" height="2"/></clipPath></defs>
+  <g id="fdhil-crt-image"><style>.tech-logo{animation:tech-reveal .32s ease-out backwards}@keyframes tech-reveal{from{opacity:.65}to{opacity:1}}@media(prefers-reduced-motion:reduce){.tech-logo{animation:none}}</style><g class="tech-logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none" version="1.1" x="5" y="5" width="38" height="38">
+
+        <g transform="translate(0, 0)">
+          <svg width="256" height="256" fill="none" viewBox="0 0 256 256"><rect width="256" height="256" fill="#242938" rx="60" /><path fill="#E535AB" d="M47.8621 176.192L55.2041 180.431L136.997 38.7664L129.655 34.5274L47.8621 176.192Z" /><path fill="#E535AB" d="M209.766 164.875H46.1809V173.353H209.766V164.875Z" /><path fill="#E535AB" d="M49.4177 169.637L131.241 216.879L135.48 209.537L53.6567 162.295L49.4177 169.637Z" /><path fill="#E535AB" d="M120.498 46.5121L202.321 93.7542L206.56 86.4122L124.737 39.1701L120.498 46.5121Z" /><path fill="#E535AB" d="M49.4404 86.3797L53.6794 93.7217L135.503 46.4796L131.264 39.1376L49.4404 86.3797Z" /><path fill="#E535AB" d="M119.02 38.7675L200.812 180.432L208.154 176.193L126.362 34.5285L119.02 38.7675Z" /><path fill="#E535AB" d="M61.145 80.7577H52.667V175.242H61.145V80.7577Z" /><path fill="#E535AB" d="M203.331 80.7577H194.853V175.242H203.331V80.7577Z" /><path fill="#E535AB" d="M126.095 206.877L129.798 213.291L200.962 172.203L197.259 165.79L126.095 206.877Z" /><path fill="#E535AB" d="M214.567 178C209.664 186.529 198.734 189.44 190.205 184.537C181.676 179.634 178.765 168.705 183.668 160.176C188.571 151.646 199.501 148.735 208.03 153.638C216.61 158.592 219.521 169.471 214.567 178Z" /><path fill="#E535AB" d="M72.2789 95.8244C67.3759 104.353 56.4464 107.265 47.9173 102.362C39.3882 97.4587 36.4771 86.5292 41.38 78.0001C46.283 69.4709 57.2125 66.5598 65.7416 71.4628C74.2707 76.4168 77.1819 87.2953 72.2789 95.8244Z" /><path fill="#E535AB" d="M41.431 178C36.5281 169.471 39.4392 158.592 47.9683 153.638C56.4974 148.735 67.3759 151.646 72.3299 160.176C77.2329 168.705 74.3217 179.583 65.7926 184.537C57.2124 189.44 46.334 186.529 41.431 178Z" /><path fill="#E535AB" d="M183.719 95.8244C178.816 87.2953 181.727 76.4168 190.256 71.4628C198.786 66.5598 209.664 69.4709 214.618 78.0001C219.521 86.5292 216.61 97.4076 208.081 102.362C199.552 107.265 188.622 104.353 183.719 95.8244Z" /><path fill="#E535AB" d="M127.999 228C118.142 228 110.175 220.033 110.175 210.176C110.175 200.319 118.142 192.351 127.999 192.351C137.856 192.351 145.823 200.319 145.823 210.176C145.823 219.982 137.856 228 127.999 228Z" /><path fill="#E535AB" d="M127.999 63.6486C118.142 63.6486 110.175 55.6813 110.175 45.8243C110.175 35.9673 118.142 28 127.999 28C137.856 28 145.823 35.9673 145.823 45.8243C145.823 55.6813 137.856 63.6486 127.999 63.6486Z" /></svg>
+        </g>
+
+  </svg></g>  </g>
+  <g clip-path="url(#fdhil-crt-screen)" aria-hidden="true"><rect class="signal-sweep" x="0" y="-24" width="48" height="24" opacity="0" fill="url(#fdhil-crt-sweep)"/></g>
+  <g class="signal-slice" clip-path="url(#fdhil-crt-bands)" opacity="0" aria-hidden="true" pointer-events="none">
+    <use href="#fdhil-crt-image" x="-3" opacity=".46"/>
+    <use class="signal-copy" href="#fdhil-crt-image"/>
+    <g fill="#A3FF12" opacity=".16"><rect x="0" y="15" width="48" height="1"/><rect x="0" y="28" width="48" height="1"/><rect x="0" y="36" width="48" height="1"/></g>
+    <rect x="4" y="15" width="2" height="1" fill="#E4E4E7" opacity=".64"/><rect x="13" y="29" width="3" height="1" fill="#A3FF12" opacity=".64"/><rect x="21" y="36" width="4" height="1" fill="#E4E4E7" opacity=".64"/><rect x="30" y="16" width="5" height="1" fill="#A3FF12" opacity=".64"/><rect x="38" y="28" width="6" height="1" fill="#E4E4E7" opacity=".64"/><rect x="47" y="37" width="2" height="1" fill="#A3FF12" opacity=".64"/><rect x="7" y="15" width="3" height="1" fill="#E4E4E7" opacity=".64"/><rect x="15" y="29" width="4" height="1" fill="#A3FF12" opacity=".64"/><rect x="24" y="36" width="5" height="1" fill="#E4E4E7" opacity=".64"/>
+  </g>
+<style>
+.lcd-particle { animation:lcd-drift var(--drift) ease-in-out var(--phase) infinite; }
+@keyframes lcd-drift {
+  0%,100% { transform:translate(0,0); opacity:.16; }
+  50% { transform:translate(var(--dx),var(--dy)); opacity:.67; }
+}
+@media (prefers-reduced-motion: reduce) { .lcd-particle { animation:none; } }</style><g aria-hidden="true" pointer-events="none"><rect data-particle="0" class="lcd-particle" x="2.49" y="14.40" width="2.07" height="2.07" fill="#A3FF12" opacity="0" stroke="#37421f" stroke-width=".55" style="--dx:0px;--dy:-1.81px;--drift:8.53s;--phase:-4.66s"/><rect data-particle="1" class="lcd-particle" x="44.83" y="16.24" width="2.10" height="2.10" fill="#E4E4E7" opacity="0" stroke="#37421f" stroke-width=".55" style="--dx:0px;--dy:-1.79px;--drift:11.38s;--phase:-0.80s"/><rect data-particle="2" class="lcd-particle" x="7.41" y="2.68" width="1.26" height="1.26" fill="#8A8A8A" opacity="0" stroke="#37421f" stroke-width=".55" style="--dx:2.91px;--dy:0px;--drift:6.30s;--phase:-4.48s"/></g></svg>

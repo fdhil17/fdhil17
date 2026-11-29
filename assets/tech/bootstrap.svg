@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-labelledby="title description"><title id="title">Bootstrap</title><desc id="description">Bootstrap</desc><defs></defs>
+  <style>
+    .signal-sweep { animation: signal-sweep 15.688799999999999s linear -6.2700000000000005s infinite; }
+    .signal-slice { animation: signal-gate 21.79s step-end -6.2700000000000005s infinite; }
+    .signal-copy { animation: signal-shift 21.79s step-end -6.2700000000000005s infinite; }
+    @keyframes signal-gate { 0%,75%,76.7%,100% { opacity:0 } 75.1%,76.55% { opacity:1 } }
+    @keyframes signal-shift {
+      0%,75%,76.7%,100% { transform:translate(0,0); }
+      75.1% { transform:translate(7px,-1px); }
+      75.7% { transform:translate(-5px,1px); }
+      76.1% { transform:translate(3px,0); }
+    }
+    @keyframes signal-sweep {
+      0%,50% { transform:translateY(0); opacity:0; }
+      56%,83% { opacity:.52; }
+      94%,100% { transform:translateY(72px); opacity:0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation:none!important; }
+      .signal-slice, .signal-sweep { display:none; }
+    }
+  </style>
+  <defs><linearGradient id="fdhil-crt-sweep" x2="0" y2="1"><stop stop-color="#A3FF12" stop-opacity="0"/><stop offset=".52" stop-color="#A3FF12" stop-opacity=".045"/><stop offset="1" stop-color="#A3FF12" stop-opacity="0"/></linearGradient><clipPath id="fdhil-crt-screen"><rect x="0" y="0" width="48" height="48"/></clipPath><clipPath id="fdhil-crt-bands"><rect x="0" y="15" width="48" height="2"/><rect x="0" y="28" width="48" height="2"/><rect x="0" y="36" width="48" height="2"/></clipPath></defs>
+  <g id="fdhil-crt-image"><style>.tech-logo{animation:tech-reveal .32s ease-out backwards}@keyframes tech-reveal{from{opacity:.65}to{opacity:1}}@media(prefers-reduced-motion:reduce){.tech-logo{animation:none}}</style><g class="tech-logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none" version="1.1" x="5" y="5" width="38" height="38">
+
+        <g transform="translate(0, 0)">
+          <svg width="256" height="256" fill="none" viewBox="0 0 256 256"><rect width="256" height="256" fill="url(#mod-18-paint0_linear_158_100)" rx="60" /><g filter="url(#mod-18-filter0_d_158_100)"><path fill="url(#mod-18-paint1_linear_158_100)" d="M131.97 196.157C161.646 196.157 179.529 181.626 179.529 157.66C179.529 139.543 166.77 126.428 147.823 124.351V123.597C161.743 121.332 172.666 108.405 172.666 93.9689C172.666 73.3992 156.427 60 131.68 60H76V196.157H131.97ZM97.6533 77.2674H126.46C142.12 77.2674 151.013 84.2497 151.013 96.8935C151.013 110.387 140.67 117.935 121.917 117.935H97.6533V77.2674V77.2674ZM97.6533 178.89V134.071H126.266C146.76 134.071 157.393 141.619 157.393 156.339C157.393 171.058 147.05 178.89 127.523 178.89H97.6533V178.89Z" /><path stroke="#fff" stroke-width="2" d="M131.97 196.157C161.646 196.157 179.529 181.626 179.529 157.66C179.529 139.543 166.77 126.428 147.823 124.351V123.597C161.743 121.332 172.666 108.405 172.666 93.9689C172.666 73.3992 156.427 60 131.68 60H76V196.157H131.97ZM97.6533 77.2674H126.46C142.12 77.2674 151.013 84.2497 151.013 96.8935C151.013 110.387 140.67 117.935 121.917 117.935H97.6533V77.2674V77.2674ZM97.6533 178.89V134.071H126.266C146.76 134.071 157.393 141.619 157.393 156.339C157.393 171.058 147.05 178.89 127.523 178.89H97.6533V178.89Z" /></g><defs><filter id="mod-18-filter0_d_158_100" width="137.529" height="170.157" x="59" y="47" color-interpolation-filters="sRGB" filterUnits="userSpaceOnUse"><feFlood flood-opacity="0" result="BackgroundImageFix" /><feColorMatrix in="SourceAlpha" result="hardAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" /><feOffset dy="4" /><feGaussianBlur stdDeviation="8" /><feColorMatrix type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0.15 0" /><feBlend in2="BackgroundImageFix" mode="normal" result="effect1_dropShadow_158_100" /><feBlend in="SourceGraphic" in2="effect1_dropShadow_158_100" mode="normal" result="shape" /></filter><linearGradient id="mod-18-paint0_linear_158_100" x1="0" x2="256" y1="0" y2="256" gradientUnits="userSpaceOnUse"><stop stop-color="#9013FE" /><stop offset="1" stop-color="#6B11F4" /></linearGradient><linearGradient id="mod-18-paint1_linear_158_100" x1="85.793" x2="148.541" y1="68.962" y2="175.084" gradientUnits="userSpaceOnUse"><stop stop-color="#fff" /><stop offset="1" stop-color="#F1E5FC" /></linearGradient></defs></svg>
+        </g>
+
+  </svg></g>  </g>
+  <g clip-path="url(#fdhil-crt-screen)" aria-hidden="true"><rect class="signal-sweep" x="0" y="-24" width="48" height="24" opacity="0" fill="url(#fdhil-crt-sweep)"/></g>
+  <g class="signal-slice" clip-path="url(#fdhil-crt-bands)" opacity="0" aria-hidden="true" pointer-events="none">
+    <use href="#fdhil-crt-image" x="-3" opacity=".46"/>
+    <use class="signal-copy" href="#fdhil-crt-image"/>
+    <g fill="#A3FF12" opacity=".16"><rect x="0" y="15" width="48" height="1"/><rect x="0" y="28" width="48" height="1"/><rect x="0" y="36" width="48" height="1"/></g>
+    <rect x="4" y="15" width="2" height="1" fill="#E4E4E7" opacity=".64"/><rect x="13" y="29" width="3" height="1" fill="#A3FF12" opacity=".64"/><rect x="21" y="36" width="4" height="1" fill="#E4E4E7" opacity=".64"/><rect x="30" y="16" width="5" height="1" fill="#A3FF12" opacity=".64"/><rect x="38" y="28" width="6" height="1" fill="#E4E4E7" opacity=".64"/><rect x="47" y="37" width="2" height="1" fill="#A3FF12" opacity=".64"/><rect x="7" y="15" width="3" height="1" fill="#E4E4E7" opacity=".64"/><rect x="15" y="29" width="4" height="1" fill="#A3FF12" opacity=".64"/><rect x="24" y="36" width="5" height="1" fill="#E4E4E7" opacity=".64"/>
+  </g>
+<style>
+.lcd-particle { animation:lcd-drift var(--drift) ease-in-out var(--phase) infinite; }
+@keyframes lcd-drift {
+  0%,100% { transform:translate(0,0); opacity:.16; }
+  50% { transform:translate(var(--dx),var(--dy)); opacity:.67; }
+}
+@media (prefers-reduced-motion: reduce) { .lcd-particle { animation:none; } }</style><g aria-hidden="true" pointer-events="none"><rect data-particle="0" class="lcd-particle" x="3.63" y="37.35" width="2.07" height="2.07" fill="#A3FF12" opacity="0" stroke="#37421f" stroke-width=".55" style="--dx:0px;--dy:-2.98px;--drift:8.64s;--phase:-8.14s"/><rect data-particle="1" class="lcd-particle" x="44.75" y="36.24" width="1.81" height="1.81" fill="#E4E4E7" opacity="0" stroke="#37421f" stroke-width=".55" style="--dx:0px;--dy:-1.37px;--drift:9.70s;--phase:-9.24s"/><rect data-particle="2" class="lcd-particle" x="14.70" y="3.61" width="2.14" height="2.14" fill="#8A8A8A" opacity="0" stroke="#37421f" stroke-width=".55" style="--dx:1.90px;--dy:0px;--drift:6.40s;--phase:-6.37s"/></g></svg>

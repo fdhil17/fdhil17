@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="48" height="48" viewBox="0 0 48 48" role="img" aria-labelledby="title description"><title id="title">React</title><desc id="description">React</desc><defs></defs>
+  <style>
+    .signal-sweep { animation: signal-sweep 17.1648s linear -7.92s infinite; }
+    .signal-slice { animation: signal-gate 23.84s step-end -7.92s infinite; }
+    .signal-copy { animation: signal-shift 23.84s step-end -7.92s infinite; }
+    @keyframes signal-gate { 0%,75%,76.7%,100% { opacity:0 } 75.1%,76.55% { opacity:1 } }
+    @keyframes signal-shift {
+      0%,75%,76.7%,100% { transform:translate(0,0); }
+      75.1% { transform:translate(7px,-1px); }
+      75.7% { transform:translate(-5px,1px); }
+      76.1% { transform:translate(3px,0); }
+    }
+    @keyframes signal-sweep {
+      0%,50% { transform:translateY(0); opacity:0; }
+      56%,83% { opacity:.52; }
+      94%,100% { transform:translateY(72px); opacity:0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      * { animation:none!important; }
+      .signal-slice, .signal-sweep { display:none; }
+    }
+  </style>
+  <defs><linearGradient id="fdhil-crt-sweep" x2="0" y2="1"><stop stop-color="#A3FF12" stop-opacity="0"/><stop offset=".52" stop-color="#A3FF12" stop-opacity=".045"/><stop offset="1" stop-color="#A3FF12" stop-opacity="0"/></linearGradient><clipPath id="fdhil-crt-screen"><rect x="0" y="0" width="48" height="48"/></clipPath><clipPath id="fdhil-crt-bands"><rect x="0" y="15" width="48" height="2"/><rect x="0" y="28" width="48" height="2"/><rect x="0" y="36" width="48" height="2"/></clipPath></defs>
+  <g id="fdhil-crt-image"><style>.tech-logo{animation:tech-reveal .32s ease-out backwards}@keyframes tech-reveal{from{opacity:.65}to{opacity:1}}@media(prefers-reduced-motion:reduce){.tech-logo{animation:none}}</style><g class="tech-logo"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" fill="none" version="1.1" x="5" y="5" width="38" height="38">
+
+        <g transform="translate(0, 0)">
+          <svg width="256" height="256" fill="none" viewBox="0 0 256 256"><rect width="256" height="256" fill="#242938" rx="60" /><path fill="#00D8FF" d="M128.001 146.951C138.305 146.951 146.657 138.598 146.657 128.295C146.657 117.992 138.305 109.639 128.001 109.639C117.698 109.639 109.345 117.992 109.345 128.295C109.345 138.598 117.698 146.951 128.001 146.951Z" /><path fill-rule="evenodd" stroke="#00D8FF" stroke-width="8.911" d="M128.002 90.3633C153.05 90.3633 176.319 93.9575 193.864 99.9976C215.003 107.275 228 118.306 228 128.295C228 138.704 214.226 150.423 191.525 157.944C174.363 163.63 151.779 166.598 128.002 166.598C103.624 166.598 80.5389 163.812 63.1834 157.881C41.2255 150.376 28 138.506 28 128.295C28 118.387 40.4096 107.441 61.2515 100.175C78.8617 94.0353 102.705 90.3633 127.998 90.3633H128.002Z" clip-rule="evenodd" /><path fill-rule="evenodd" stroke="#00D8FF" stroke-width="8.911" d="M94.9811 109.438C107.495 87.7402 122.232 69.3783 136.23 57.1971C153.094 42.5206 169.144 36.7728 177.796 41.7623C186.813 46.9623 190.084 64.7496 185.259 88.1712C181.614 105.879 172.9 126.925 161.021 147.523C148.842 168.641 134.897 187.247 121.09 199.315C103.619 214.587 86.7284 220.114 77.8833 215.013C69.3003 210.067 66.0181 193.846 70.1356 172.161C73.6145 153.838 82.3451 131.349 94.977 109.438L94.9811 109.438Z" clip-rule="evenodd" /><path fill-rule="evenodd" stroke="#00D8FF" stroke-width="8.911" d="M95.0123 147.578C82.4633 125.904 73.9194 103.962 70.3531 85.7517C66.0602 63.8109 69.0954 47.0355 77.7401 42.0315C86.7485 36.8163 103.792 42.866 121.674 58.7437C135.194 70.7479 149.077 88.8052 160.99 109.383C173.204 130.481 182.358 151.856 185.919 169.844C190.425 192.608 186.778 210.001 177.941 215.116C169.367 220.08 153.676 214.825 136.945 200.427C122.809 188.263 107.685 169.468 95.0123 147.578Z" clip-rule="evenodd" /></svg>
+        </g>
+
+  </svg></g>  </g>
+  <g clip-path="url(#fdhil-crt-screen)" aria-hidden="true"><rect class="signal-sweep" x="0" y="-24" width="48" height="24" opacity="0" fill="url(#fdhil-crt-sweep)"/></g>
+  <g class="signal-slice" clip-path="url(#fdhil-crt-bands)" opacity="0" aria-hidden="true" pointer-events="none">
+    <use href="#fdhil-crt-image" x="-3" opacity=".46"/>
+    <use class="signal-copy" href="#fdhil-crt-image"/>
+    <g fill="#A3FF12" opacity=".16"><rect x="0" y="15" width="48" height="1"/><rect x="0" y="28" width="48" height="1"/><rect x="0" y="36" width="48" height="1"/></g>
+    <rect x="4" y="15" width="2" height="1" fill="#E4E4E7" opacity=".64"/><rect x="13" y="29" width="3" height="1" fill="#A3FF12" opacity=".64"/><rect x="21" y="36" width="4" height="1" fill="#E4E4E7" opacity=".64"/><rect x="30" y="16" width="5" height="1" fill="#A3FF12" opacity=".64"/><rect x="38" y="28" width="6" height="1" fill="#E4E4E7" opacity=".64"/><rect x="47" y="37" width="2" height="1" fill="#A3FF12" opacity=".64"/><rect x="7" y="15" width="3" height="1" fill="#E4E4E7" opacity=".64"/><rect x="15" y="29" width="4" height="1" fill="#A3FF12" opacity=".64"/><rect x="24" y="36" width="5" height="1" fill="#E4E4E7" opacity=".64"/>
+  </g>
+<style>
+.lcd-particle { animation:lcd-drift var(--drift) ease-in-out var(--phase) infinite; }
+@keyframes lcd-drift {
+  0%,100% { transform:translate(0,0); opacity:.16; }
+  50% { transform:translate(var(--dx),var(--dy)); opacity:.67; }
+}
+@media (prefers-reduced-motion: reduce) { .lcd-particle { animation:none; } }</style><g aria-hidden="true" pointer-events="none"><rect data-particle="0" class="lcd-particle" x="2.18" y="20.83" width="2.10" height="2.10" fill="#A3FF12" opacity="0" stroke="#37421f" stroke-width=".55" style="--dx:0px;--dy:-2.47px;--drift:7.18s;--phase:-7.74s"/><rect data-particle="1" class="lcd-particle" x="45.24" y="42.67" width="2.06" height="2.06" fill="#E4E4E7" opacity="0" stroke="#37421f" stroke-width=".55" style="--dx:0px;--dy:-2.73px;--drift:4.86s;--phase:-6.04s"/><rect data-particle="2" class="lcd-particle" x="15.52" y="3.60" width="1.79" height="1.79" fill="#8A8A8A" opacity="0" stroke="#37421f" stroke-width=".55" style="--dx:2.22px;--dy:0px;--drift:10.88s;--phase:-4.48s"/></g></svg>

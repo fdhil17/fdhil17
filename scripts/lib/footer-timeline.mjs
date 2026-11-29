@@ -5,6 +5,13 @@ export const passes = [
   { start:11.35, end:16.0, from:810, to:110, y:127, direction:-1 },
 ];
 export const footerGameOver = 16.15;
+export const footerPower = {
+  tear: [17.03, 17.24],
+  signalLost: [17.24, 17.77],
+  dim: [17.35, 17.95],
+  collapse: [17.955, 18.506],
+  lineEnds: 18.772,
+};
 
 export function biteTime(pass, x) {
   const mouthReach = 12;

@@ -30,4 +30,4 @@ The card points to the collaborative project repository. FDHIL17 contributed bac
 
 ## Icon sources and licenses
 
-The technology panel embeds 31 unmodified vector artworks from [Skill Icons](https://github.com/tandpfun/skill-icons), with SVG IDs and references namespaced. The [MIT notice](../assets/tech/SKILL-ICONS-LICENSE.txt) is included. Hasura, Streamlit, and Railway use the [verified fallback assets and notices](../assets/tech/LICENSES.txt).
+The 34 independently linked technology images use transparent animated wrappers. The wrappers embed 31 original vector artworks from [Skill Icons](https://github.com/tandpfun/skill-icons), with SVG IDs and references namespaced. The [MIT notice](../assets/tech/SKILL-ICONS-LICENSE.txt) is included. Hasura, Streamlit, and Railway use the [verified fallback assets and notices](../assets/tech/LICENSES.txt).
