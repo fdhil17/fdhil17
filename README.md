@@ -39,6 +39,10 @@
 </p>
 
 <p align="center">
+  <a href="https://github.com/fdhil17?tab=repositories"><img src="./assets/projects/view-all.svg" width="100%" alt="View all repositories on the FDHIL17 GitHub profile"></a>
+</p>
+
+<p align="center">
   <img src="./assets/headers/contributions.svg" width="100%" alt="Contribution Arcade, section 05. Arcade terminal command: fdhil17@arcade:~$ ./pacman --contributions">
 </p>
 

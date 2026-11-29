@@ -1,5 +1,6 @@
 import { createHash } from 'node:crypto';
 import { withCrt } from './crt-effects.mjs';
+import { animateTypography } from './text-animation.mjs';
 
 export const escapeXml = value => String(value).replace(/[<>&"']/g, char =>
   ({ '<': '&lt;', '>': '&gt;', '&': '&amp;', '"': '&quot;', "'": '&apos;' })[char]);
@@ -28,7 +29,8 @@ function bitmap(title, hero) {
 }
 
 function card(title, description, body, hero, metadata = '') {
-  return withCrt([
+  const name = title === 'PLAYER STATISTICS' ? 'stats' : 'languages';
+  return animateTypography(withCrt([
     '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 340" width="480" height="340" role="img" aria-labelledby="title description"' + metadata + '>',
     '  <title id="title">' + escapeXml(title) + '</title>',
     '  <desc id="description">' + escapeXml(description) + '</desc>',
@@ -56,14 +58,14 @@ function card(title, description, body, hero, metadata = '') {
     '  <rect x="10" y="9" width="460" height="322" fill="url(#scanlines)"/>',
     '  <path d="M4 15V4h12 M464 4h12v11 M4 325v11h12 M464 336h12v-11" fill="none" stroke="#A3FF12" stroke-width="1.5"/>',
     '  <g transform="translate(26 24)" fill="#E4E4E7" aria-hidden="true">',
-    bitmap(title, hero),
+    '    <text x="0" y="21" font-size="24">' + escapeXml(title) + '</text>',
     '  </g>',
     '  <g fill="#E4E4E7" font-family="ui-monospace, Consolas, monospace">',
     ...body,
     '  </g>',
     '</svg>',
     '',
-  ].join('\n'), { width:480, height:340, cycle:title === 'PLAYER STATISTICS' ? 19 : 23 });
+  ].join('\n'), { width:480, height:340, cycle:name === 'stats' ? 19 : 23 }), { name, numeric:true });
 }
 
 const format = new Intl.NumberFormat('en-US');

@@ -47,6 +47,25 @@
     <path id="glyph-I" transform="scale(.3 .3)" d="M0 0h30v6h-30z M12 6h6v6h-6z M12 12h6v6h-6z M12 18h6v6h-6z M12 24h6v6h-6z M12 30h6v6h-6z M0 36h30v6h-30z"/>
     <path id="glyph-L" transform="scale(.3 .3)" d="M0 0h6v6h-6z M0 6h6v6h-6z M0 12h6v6h-6z M0 18h6v6h-6z M0 24h6v6h-6z M0 30h6v6h-6z M0 36h30v6h-30z"/>
   </defs>
+<defs><path id="bitmap-64" d="M6 0h18v6h-18z M0 6h6v6h-6z M24 6h6v6h-6z M0 12h6v6h-6z M12 12h18v6h-18z M0 18h6v6h-6z M12 18h18v6h-18z M0 24h6v6h-6z M0 30h6v6h-6z M6 36h24v6h-24z" transform="scale(.4 .5)"/>
+<path id="bitmap-93" d=" M2.4 0h2.4v3h-2.4z M4.8 0h2.4v3h-2.4z M7.2 0h2.4v3h-2.4z     M7.2 3h2.4v3h-2.4z     M7.2 6h2.4v3h-2.4z     M7.2 9h2.4v3h-2.4z     M7.2 12h2.4v3h-2.4z     M7.2 15h2.4v3h-2.4z   M2.4 18h2.4v3h-2.4z M4.8 18h2.4v3h-2.4z M7.2 18h2.4v3h-2.4z "/>
+<path id="bitmap-91" d=" M2.4 0h2.4v3h-2.4z M4.8 0h2.4v3h-2.4z M7.2 0h2.4v3h-2.4z   M2.4 3h2.4v3h-2.4z     M2.4 6h2.4v3h-2.4z     M2.4 9h2.4v3h-2.4z     M2.4 12h2.4v3h-2.4z     M2.4 15h2.4v3h-2.4z     M2.4 18h2.4v3h-2.4z M4.8 18h2.4v3h-2.4z M7.2 18h2.4v3h-2.4z "/>
+<path id="bitmap-49" d="M12 0h6v6h-6z M6 6h12v6h-12z M12 12h6v6h-6z M12 18h6v6h-6z M12 24h6v6h-6z M12 30h6v6h-6z M6 36h18v6h-18z" transform="scale(.4 .5)"/>
+<path id="bitmap-60" d="    M9.6 0h2.4v3h-2.4z    M7.2 3h2.4v3h-2.4z    M4.8 6h2.4v3h-2.4z    M2.4 9h2.4v3h-2.4z      M4.8 12h2.4v3h-2.4z      M7.2 15h2.4v3h-2.4z      M9.6 18h2.4v3h-2.4z"/>
+<path id="bitmap-88" d="M0 0h6v6h-6z M24 0h6v6h-6z M0 6h6v6h-6z M24 6h6v6h-6z M6 12h6v6h-6z M18 12h6v6h-6z M12 18h6v6h-6z M6 24h6v6h-6z M18 24h6v6h-6z M0 30h6v6h-6z M24 30h6v6h-6z M0 36h6v6h-6z M24 36h6v6h-6z" transform="scale(.4 .5)"/>
+<path id="bitmap-33" d="  M4.8 0h2.4v3h-2.4z     M4.8 3h2.4v3h-2.4z     M4.8 6h2.4v3h-2.4z     M4.8 9h2.4v3h-2.4z     M4.8 12h2.4v3h-2.4z          M4.8 18h2.4v3h-2.4z  "/></defs>
+<style id="bitmap-decoder">.bm-0-real{animation:bm-0-real 22.75s step-end infinite}
+@keyframes bm-0-real{0%{visibility:visible}0.79121%{visibility:hidden}5.53846%,100%{visibility:visible}}
+.bm-0-f0{animation:bm-0-f0 22.75s step-end infinite}
+@keyframes bm-0-f0{0%{visibility:hidden}0.79121%{visibility:visible}1.97802%,100%{visibility:hidden}}
+.bm-0-f1{animation:bm-0-f1 22.75s step-end infinite}
+@keyframes bm-0-f1{0%{visibility:hidden}1.97802%{visibility:visible}3.16484%,100%{visibility:hidden}}
+.bm-0-f2{animation:bm-0-f2 22.75s step-end infinite}
+@keyframes bm-0-f2{0%{visibility:hidden}3.16484%{visibility:visible}4.35165%,100%{visibility:hidden}}
+.bm-0-f3{animation:bm-0-f3 22.75s step-end infinite}
+@keyframes bm-0-f3{0%{visibility:hidden}4.35165%{visibility:visible}5.53846%,100%{visibility:hidden}}
+@media (prefers-reduced-motion: reduce) { .bm-animate {animation:none!important} }</style>
+
   <style>
     .signal-sweep { animation: signal-sweep 14.032799999999998s linear -1.7399999999999998s infinite; }
     .signal-slice { animation: signal-gate 19.49s step-end -1.7399999999999998s infinite; }
@@ -91,13 +110,13 @@
       <path d="m16.5 25 10.5 8 10.5-8"/>
     </g>
   </g>
-  <g transform="translate(52 25.7)" fill="#E4E4E7" aria-hidden="true">
+  <g data-decode="reverse" data-interval="22.75" data-duration="1.08"><g class="bm-0-real bm-animate"><g transform="translate(52 25.7)" fill="#E4E4E7" aria-hidden="true">
     <use href="#glyph-E" x="0"/>
     <use href="#glyph-M" x="11"/>
     <use href="#glyph-A" x="22"/>
     <use href="#glyph-I" x="33"/>
     <use href="#glyph-L" x="44"/>
-  </g>
+  </g></g><g class="bm-0-f0 bm-animate" visibility="hidden" aria-hidden="true"><g transform="translate(52 25.7)" fill="#E4E4E7"><use href="#bitmap-64" transform="translate(0 0) scale(.75 .62)"/><use href="#bitmap-93" transform="translate(11 0) scale(.75 .62)"/><use href="#bitmap-91" transform="translate(22 0) scale(.75 .62)"/><use href="#bitmap-49" transform="translate(33 0) scale(.75 .62)"/><use href="#bitmap-60" transform="translate(44 0) scale(.75 .62)"/></g></g><g class="bm-0-f1 bm-animate" visibility="hidden" aria-hidden="true"><g transform="translate(52 25.7)" fill="#E4E4E7"><use href="#bitmap-93" transform="translate(0 0) scale(.75 .62)"/><use href="#bitmap-88" transform="translate(11 0) scale(.75 .62)"/><use href="#bitmap-49" transform="translate(22 0) scale(.75 .62)"/><use href="#bitmap-64" transform="translate(33 0) scale(.75 .62)"/><use href="#glyph-L" x="44"/></g></g><g class="bm-0-f2 bm-animate" visibility="hidden" aria-hidden="true"><g transform="translate(52 25.7)" fill="#E4E4E7"><use href="#bitmap-88" transform="translate(0 0) scale(.75 .62)"/><use href="#bitmap-33" transform="translate(11 0) scale(.75 .62)"/><use href="#bitmap-64" transform="translate(22 0) scale(.75 .62)"/><use href="#glyph-I" x="33"/><use href="#glyph-L" x="44"/></g></g><g class="bm-0-f3 bm-animate" visibility="hidden" aria-hidden="true"><g transform="translate(52 25.7)" fill="#E4E4E7"><use href="#bitmap-33" transform="translate(0 0) scale(.75 .62)"/><use href="#bitmap-60" transform="translate(11 0) scale(.75 .62)"/><use href="#glyph-A" x="22"/><use href="#glyph-I" x="33"/><use href="#glyph-L" x="44"/></g></g></g>
   <g aria-hidden="true">
     <path class="indicator-shift" d="m158 28 4 4-4 4" fill="none" stroke="#8A8A8A" stroke-width="1.4"/>
     <rect class="led" x="159" y="45" width="3" height="3" fill="#A3FF12" opacity=".56"/>

@@ -48,6 +48,42 @@
     <path id="glyph-103" d="M2.4 6h9.6v3h-9.6z M0 9h2.4v3h-2.4z M9.6 9h2.4v3h-2.4z M0 12h2.4v3h-2.4z M9.6 12h2.4v3h-2.4z M2.4 15h9.6v3h-9.6z M9.6 18h2.4v3h-2.4z M9.6 21h2.4v3h-2.4z M2.4 24h7.2v3h-7.2z"/>
     <path id="glyph-51" d="M0 0h12v3H0z M9.6 3h2.4v6H9.6z M2.4 9h9.6v3H2.4z M9.6 12h2.4v6H9.6z M0 18h12v3H0z"/>
   </defs>
+<defs><path id="bitmap-33" d="  M4.8 0h2.4v3h-2.4z     M4.8 3h2.4v3h-2.4z     M4.8 6h2.4v3h-2.4z     M4.8 9h2.4v3h-2.4z     M4.8 12h2.4v3h-2.4z          M4.8 18h2.4v3h-2.4z  "/>
+<path id="bitmap-88" d="M0 0h6v6h-6z M24 0h6v6h-6z M0 6h6v6h-6z M24 6h6v6h-6z M6 12h6v6h-6z M18 12h6v6h-6z M12 18h6v6h-6z M6 24h6v6h-6z M18 24h6v6h-6z M0 30h6v6h-6z M24 30h6v6h-6z M0 36h6v6h-6z M24 36h6v6h-6z" transform="scale(.4 .5)"/>
+<path id="bitmap-93" d=" M2.4 0h2.4v3h-2.4z M4.8 0h2.4v3h-2.4z M7.2 0h2.4v3h-2.4z     M7.2 3h2.4v3h-2.4z     M7.2 6h2.4v3h-2.4z     M7.2 9h2.4v3h-2.4z     M7.2 12h2.4v3h-2.4z     M7.2 15h2.4v3h-2.4z   M2.4 18h2.4v3h-2.4z M4.8 18h2.4v3h-2.4z M7.2 18h2.4v3h-2.4z "/>
+<path id="bitmap-64" d="M6 0h18v6h-18z M0 6h6v6h-6z M24 6h6v6h-6z M0 12h6v6h-6z M12 12h18v6h-18z M0 18h6v6h-6z M12 18h18v6h-18z M0 24h6v6h-6z M0 30h6v6h-6z M6 36h24v6h-24z" transform="scale(.4 .5)"/>
+<path id="bitmap-49" d="M12 0h6v6h-6z M6 6h12v6h-12z M12 12h6v6h-6z M12 18h6v6h-6z M12 24h6v6h-6z M12 30h6v6h-6z M6 36h18v6h-18z" transform="scale(.4 .5)"/>
+<path id="bitmap-91" d=" M2.4 0h2.4v3h-2.4z M4.8 0h2.4v3h-2.4z M7.2 0h2.4v3h-2.4z   M2.4 3h2.4v3h-2.4z     M2.4 6h2.4v3h-2.4z     M2.4 9h2.4v3h-2.4z     M2.4 12h2.4v3h-2.4z     M2.4 15h2.4v3h-2.4z     M2.4 18h2.4v3h-2.4z M4.8 18h2.4v3h-2.4z M7.2 18h2.4v3h-2.4z "/>
+<path id="bitmap-36" d="M12 0h6v6h-6z M0 6h30v6h-30z M0 12h6v6h-6z M12 12h6v6h-6z M0 18h30v6h-30z M12 24h6v6h-6z M24 24h6v6h-6z M0 30h30v6h-30z M12 36h6v6h-6z" transform="scale(.4 .5)"/>
+<path id="bitmap-48" d="M6 0h18v6h-18z M0 6h6v6h-6z M24 6h6v6h-6z M0 12h6v6h-6z M18 12h12v6h-12z M0 18h6v6h-6z M12 18h6v6h-6z M24 18h6v6h-6z M0 24h12v6h-12z M24 24h6v6h-6z M0 30h6v6h-6z M24 30h6v6h-6z M6 36h18v6h-18z" transform="scale(.4 .5)"/>
+<path id="bitmap-60" d="    M9.6 0h2.4v3h-2.4z    M7.2 3h2.4v3h-2.4z    M4.8 6h2.4v3h-2.4z    M2.4 9h2.4v3h-2.4z      M4.8 12h2.4v3h-2.4z      M7.2 15h2.4v3h-2.4z      M9.6 18h2.4v3h-2.4z"/>
+<path id="bitmap-35" d="M6 0h6v6h-6z M18 0h6v6h-6z M6 6h6v6h-6z M18 6h6v6h-6z M0 12h30v6h-30z M6 18h6v6h-6z M18 18h6v6h-6z M0 24h30v6h-30z M6 30h6v6h-6z M18 30h6v6h-6z M6 36h6v6h-6z M18 36h6v6h-6z" transform="scale(.4 .5)"/>
+<path id="bitmap-63" d=" M2.4 0h2.4v3h-2.4z M4.8 0h2.4v3h-2.4z M7.2 0h2.4v3h-2.4z  M0 3h2.4v3h-2.4z    M9.6 3h2.4v3h-2.4z     M9.6 6h2.4v3h-2.4z    M7.2 9h2.4v3h-2.4z    M4.8 12h2.4v3h-2.4z          M4.8 18h2.4v3h-2.4z  "/>
+<path id="bitmap-47" d="M9.6 0h2.4v3h-2.4z M9.6 3h2.4v3h-2.4z M7.2 6h2.4v3h-2.4z M4.8 9h2.4v3h-2.4z M2.4 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M0 18h2.4v3h-2.4z"/>
+<path id="bitmap-37" d="M0 0h12v6h-12z M24 0h6v6h-6z M0 6h12v6h-12z M24 6h6v6h-6z M18 12h6v6h-6z M12 18h6v6h-6z M6 24h6v6h-6z M0 30h6v6h-6z M18 30h12v6h-12z M0 36h6v6h-6z M18 36h12v6h-12z" transform="scale(.4 .5)"/>
+<path id="bitmap-62" d="M0 0h2.4v3h-2.4z M2.4 3h2.4v3h-2.4z M4.8 6h2.4v3h-2.4z M7.2 9h2.4v3h-2.4z M4.8 12h2.4v3h-2.4z M2.4 15h2.4v3h-2.4z M0 18h2.4v3h-2.4z"/></defs>
+<style id="bitmap-decoder">.bm-0-real{animation:bm-0-real 21.98s step-end infinite}
+@keyframes bm-0-real{0%{visibility:visible}0.81893%{visibility:hidden}5.73248%,100%{visibility:visible}}
+.bm-0-f0{animation:bm-0-f0 21.98s step-end infinite}
+@keyframes bm-0-f0{0%{visibility:hidden}0.81893%{visibility:visible}2.04732%,100%{visibility:hidden}}
+.bm-0-f1{animation:bm-0-f1 21.98s step-end infinite}
+@keyframes bm-0-f1{0%{visibility:hidden}2.04732%{visibility:visible}3.27571%,100%{visibility:hidden}}
+.bm-0-f2{animation:bm-0-f2 21.98s step-end infinite}
+@keyframes bm-0-f2{0%{visibility:hidden}3.27571%{visibility:visible}4.50409%,100%{visibility:hidden}}
+.bm-0-f3{animation:bm-0-f3 21.98s step-end infinite}
+@keyframes bm-0-f3{0%{visibility:hidden}4.50409%{visibility:visible}5.73248%,100%{visibility:hidden}}
+.bm-1-real{animation:bm-1-real 22.29s step-end infinite}
+@keyframes bm-1-real{0%{visibility:visible}1.74966%{visibility:hidden}7.22297%,100%{visibility:visible}}
+.bm-1-f0{animation:bm-1-f0 22.29s step-end infinite}
+@keyframes bm-1-f0{0%{visibility:hidden}1.74966%{visibility:visible}3.11799%,100%{visibility:hidden}}
+.bm-1-f1{animation:bm-1-f1 22.29s step-end infinite}
+@keyframes bm-1-f1{0%{visibility:hidden}3.11799%{visibility:visible}4.48632%,100%{visibility:hidden}}
+.bm-1-f2{animation:bm-1-f2 22.29s step-end infinite}
+@keyframes bm-1-f2{0%{visibility:hidden}4.48632%{visibility:visible}5.85464%,100%{visibility:hidden}}
+.bm-1-f3{animation:bm-1-f3 22.29s step-end infinite}
+@keyframes bm-1-f3{0%{visibility:hidden}5.85464%{visibility:visible}7.22297%,100%{visibility:hidden}}
+@media (prefers-reduced-motion: reduce) { .bm-animate {animation:none!important} }</style>
+
   <style>
     .signal-sweep { animation: signal-sweep 17.618399999999998s linear -2.32s infinite; }
     .signal-slice { animation: signal-gate 24.47s step-end -2.32s infinite; }
@@ -86,15 +122,15 @@
     <rect class="scan-light" x="12" y="-16" width="936" height="25" fill="url(#phosphor)" opacity="0"/>
   </g>
 
-  <g transform="translate(28 16.75) scale(1.5)" fill="#A3FF12" aria-hidden="true">
+  <g data-decode="reverse" data-interval="21.98" data-duration="1.08"><g class="bm-0-real bm-animate"><g transform="translate(28 16.75) scale(1.5)" fill="#A3FF12" aria-hidden="true">
     <use href="#glyph-102" x="0"/> <use href="#glyph-100" x="15"/> <use href="#glyph-104" x="30"/>
     <use href="#glyph-105" x="45"/> <use href="#glyph-108" x="60"/> <use href="#glyph-49" x="75"/>
     <use href="#glyph-55" x="90"/> <use href="#glyph-64" x="105"/> <use href="#glyph-97" x="120"/>
     <use href="#glyph-114" x="135"/> <use href="#glyph-99" x="150"/> <use href="#glyph-97" x="165"/>
     <use href="#glyph-100" x="180"/> <use href="#glyph-101" x="195"/> <use href="#glyph-58" x="210"/>
     <use href="#glyph-126" x="225"/> <use href="#glyph-36" x="240"/>
-  </g>
-  <g transform="translate(433 16.75) scale(1.5)" fill="#E4E4E7" aria-hidden="true">
+  </g></g><g class="bm-0-f0 bm-animate" visibility="hidden" aria-hidden="true"><g transform="translate(28 16.75) scale(1.5)" fill="#A3FF12"><use href="#bitmap-33" transform="translate(0 0)"/><use href="#bitmap-88" transform="translate(15 0)"/><use href="#bitmap-93" transform="translate(30 0)"/><use href="#bitmap-64" transform="translate(45 0)"/><use href="#bitmap-49" transform="translate(60 0)"/><use href="#bitmap-91" transform="translate(75 0)"/><use href="#bitmap-36" transform="translate(90 0)"/><use href="#bitmap-48" transform="translate(105 0)"/><use href="#bitmap-49" transform="translate(120 0)"/><use href="#bitmap-91" transform="translate(135 0)"/><use href="#bitmap-64" transform="translate(150 0)"/><use href="#bitmap-93" transform="translate(165 0)"/><use href="#bitmap-91" transform="translate(180 0)"/><use href="#bitmap-49" transform="translate(195 0)"/><use href="#bitmap-60" transform="translate(210 0)"/><use href="#bitmap-35" transform="translate(225 0)"/><use href="#bitmap-88" transform="translate(240 0)"/></g></g><g class="bm-0-f1 bm-animate" visibility="hidden" aria-hidden="true"><g transform="translate(28 16.75) scale(1.5)" fill="#A3FF12"><use href="#bitmap-60" transform="translate(0 0)"/><use href="#bitmap-33" transform="translate(15 0)"/><use href="#bitmap-88" transform="translate(30 0)"/><use href="#bitmap-93" transform="translate(45 0)"/><use href="#bitmap-64" transform="translate(60 0)"/><use href="#glyph-49" x="75"/><use href="#bitmap-91" transform="translate(90 0)"/><use href="#bitmap-36" transform="translate(105 0)"/><use href="#bitmap-64" transform="translate(120 0)"/><use href="#bitmap-49" transform="translate(135 0)"/><use href="#bitmap-93" transform="translate(150 0)"/><use href="#bitmap-88" transform="translate(165 0)"/><use href="#bitmap-49" transform="translate(180 0)"/><use href="#glyph-101" x="195"/><use href="#glyph-58" x="210"/><use href="#glyph-126" x="225"/><use href="#glyph-36" x="240"/></g></g><g class="bm-0-f2 bm-animate" visibility="hidden" aria-hidden="true"><g transform="translate(28 16.75) scale(1.5)" fill="#A3FF12"><use href="#bitmap-35" transform="translate(0 0)"/><use href="#bitmap-60" transform="translate(15 0)"/><use href="#bitmap-33" transform="translate(30 0)"/><use href="#bitmap-88" transform="translate(45 0)"/><use href="#bitmap-93" transform="translate(60 0)"/><use href="#bitmap-64" transform="translate(75 0)"/><use href="#bitmap-49" transform="translate(90 0)"/><use href="#bitmap-91" transform="translate(105 0)"/><use href="#bitmap-93" transform="translate(120 0)"/><use href="#glyph-114" x="135"/><use href="#glyph-99" x="150"/><use href="#glyph-97" x="165"/><use href="#glyph-100" x="180"/><use href="#glyph-101" x="195"/><use href="#glyph-58" x="210"/><use href="#glyph-126" x="225"/><use href="#glyph-36" x="240"/></g></g><g class="bm-0-f3 bm-animate" visibility="hidden" aria-hidden="true"><g transform="translate(28 16.75) scale(1.5)" fill="#A3FF12"><use href="#bitmap-63" transform="translate(0 0)"/><use href="#bitmap-35" transform="translate(15 0)"/><use href="#bitmap-60" transform="translate(30 0)"/><use href="#bitmap-33" transform="translate(45 0)"/><use href="#bitmap-88" transform="translate(60 0)"/><use href="#glyph-49" x="75"/><use href="#glyph-55" x="90"/><use href="#glyph-64" x="105"/><use href="#glyph-97" x="120"/><use href="#glyph-114" x="135"/><use href="#glyph-99" x="150"/><use href="#glyph-97" x="165"/><use href="#glyph-100" x="180"/><use href="#glyph-101" x="195"/><use href="#glyph-58" x="210"/><use href="#glyph-126" x="225"/><use href="#glyph-36" x="240"/></g></g></g>
+  <g data-decode="sequential" data-interval="22.29" data-duration="1.2200000000000002"><g class="bm-1-real bm-animate"><g transform="translate(433 16.75) scale(1.5)" fill="#E4E4E7" aria-hidden="true">
     <use href="#glyph-103" x="0"/>
     <use href="#glyph-105" x="15"/>
     <use href="#glyph-116" x="30"/>
@@ -103,7 +139,7 @@
     <use href="#glyph-97" x="90"/>
     <use href="#glyph-116" x="105"/>
     <use href="#glyph-115" x="120"/>
-  </g>
+  </g></g><g class="bm-1-f0 bm-animate" visibility="hidden" aria-hidden="true"><g transform="translate(433 16.75) scale(1.5)" fill="#E4E4E7"><use href="#bitmap-49" transform="translate(0 0)"/><use href="#bitmap-91" transform="translate(15 0)"/><use href="#bitmap-36" transform="translate(30 0)"/><use href="#bitmap-48" transform="translate(60 0)"/><use href="#bitmap-47" transform="translate(75 0)"/><use href="#bitmap-37" transform="translate(90 0)"/><use href="#bitmap-62" transform="translate(105 0)"/><use href="#bitmap-63" transform="translate(120 0)"/></g></g><g class="bm-1-f1 bm-animate" visibility="hidden" aria-hidden="true"><g transform="translate(433 16.75) scale(1.5)" fill="#E4E4E7"><use href="#glyph-103" x="0"/><use href="#glyph-105" x="15"/><use href="#bitmap-91" transform="translate(30 0)"/><use href="#bitmap-36" transform="translate(60 0)"/><use href="#bitmap-48" transform="translate(75 0)"/><use href="#bitmap-47" transform="translate(90 0)"/><use href="#bitmap-37" transform="translate(105 0)"/><use href="#bitmap-62" transform="translate(120 0)"/></g></g><g class="bm-1-f2 bm-animate" visibility="hidden" aria-hidden="true"><g transform="translate(433 16.75) scale(1.5)" fill="#E4E4E7"><use href="#glyph-103" x="0"/><use href="#glyph-105" x="15"/><use href="#glyph-116" x="30"/><use href="#glyph-115" x="60"/><use href="#bitmap-36" transform="translate(75 0)"/><use href="#bitmap-48" transform="translate(90 0)"/><use href="#bitmap-47" transform="translate(105 0)"/><use href="#bitmap-37" transform="translate(120 0)"/></g></g><g class="bm-1-f3 bm-animate" visibility="hidden" aria-hidden="true"><g transform="translate(433 16.75) scale(1.5)" fill="#E4E4E7"><use href="#glyph-103" x="0"/><use href="#glyph-105" x="15"/><use href="#glyph-116" x="30"/><use href="#glyph-115" x="60"/><use href="#glyph-116" x="75"/><use href="#glyph-97" x="90"/><use href="#bitmap-48" transform="translate(105 0)"/><use href="#bitmap-47" transform="translate(120 0)"/></g></g></g>
   <g transform="translate(889 19.375) scale(1.25)" fill="#8A8A8A" aria-hidden="true">
     <use href="#glyph-48" x="0"/>
     <use href="#glyph-51" x="15"/>

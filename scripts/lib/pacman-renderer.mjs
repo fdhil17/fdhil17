@@ -1,6 +1,7 @@
 import { escapeXml } from './svg-renderer.mjs';
 import { duration } from './pacman-simulation.mjs';
 import { withCrt } from './crt-effects.mjs';
+import { animateTypography } from './text-animation.mjs';
 
 export const palette = ['#161B13', '#263B14', '#466618', '#719C20', '#A3FF12'];
 const ink = '#E4E4E7';
@@ -112,7 +113,7 @@ export function renderArena(calendar = null, game = { tracks: [], consumed: [] }
     nodes.push(text(480, 151, 'AWAITING GITHUB CONTRIBUTION DATA', 25, ink, ' text-anchor="middle"'),
       text(480, 181, 'fdhil17 / PUBLIC CONTRIBUTION CALENDAR', 17, dim, ' text-anchor="middle"'));
   }
-  return withCrt(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 285" width="960" height="285" role="img" aria-labelledby="title description" data-calendar="${active ? 'public' : 'awaiting'}">
+  return animateTypography(withCrt(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 285" width="960" height="285" role="img" aria-labelledby="title description" data-calendar="${active ? 'public' : 'awaiting'}">
   <title id="title">${title}</title>
   <desc id="description">${escapeXml(description)}</desc>
   <style>
@@ -170,5 +171,5 @@ export function renderArena(calendar = null, game = { tracks: [], consumed: [] }
     ${nodes.join('\n    ')}
   </g>
 </svg>
-`, { width:960, height:285, cycle:31, delay:-5 });
+`, { width:960, height:285, cycle:31, delay:-5 }), { name:'contribution', numeric:true });
 }
