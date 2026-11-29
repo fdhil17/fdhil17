@@ -1,0 +1,122 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 367" width="640" height="367" role="img" aria-labelledby="title description">
+  <title id="title">About Me / 01</title>
+  <desc id="description">fdhil17@arcade:~$ cat about.txt. I'm an Information Systems student at Telkom University interested in backend development, DevOps, and cloud computing. I enjoy building applications and integrating services. Through hands-on projects, I'm exploring microservices, containerization, CI/CD automation, and cloud infrastructure.</desc>
+  <style>
+    .command-output {animation: command 27s steps(11,end) infinite;}
+    .terminal-cursor {animation: terminal-cursor 1.7s step-end infinite;}
+    .ambient-sweep {animation: ambient-sweep 12s linear infinite;}
+    @keyframes command {0%{clip-path:inset(0 100% 0 0)} 4%,100%{clip-path:inset(0)}}
+    @keyframes terminal-cursor {0%,70%{opacity:.8} 71%,100%{opacity:.28}}
+    @keyframes ambient-sweep {0%,50%{transform:translateY(0);opacity:0} 56%{opacity:.55} 89%,100%{transform:translateY(var(--travel));opacity:0}}
+
+    .output-line { animation: about-output 27s ease-out var(--delay) infinite; }
+    .decode-text { animation: about-decode 27s step-end infinite; }
+    @keyframes about-output {0%,2%{opacity:0;clip-path:inset(0 100% 0 0)} 6%,100%{opacity:1;clip-path:inset(0)}}
+    @keyframes about-decode {0%,3%,100%{opacity:0} .2%{opacity:.8}}
+    @media (prefers-reduced-motion: reduce) {
+      .command-output,.terminal-cursor,.ambient-sweep,.output-line,.module-icon,.module-title,.decode-text,.loading-led {animation:none;}
+      .ambient-sweep,.decode-text {display:none;}
+    }
+  </style>
+  <defs>
+    <clipPath id="display"><rect x="10" y="9" width="620" height="349"/></clipPath>
+    <pattern id="scanlines" width="1" height="5" patternUnits="userSpaceOnUse"><rect width="1" height="1" fill="#E4E4E7" opacity=".055"/></pattern>
+    <radialGradient id="vignette" r=".75"><stop offset=".55" stop-color="#080808" stop-opacity="0"/><stop offset="1" stop-color="#080808" stop-opacity=".3"/></radialGradient>
+    <linearGradient id="scan" x2="0" y2="1"><stop stop-color="#A3FF12" stop-opacity="0"/><stop offset=".5" stop-color="#A3FF12" stop-opacity=".11"/><stop offset="1" stop-color="#A3FF12" stop-opacity="0"/></linearGradient>
+    <path id="glyph-102" d="M4.8 0h4.8v3h-4.8z M2.4 3h2.4v3h-2.4z M2.4 6h2.4v3h-2.4z M0 9h9.6v3h-9.6z M2.4 12h2.4v3h-2.4z M2.4 15h2.4v3h-2.4z M2.4 18h2.4v3h-2.4z"/>
+    <path id="glyph-100" d="M9.6 0h2.4v3h-2.4z M9.6 3h2.4v3h-2.4z M2.4 6h4.8v3h-4.8z M9.6 6h2.4v3h-2.4z M0 9h2.4v3h-2.4z M7.2 9h4.8v3h-4.8z M0 12h2.4v3h-2.4z M9.6 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M9.6 15h2.4v3h-2.4z M2.4 18h9.6v3h-9.6z"/>
+    <path id="glyph-104" d="M0 0h2.4v3h-2.4z M0 3h2.4v3h-2.4z M0 6h2.4v3h-2.4z M4.8 6h4.8v3h-4.8z M0 9h4.8v3h-4.8z M9.6 9h2.4v3h-2.4z M0 12h2.4v3h-2.4z M9.6 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M9.6 15h2.4v3h-2.4z M0 18h2.4v3h-2.4z M9.6 18h2.4v3h-2.4z"/>
+    <path id="glyph-105" d="M4.8 0h2.4v3h-2.4z M2.4 6h4.8v3h-4.8z M4.8 9h2.4v3h-2.4z M4.8 12h2.4v3h-2.4z M4.8 15h2.4v3h-2.4z M2.4 18h7.2v3h-7.2z"/>
+    <path id="glyph-108" d="M2.4 0h4.8v3h-4.8z M4.8 3h2.4v3h-2.4z M4.8 6h2.4v3h-2.4z M4.8 9h2.4v3h-2.4z M4.8 12h2.4v3h-2.4z M4.8 15h2.4v3h-2.4z M2.4 18h7.2v3h-7.2z"/>
+    <path id="glyph-49" transform="scale(.4 .5)" d="M12 0h6v6h-6z M6 6h12v6h-12z M12 12h6v6h-6z M12 18h6v6h-6z M12 24h6v6h-6z M12 30h6v6h-6z M6 36h18v6h-18z"/>
+    <path id="glyph-55" d="M0 0h12v3h-12z M9.6 3h2.4v3h-2.4z M7.2 6h2.4v3h-2.4z M4.8 9h2.4v3h-2.4z M2.4 12h2.4v3h-2.4z M2.4 15h2.4v3h-2.4z M2.4 18h2.4v3h-2.4z"/>
+    <path id="glyph-64" transform="scale(.4 .5)" d="M6 0h18v6h-18z M0 6h6v6h-6z M24 6h6v6h-6z M0 12h6v6h-6z M12 12h18v6h-18z M0 18h6v6h-6z M12 18h18v6h-18z M0 24h6v6h-6z M0 30h6v6h-6z M6 36h24v6h-24z"/>
+    <path id="glyph-97" d="M2.4 6h7.2v3h-7.2z M9.6 9h2.4v3h-2.4z M2.4 12h9.6v3h-9.6z M0 15h2.4v3h-2.4z M9.6 15h2.4v3h-2.4z M2.4 18h9.6v3h-9.6z"/>
+    <path id="glyph-114" d="M0 6h2.4v3h-2.4z M4.8 6h4.8v3h-4.8z M0 9h4.8v3h-4.8z M9.6 9h2.4v3h-2.4z M0 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M0 18h2.4v3h-2.4z"/>
+    <path id="glyph-99" d="M2.4 6h9.6v3h-9.6z M0 9h2.4v3h-2.4z M0 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M2.4 18h9.6v3h-9.6z"/>
+    <path id="glyph-101" d="M2.4 6h7.2v3h-7.2z M0 9h2.4v3h-2.4z M9.6 9h2.4v3h-2.4z M0 12h12v3h-12z M0 15h2.4v3h-2.4z M2.4 18h9.6v3h-9.6z"/>
+    <path id="glyph-58" d="M2.4 3h4.8v3h-4.8z M2.4 6h4.8v3h-4.8z M2.4 12h4.8v3h-4.8z M2.4 15h4.8v3h-4.8z"/>
+    <path id="glyph-126" d="M2.4 6h2.4v3h-2.4z M9.6 6h2.4v3h-2.4z M0 9h2.4v3h-2.4z M4.8 9h4.8v3h-4.8z"/>
+    <path id="glyph-36" transform="scale(.4 .5)" d="M12 0h6v6h-6z M0 6h30v6h-30z M0 12h6v6h-6z M12 12h6v6h-6z M0 18h30v6h-30z M12 24h6v6h-6z M24 24h6v6h-6z M0 30h30v6h-30z M12 36h6v6h-6z"/>
+    <path id="glyph-116" d="M2.4 0h2.4v3h-2.4z M2.4 3h2.4v3h-2.4z M0 6h9.6v3h-9.6z M2.4 9h2.4v3h-2.4z M2.4 12h2.4v3h-2.4z M2.4 15h2.4v3h-2.4z M4.8 18h4.8v3h-4.8z"/>
+    <path id="glyph-98" d="M0 0h2.4v3h-2.4z M0 3h2.4v3h-2.4z M0 6h2.4v3h-2.4z M4.8 6h4.8v3h-4.8z M0 9h4.8v3h-4.8z M9.6 9h2.4v3h-2.4z M0 12h2.4v3h-2.4z M9.6 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M9.6 15h2.4v3h-2.4z M0 18h9.6v3h-9.6z"/>
+    <path id="glyph-111" d="M2.4 6h7.2v3h-7.2z M0 9h2.4v3h-2.4z M9.6 9h2.4v3h-2.4z M0 12h2.4v3h-2.4z M9.6 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M9.6 15h2.4v3h-2.4z M2.4 18h7.2v3h-7.2z"/>
+    <path id="glyph-117" d="M0 6h2.4v3h-2.4z M9.6 6h2.4v3h-2.4z M0 9h2.4v3h-2.4z M9.6 9h2.4v3h-2.4z M0 12h2.4v3h-2.4z M9.6 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M9.6 15h2.4v3h-2.4z M2.4 18h9.6v3h-9.6z"/>
+    <path id="glyph-46" d="M2.4 15h4.8v3h-4.8z M2.4 18h4.8v3h-4.8z"/>
+    <path id="glyph-120" d="M0 6h2.4v3h-2.4z M9.6 6h2.4v3h-2.4z M2.4 9h2.4v3h-2.4z M7.2 9h2.4v3h-2.4z M4.8 12h2.4v3h-2.4z M2.4 15h2.4v3h-2.4z M7.2 15h2.4v3h-2.4z M0 18h2.4v3h-2.4z M9.6 18h2.4v3h-2.4z"/>
+    <path id="glyph-48" transform="scale(.4 .5)" d="M6 0h18v6h-18z M0 6h6v6h-6z M24 6h6v6h-6z M0 12h6v6h-6z M18 12h12v6h-12z M0 18h6v6h-6z M12 18h6v6h-6z M24 18h6v6h-6z M0 24h12v6h-12z M24 24h6v6h-6z M0 30h6v6h-6z M24 30h6v6h-6z M6 36h18v6h-18z"/>
+  </defs>
+  <style>
+    .signal-sweep { animation: signal-sweep 16.423199999999998s linear -1.16s infinite; }
+    .signal-slice { animation: signal-gate 22.81s step-end -1.16s infinite; }
+    .signal-copy { animation: signal-shift 22.81s step-end -1.16s infinite; }
+    @keyframes signal-gate { 0%,75%,76.7%,100% { opacity:0 } 75.1%,76.55% { opacity:1 } }
+    @keyframes signal-shift {
+      0%,75%,76.7%,100% { transform:translate(0,0); }
+      75.1% { transform:translate(7px,-1px); }
+      75.7% { transform:translate(-5px,1px); }
+      76.1% { transform:translate(3px,0); }
+    }
+    @keyframes signal-sweep {
+      0%,50% { transform:translateY(0); opacity:0; }
+      56%,83% { opacity:.52; }
+      94%,100% { transform:translateY(391px); opacity:0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .signal-slice, .signal-copy, .signal-sweep { animation:none; }
+      .signal-slice, .signal-sweep { display:none; }
+    }
+  </style>
+  <defs><linearGradient id="fdhil-crt-sweep" x2="0" y2="1"><stop stop-color="#A3FF12" stop-opacity="0"/><stop offset=".52" stop-color="#A3FF12" stop-opacity=".045"/><stop offset="1" stop-color="#A3FF12" stop-opacity="0"/></linearGradient><clipPath id="fdhil-crt-screen"><rect x="11" y="11" width="618" height="345"/></clipPath><clipPath id="fdhil-crt-bands"><rect x="11" y="114" width="618" height="10"/><rect x="11" y="217" width="618" height="10"/><rect x="11" y="279" width="618" height="10"/></clipPath></defs>
+  <g id="fdhil-crt-image">
+  <rect width="640" height="367" fill="#080808"/>
+  <g fill="none" stroke="#2A2A2A">
+    <rect x="3.5" y="3.5" width="633" height="360"/>
+    <rect x="9.5" y="8.5" width="621" height="350"/>
+    <path d="M24 51.5h592"/>
+  </g>
+  <path d="M4 15V4h15 M621 4h15v11 M4 352v11h15 M621 363h15v-11" fill="none" stroke="#A3FF12" stroke-width="1.5"/>
+  <g clip-path="url(#display)" aria-hidden="true">
+    <rect x="10" y="9" width="620" height="349" fill="url(#scanlines)"/>
+    <rect x="10" y="9" width="620" height="349" fill="url(#vignette)"/>
+    <rect class="ambient-sweep" x="10" y="-24" width="620" height="32" fill="url(#scan)" opacity="0" style="--travel:392px"/>
+  </g>
+<g transform="translate(24 17) scale(.88 1.12)" fill="#A3FF12" aria-hidden="true">
+    <use href="#glyph-102" x="0"/> <use href="#glyph-100" x="15"/> <use href="#glyph-104" x="30"/>
+    <use href="#glyph-105" x="45"/> <use href="#glyph-108" x="60"/> <use href="#glyph-49" x="75"/>
+    <use href="#glyph-55" x="90"/> <use href="#glyph-64" x="105"/> <use href="#glyph-97" x="120"/>
+    <use href="#glyph-114" x="135"/> <use href="#glyph-99" x="150"/> <use href="#glyph-97" x="165"/>
+    <use href="#glyph-100" x="180"/> <use href="#glyph-101" x="195"/> <use href="#glyph-58" x="210"/>
+    <use href="#glyph-126" x="225"/> <use href="#glyph-36" x="240"/>
+  </g>
+<g class="command-output" transform="translate(260 17) scale(.88 1.12)" fill="#E4E4E7" aria-hidden="true">
+    <use href="#glyph-99" x="0"/> <use href="#glyph-97" x="15"/> <use href="#glyph-116" x="30"/>
+    <use href="#glyph-97" x="60"/> <use href="#glyph-98" x="75"/> <use href="#glyph-111" x="90"/>
+    <use href="#glyph-117" x="105"/> <use href="#glyph-116" x="120"/> <use href="#glyph-46" x="135"/>
+    <use href="#glyph-116" x="150"/> <use href="#glyph-120" x="165"/> <use href="#glyph-116" x="180"/>
+  </g>
+<g transform="translate(574 17) scale(.9 1.12)" fill="#8A8A8A" aria-hidden="true">
+    <use href="#glyph-48" x="0"/> <use href="#glyph-49" x="15"/>
+  </g>
+  <g font-family="ui-monospace, Consolas, monospace" font-size="24" fill="#E4E4E7" aria-hidden="true">
+    <text class="output-line" x="27" y="84" style="--delay:0.000s">I'm an Information Systems student at</text>
+    <text class="output-line" x="27" y="113" style="--delay:0.085s">Telkom University interested in backend</text>
+    <text class="output-line" x="27" y="142" style="--delay:0.170s">development, DevOps, and cloud</text>
+    <text class="output-line" x="27" y="171" style="--delay:0.255s">computing.</text>
+    <text class="output-line" x="27" y="212" style="--delay:0.340s">I enjoy building applications and</text>
+    <text class="output-line" x="27" y="241" style="--delay:0.425s">integrating services. Through hands-on</text>
+    <text class="output-line" x="27" y="270" style="--delay:0.510s">projects, I'm exploring microservices,</text>
+    <text class="output-line" x="27" y="299" style="--delay:0.595s">containerization, CI/CD automation, and</text>
+    <text class="output-line" x="27" y="328" style="--delay:0.680s">cloud infrastructure.</text>
+    <rect class="terminal-cursor" x="27" y="342" width="12" height="3" fill="#A3FF12" opacity=".72"/>
+    <text class="decode-text" x="27" y="84" fill="#8A8A8A" opacity="0">#01X / ABOUT.TXT</text>
+  </g>
+  </g>
+  <g clip-path="url(#fdhil-crt-screen)" aria-hidden="true"><rect class="signal-sweep" x="11" y="-24" width="618" height="24" opacity="0" fill="url(#fdhil-crt-sweep)"/></g>
+  <g class="signal-slice" clip-path="url(#fdhil-crt-bands)" opacity="0" aria-hidden="true" pointer-events="none">
+    <use href="#fdhil-crt-image" x="-3" opacity=".46"/>
+    <use class="signal-copy" href="#fdhil-crt-image"/>
+    <g fill="#A3FF12" opacity=".16"><rect x="11" y="114" width="618" height="1"/><rect x="11" y="217" width="618" height="1"/><rect x="11" y="279" width="618" height="1"/></g>
+    <rect x="68" y="114" width="2" height="1" fill="#E4E4E7" opacity=".64"/><rect x="177" y="218" width="3" height="1" fill="#A3FF12" opacity=".64"/><rect x="285" y="279" width="4" height="1" fill="#E4E4E7" opacity=".64"/><rect x="393" y="115" width="5" height="1" fill="#A3FF12" opacity=".64"/><rect x="502" y="217" width="6" height="1" fill="#E4E4E7" opacity=".64"/><rect x="610" y="280" width="2" height="1" fill="#A3FF12" opacity=".64"/><rect x="100" y="114" width="3" height="1" fill="#E4E4E7" opacity=".64"/><rect x="209" y="218" width="4" height="1" fill="#A3FF12" opacity=".64"/><rect x="317" y="279" width="5" height="1" fill="#E4E4E7" opacity=".64"/>
+  </g>
+</svg>

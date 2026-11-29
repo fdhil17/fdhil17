@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 240" width="460" height="240" role="img" aria-labelledby="title description">
+  <title id="title">EduInsight Indonesia</title>
+  <desc id="description">PROJECT / 01. DATA ANALYTICS / BUSINESS INTELLIGENCE. Interactive dashboard for digital access disparities and school participation prediction in Indonesia. Technologies: Python / Streamlit.</desc>
+
+  <style>
+    .direction { animation: guide 6s ease-in-out -0s infinite; }
+    @keyframes guide { 0%, 100% { opacity: .62; } 50% { opacity: .9; } }
+    @media (prefers-reduced-motion: reduce) { .direction { animation: none; } }
+    .art-chart { animation:chart 8s steps(4,end) infinite; } .art-scan { animation:art-scan 8s linear infinite; } @keyframes chart { 0% {clip-path:inset(0 100% 0 0)} 20%,100% {clip-path:inset(0)} } @keyframes art-scan { 0%,20% {transform:translateX(0);opacity:0} 23% {opacity:.6} 54%,100% {transform:translateX(51px);opacity:0} }
+    .title-resolve { animation:title-resolve 12s steps(7,end) infinite; }
+    @keyframes title-resolve { 0% { clip-path:inset(0 100% 0 0); } 7%,100% { clip-path:inset(0); } }
+    @media (prefers-reduced-motion: reduce) {
+      .title-resolve,.art-chart,.art-scan,.art-pin,.map-scan,.packet,.wire,.network-packet { animation:none; }
+    }
+  </style>
+
+  <defs>
+    <pattern id="scanlines" width="1" height="5" patternUnits="userSpaceOnUse">
+      <rect width="1" height="1" fill="#E4E4E7" opacity=".055"/>
+    </pattern>
+    <!-- Bitmap lettering from the hero, with matching glyphs for new characters. -->
+    <path id="glyph-80" d="M0 0h9.6v3h-9.6z M0 3h2.4v3h-2.4z M9.6 3h2.4v3h-2.4z M0 6h2.4v3h-2.4z M9.6 6h2.4v3h-2.4z M0 9h9.6v3h-9.6z M0 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M0 18h2.4v3h-2.4z"/>
+    <path id="glyph-82" transform="scale(.4 .5)" d="M0 0h24v6h-24z M0 6h6v6h-6z M24 6h6v6h-6z M0 12h6v6h-6z M24 12h6v6h-6z M0 18h24v6h-24z M0 24h6v6h-6z M12 24h6v6h-6z M0 30h6v6h-6z M18 30h6v6h-6z M0 36h6v6h-6z M24 36h6v6h-6z"/>
+    <path id="glyph-79" d="M2.4 0h7.2v3h-7.2z M0 3h2.4v3h-2.4z M9.6 3h2.4v3h-2.4z M0 6h2.4v3h-2.4z M9.6 6h2.4v3h-2.4z M0 9h2.4v3h-2.4z M9.6 9h2.4v3h-2.4z M0 12h2.4v3h-2.4z M9.6 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M9.6 15h2.4v3h-2.4z M2.4 18h7.2v3h-7.2z"/>
+    <path id="glyph-74" d="M4.8 0h2.4v3h-2.4z M7.2 0h2.4v3h-2.4z M9.6 0h2.4v3h-2.4z M7.2 3h2.4v3h-2.4z M7.2 6h2.4v3h-2.4z M7.2 9h2.4v3h-2.4z M0 12h2.4v3h-2.4z M7.2 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M7.2 15h2.4v3h-2.4z M2.4 18h2.4v3h-2.4z M4.8 18h2.4v3h-2.4z"/>
+    <path id="glyph-69" d="M0 0h12v3h-12z M0 3h2.4v3h-2.4z M0 6h2.4v3h-2.4z M0 9h9.6v3h-9.6z M0 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M0 18h12v3h-12z"/>
+    <path id="glyph-67" d="M2.4 0h9.6v3h-9.6z M0 3h2.4v3h-2.4z M0 6h2.4v3h-2.4z M0 9h2.4v3h-2.4z M0 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M2.4 18h9.6v3h-9.6z"/>
+    <path id="glyph-84" d="M0 0h12v3h-12z M4.8 3h2.4v3h-2.4z M4.8 6h2.4v3h-2.4z M4.8 9h2.4v3h-2.4z M4.8 12h2.4v3h-2.4z M4.8 15h2.4v3h-2.4z M4.8 18h2.4v3h-2.4z"/>
+    <path id="glyph-47" d="M9.6 0h2.4v3h-2.4z M9.6 3h2.4v3h-2.4z M7.2 6h2.4v3h-2.4z M4.8 9h2.4v3h-2.4z M2.4 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M0 18h2.4v3h-2.4z"/>
+    <path id="glyph-48" transform="scale(.4 .5)" d="M6 0h18v6h-18z M0 6h6v6h-6z M24 6h6v6h-6z M0 12h6v6h-6z M18 12h12v6h-12z M0 18h6v6h-6z M12 18h6v6h-6z M24 18h6v6h-6z M0 24h12v6h-12z M24 24h6v6h-6z M0 30h6v6h-6z M24 30h6v6h-6z M6 36h18v6h-18z"/>
+    <path id="glyph-49" transform="scale(.4 .5)" d="M12 0h6v6h-6z M6 6h12v6h-12z M12 12h6v6h-6z M12 18h6v6h-6z M12 24h6v6h-6z M12 30h6v6h-6z M6 36h18v6h-18z"/>
+    <path id="glyph-68" transform="scale(.4 .5)" d="M0 0h24v6h-24z M0 6h6v6h-6z M24 6h6v6h-6z M0 12h6v6h-6z M24 12h6v6h-6z M0 18h6v6h-6z M24 18h6v6h-6z M0 24h6v6h-6z M24 24h6v6h-6z M0 30h6v6h-6z M24 30h6v6h-6z M0 36h24v6h-24z"/>
+    <path id="glyph-85" transform="scale(.4 .5)" d="M0 0h6v6h-6z M24 0h6v6h-6z M0 6h6v6h-6z M24 6h6v6h-6z M0 12h6v6h-6z M24 12h6v6h-6z M0 18h6v6h-6z M24 18h6v6h-6z M0 24h6v6h-6z M24 24h6v6h-6z M0 30h6v6h-6z M24 30h6v6h-6z M6 36h18v6h-18z"/>
+    <path id="glyph-73" transform="scale(.4 .5)" d="M0 0h30v6h-30z M12 6h6v6h-6z M12 12h6v6h-6z M12 18h6v6h-6z M12 24h6v6h-6z M12 30h6v6h-6z M0 36h30v6h-30z"/>
+    <path id="glyph-78" transform="scale(.4 .5)" d="M0 0h6v6h-6z M24 0h6v6h-6z M0 6h12v6h-12z M24 6h6v6h-6z M0 12h12v6h-12z M24 12h6v6h-6z M0 18h6v6h-6z M12 18h6v6h-6z M24 18h6v6h-6z M0 24h6v6h-6z M18 24h12v6h-12z M0 30h6v6h-6z M18 30h12v6h-12z M0 36h6v6h-6z M24 36h6v6h-6z"/>
+    <path id="glyph-83" d="M2.4 0h9.6v3h-9.6z M0 3h2.4v3h-2.4z M0 6h2.4v3h-2.4z M2.4 9h7.2v3h-7.2z M9.6 12h2.4v3h-2.4z M9.6 15h2.4v3h-2.4z M0 18h9.6v3h-9.6z"/>
+    <path id="glyph-71" d="M2.4 0h2.4v3h-2.4z M4.8 0h2.4v3h-2.4z M7.2 0h2.4v3h-2.4z M9.6 0h2.4v3h-2.4z M0 3h2.4v3h-2.4z M0 6h2.4v3h-2.4z M0 9h2.4v3h-2.4z M7.2 9h2.4v3h-2.4z M9.6 9h2.4v3h-2.4z M0 12h2.4v3h-2.4z M9.6 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M9.6 15h2.4v3h-2.4z M2.4 18h2.4v3h-2.4z M4.8 18h2.4v3h-2.4z M7.2 18h2.4v3h-2.4z M9.6 18h2.4v3h-2.4z"/>
+    <path id="glyph-72" transform="scale(.4 .5)" d="M0 0h6v6h-6z M24 0h6v6h-6z M0 6h6v6h-6z M24 6h6v6h-6z M0 12h6v6h-6z M24 12h6v6h-6z M0 18h30v6h-30z M0 24h6v6h-6z M24 24h6v6h-6z M0 30h6v6h-6z M24 30h6v6h-6z M0 36h6v6h-6z M24 36h6v6h-6z"/>
+    <path id="glyph-65" transform="scale(.4 .5)" d="M6 0h18v6h-18z M0 6h6v6h-6z M24 6h6v6h-6z M0 12h6v6h-6z M24 12h6v6h-6z M0 18h30v6h-30z M0 24h6v6h-6z M24 24h6v6h-6z M0 30h6v6h-6z M24 30h6v6h-6z M0 36h6v6h-6z M24 36h6v6h-6z"/>
+    <path id="glyph-76" transform="scale(.4 .5)" d="M0 0h6v6h-6z M0 6h6v6h-6z M0 12h6v6h-6z M0 18h6v6h-6z M0 24h6v6h-6z M0 30h6v6h-6z M0 36h30v6h-30z"/>
+    <path id="glyph-89" d="M0 0h2.4v3h-2.4z M9.6 0h2.4v3h-2.4z M0 3h2.4v3h-2.4z M9.6 3h2.4v3h-2.4z M2.4 6h2.4v3h-2.4z M7.2 6h2.4v3h-2.4z M4.8 9h2.4v3h-2.4z M4.8 12h2.4v3h-2.4z M4.8 15h2.4v3h-2.4z M4.8 18h2.4v3h-2.4z"/>
+    <path id="glyph-66" d="M0 0h9.6v3h-9.6z M0 3h2.4v3h-2.4z M9.6 3h2.4v3h-2.4z M0 6h2.4v3h-2.4z M9.6 6h2.4v3h-2.4z M0 9h9.6v3h-9.6z M0 12h2.4v3h-2.4z M9.6 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M9.6 15h2.4v3h-2.4z M0 18h9.6v3h-9.6z"/>
+    <path id="glyph-86" d="M0 0h2.4v3h-2.4z M9.6 0h2.4v3h-2.4z M0 3h2.4v3h-2.4z M9.6 3h2.4v3h-2.4z M0 6h2.4v3h-2.4z M9.6 6h2.4v3h-2.4z M0 9h2.4v3h-2.4z M9.6 9h2.4v3h-2.4z M0 12h2.4v3h-2.4z M9.6 12h2.4v3h-2.4z M2.4 15h2.4v3h-2.4z M7.2 15h2.4v3h-2.4z M4.8 18h2.4v3h-2.4z"/>
+    <path id="glyph-87" transform="scale(.4 .5)" d="M0 0h6v6h-6z M24 0h6v6h-6z M0 6h6v6h-6z M24 6h6v6h-6z M0 12h6v6h-6z M24 12h6v6h-6z M0 18h6v6h-6z M12 18h6v6h-6z M24 18h6v6h-6z M0 24h6v6h-6z M12 24h6v6h-6z M24 24h6v6h-6z M0 30h12v6h-12z M18 30h12v6h-12z M0 36h6v6h-6z M24 36h6v6h-6z"/>
+  </defs>
+  <style>
+    .signal-sweep { animation: signal-sweep 20.008799999999997s linear -1.7399999999999998s infinite; }
+    .signal-slice { animation: signal-gate 27.79s step-end -1.7399999999999998s infinite; }
+    .signal-copy { animation: signal-shift 27.79s step-end -1.7399999999999998s infinite; }
+    @keyframes signal-gate { 0%,75%,76.7%,100% { opacity:0 } 75.1%,76.55% { opacity:1 } }
+    @keyframes signal-shift {
+      0%,75%,76.7%,100% { transform:translate(0,0); }
+      75.1% { transform:translate(7px,-1px); }
+      75.7% { transform:translate(-5px,1px); }
+      76.1% { transform:translate(3px,0); }
+    }
+    @keyframes signal-sweep {
+      0%,50% { transform:translateY(0); opacity:0; }
+      56%,83% { opacity:.52; }
+      94%,100% { transform:translateY(264px); opacity:0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .signal-slice, .signal-copy, .signal-sweep { animation:none; }
+      .signal-slice, .signal-sweep { display:none; }
+    }
+  </style>
+  <defs><linearGradient id="fdhil-crt-sweep" x2="0" y2="1"><stop stop-color="#A3FF12" stop-opacity="0"/><stop offset=".52" stop-color="#A3FF12" stop-opacity=".045"/><stop offset="1" stop-color="#A3FF12" stop-opacity="0"/></linearGradient><clipPath id="fdhil-crt-screen"><rect x="11" y="11" width="438" height="218"/></clipPath><clipPath id="fdhil-crt-bands"><rect x="11" y="74" width="438" height="6"/><rect x="11" y="142" width="438" height="6"/><rect x="11" y="182" width="438" height="6"/></clipPath></defs>
+  <g id="fdhil-crt-image">
+
+  <rect width="460" height="240" fill="#080808"/>
+  <g fill="none" stroke="#2A2A2A">
+    <rect x="3.5" y="3.5" width="453" height="233"/>
+    <rect x="9.5" y="9.5" width="441" height="221"/>
+    <path d="M24 202.5h412"/>
+  </g>
+  <rect x="10" y="10" width="440" height="220" fill="url(#scanlines)"/>
+  <path d="M4 15V4h11 M445 4h11v11 M4 225v11h11 M445 236h11v-11"
+        fill="none" stroke="#A3FF12" stroke-width="1.5"/>
+
+  <g transform="translate(24 20) scale(.72)" fill="#A3FF12" aria-hidden="true">
+    <use href="#glyph-80" x="0"/> <use href="#glyph-82" x="15"/> <use href="#glyph-79" x="30"/>
+    <use href="#glyph-74" x="45"/> <use href="#glyph-69" x="60"/> <use href="#glyph-67" x="75"/>
+    <use href="#glyph-84" x="90"/> <use href="#glyph-47" x="120"/> <use href="#glyph-48" x="150"/>
+    <use href="#glyph-49" x="165"/>
+  </g>
+  <g transform="translate(370 16)" aria-hidden="true">
+    <path d="M2 2v36h60" fill="none" stroke="#8A8A8A" stroke-width="2"/>
+    <path class="art-chart" d="M12 26h8v10h-8z M26 18h8v18h-8z M40 22h8v14h-8z M54 8h8v28h-8z" fill="#A3FF12"/>
+    <path class="art-scan" d="M8 5v30" fill="none" stroke="#E4E4E7" opacity=".46"/>
+  </g>
+  <g class="title-resolve" transform="translate(24 56) scale(1.12)" fill="#E4E4E7" aria-hidden="true">
+    <use href="#glyph-69" x="0"/> <use href="#glyph-68" x="15"/> <use href="#glyph-85" x="30"/>
+    <use href="#glyph-73" x="45"/> <use href="#glyph-78" x="60"/> <use href="#glyph-83" x="75"/>
+    <use href="#glyph-73" x="90"/> <use href="#glyph-71" x="105"/> <use href="#glyph-72" x="120"/>
+    <use href="#glyph-84" x="135"/> <use href="#glyph-73" x="165"/> <use href="#glyph-78" x="180"/>
+    <use href="#glyph-68" x="195"/> <use href="#glyph-79" x="210"/> <use href="#glyph-78" x="225"/>
+    <use href="#glyph-69" x="240"/> <use href="#glyph-83" x="255"/> <use href="#glyph-73" x="270"/>
+    <use href="#glyph-65" x="285"/>
+  </g>
+  <g transform="translate(24 86) scale(.68)" fill="#A3FF12" aria-hidden="true">
+    <use href="#glyph-68" x="0"/> <use href="#glyph-65" x="15"/> <use href="#glyph-84" x="30"/>
+    <use href="#glyph-65" x="45"/> <use href="#glyph-65" x="75"/> <use href="#glyph-78" x="90"/>
+    <use href="#glyph-65" x="105"/> <use href="#glyph-76" x="120"/> <use href="#glyph-89" x="135"/>
+    <use href="#glyph-84" x="150"/> <use href="#glyph-73" x="165"/> <use href="#glyph-67" x="180"/>
+    <use href="#glyph-83" x="195"/> <use href="#glyph-47" x="225"/> <use href="#glyph-66" x="255"/>
+    <use href="#glyph-85" x="270"/> <use href="#glyph-83" x="285"/> <use href="#glyph-73" x="300"/>
+    <use href="#glyph-78" x="315"/> <use href="#glyph-69" x="330"/> <use href="#glyph-83" x="345"/>
+    <use href="#glyph-83" x="360"/> <use href="#glyph-73" x="390"/> <use href="#glyph-78" x="405"/>
+    <use href="#glyph-84" x="420"/> <use href="#glyph-69" x="435"/> <use href="#glyph-76" x="450"/>
+    <use href="#glyph-76" x="465"/> <use href="#glyph-73" x="480"/> <use href="#glyph-71" x="495"/>
+    <use href="#glyph-69" x="510"/> <use href="#glyph-78" x="525"/> <use href="#glyph-67" x="540"/>
+    <use href="#glyph-69" x="555"/>
+  </g>
+
+  <g font-family="ui-monospace, Consolas, monospace" font-size="15.5" fill="#E4E4E7">
+    <text x="24" y="122">Interactive dashboard for digital</text>
+    <text x="24" y="141">access disparities and school</text>
+    <text x="24" y="160">participation prediction in Indonesia.</text>
+  </g>
+  <g font-family="ui-monospace, Consolas, monospace" font-size="14" fill="#8A8A8A">
+    <text x="24" y="179">Python / Streamlit</text>
+  </g>
+  <g transform="translate(24 211) scale(.63)" fill="#A3FF12" aria-hidden="true">
+    <use href="#glyph-86" x="0"/> <use href="#glyph-73" x="15"/> <use href="#glyph-69" x="30"/>
+    <use href="#glyph-87" x="45"/> <use href="#glyph-82" x="75"/> <use href="#glyph-69" x="90"/>
+    <use href="#glyph-80" x="105"/> <use href="#glyph-79" x="120"/> <use href="#glyph-83" x="135"/>
+    <use href="#glyph-73" x="150"/> <use href="#glyph-84" x="165"/> <use href="#glyph-79" x="180"/>
+    <use href="#glyph-82" x="195"/> <use href="#glyph-89" x="210"/>
+  </g>
+  <path class="direction" d="m418 212 7 6-7 6m8-12 7 6-7 6" fill="none"
+        stroke="#A3FF12" stroke-width="1.75" opacity=".76" aria-hidden="true"/>
+  </g>
+  <g clip-path="url(#fdhil-crt-screen)" aria-hidden="true"><rect class="signal-sweep" x="11" y="-24" width="438" height="24" opacity="0" fill="url(#fdhil-crt-sweep)"/></g>
+  <g class="signal-slice" clip-path="url(#fdhil-crt-bands)" opacity="0" aria-hidden="true" pointer-events="none">
+    <use href="#fdhil-crt-image" x="-3" opacity=".46"/>
+    <use class="signal-copy" href="#fdhil-crt-image"/>
+    <g fill="#A3FF12" opacity=".16"><rect x="11" y="74" width="438" height="1"/><rect x="11" y="142" width="438" height="1"/><rect x="11" y="182" width="438" height="1"/></g>
+    <rect x="52" y="74" width="2" height="1" fill="#E4E4E7" opacity=".64"/><rect x="128" y="143" width="3" height="1" fill="#A3FF12" opacity=".64"/><rect x="205" y="182" width="4" height="1" fill="#E4E4E7" opacity=".64"/><rect x="282" y="75" width="5" height="1" fill="#A3FF12" opacity=".64"/><rect x="359" y="142" width="6" height="1" fill="#E4E4E7" opacity=".64"/><rect x="435" y="183" width="2" height="1" fill="#A3FF12" opacity=".64"/><rect x="74" y="74" width="3" height="1" fill="#E4E4E7" opacity=".64"/><rect x="151" y="143" width="4" height="1" fill="#A3FF12" opacity=".64"/><rect x="228" y="182" width="5" height="1" fill="#E4E4E7" opacity=".64"/>
+  </g>
+</svg>

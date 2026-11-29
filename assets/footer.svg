@@ -1,0 +1,249 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 180" width="960" height="180" role="img" aria-labelledby="title description">
+  <title id="title">FDHIL17 Arcade Terminal / 06</title>
+  <desc id="description">fdhil17@arcade:~$ exit. THANKS FOR PLAYING. SEE YOU IN THE NEXT BUILD. SESSION ENDED. FDHIL17 / PLAYER 1.</desc>
+
+  <style>
+    .exit-letter { animation: var(--exit) 19s step-end infinite; }
+    .cursor-ready { animation: cursor-gate 19s step-end infinite; }
+    .cursor { animation: blink 1.8s step-end .81s infinite; }
+    .led { animation: pulse 6s ease-in-out infinite; }
+    .sweep { animation: sweep 10s linear infinite; }
+
+    @keyframes cursor-gate { 0% {opacity:0} 4.21053%,100% {opacity:1} }
+    @keyframes blink { 0%, 65% { opacity:.9; } 66%, 100% { opacity:.24; } }
+    @keyframes pulse { 0%, 100% { opacity:.48; } 50% { opacity:.76; } }
+    @keyframes sweep {
+      0%, 45% { transform:translateY(0); opacity:0; }
+      55%, 85% { opacity:.65; }
+      97%, 100% { transform:translateY(206px); opacity:0; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .exit-letter, .cursor-ready, .cursor, .led, .sweep { animation:none; }
+    }
+  @keyframes line-0-glyph-0 {0%{opacity:1} 32.63459%,100%{opacity:0}}
+    @keyframes line-0-glyph-1 {0%{opacity:1} 33.85798%,100%{opacity:0}}
+    @keyframes line-0-glyph-2 {0%{opacity:1} 35.08136%,100%{opacity:0}}
+    @keyframes line-0-glyph-3 {0%{opacity:1} 36.30474%,100%{opacity:0}}
+    @keyframes line-0-glyph-4 {0%{opacity:1} 37.52812%,100%{opacity:0}}
+    @keyframes line-0-glyph-5 {0%{opacity:1} 38.75151%,100%{opacity:0}}
+    @keyframes line-0-glyph-6 {0%{opacity:1} 41.19827%,100%{opacity:0}}
+    @keyframes line-0-glyph-7 {0%{opacity:1} 42.42166%,100%{opacity:0}}
+    @keyframes line-0-glyph-8 {0%{opacity:1} 43.64504%,100%{opacity:0}}
+    @keyframes line-0-glyph-9 {0%{opacity:1} 46.09180%,100%{opacity:0}}
+    @keyframes line-0-glyph-10 {0%{opacity:1} 47.31519%,100%{opacity:0}}
+    @keyframes line-0-glyph-11 {0%{opacity:1} 48.53857%,100%{opacity:0}}
+    @keyframes line-0-glyph-12 {0%{opacity:1} 49.76195%,100%{opacity:0}}
+    @keyframes line-0-glyph-13 {0%{opacity:1} 50.98534%,100%{opacity:0}}
+    @keyframes line-0-glyph-14 {0%{opacity:1} 52.20872%,100%{opacity:0}}
+    @keyframes line-0-glyph-15 {0%{opacity:1} 53.43210%,100%{opacity:0}}
+    @keyframes line-1-glyph-0 {0%{opacity:1} 77.93477%,100%{opacity:0}}
+    @keyframes line-1-glyph-1 {0%{opacity:1} 77.36838%,100%{opacity:0}}
+    @keyframes line-1-glyph-2 {0%{opacity:1} 76.80199%,100%{opacity:0}}
+    @keyframes line-1-glyph-3 {0%{opacity:1} 75.66921%,100%{opacity:0}}
+    @keyframes line-1-glyph-4 {0%{opacity:1} 75.10282%,100%{opacity:0}}
+    @keyframes line-1-glyph-5 {0%{opacity:1} 74.53643%,100%{opacity:0}}
+    @keyframes line-1-glyph-6 {0%{opacity:1} 73.40365%,100%{opacity:0}}
+    @keyframes line-1-glyph-7 {0%{opacity:1} 72.83726%,100%{opacity:0}}
+    @keyframes line-1-glyph-8 {0%{opacity:1} 71.70447%,100%{opacity:0}}
+    @keyframes line-1-glyph-9 {0%{opacity:1} 71.13808%,100%{opacity:0}}
+    @keyframes line-1-glyph-10 {0%{opacity:1} 70.57169%,100%{opacity:0}}
+    @keyframes line-1-glyph-11 {0%{opacity:1} 69.43891%,100%{opacity:0}}
+    @keyframes line-1-glyph-12 {0%{opacity:1} 68.87252%,100%{opacity:0}}
+    @keyframes line-1-glyph-13 {0%{opacity:1} 68.30613%,100%{opacity:0}}
+    @keyframes line-1-glyph-14 {0%{opacity:1} 67.73974%,100%{opacity:0}}
+    @keyframes line-1-glyph-15 {0%{opacity:1} 66.60695%,100%{opacity:0}}
+    @keyframes line-1-glyph-16 {0%{opacity:1} 66.04056%,100%{opacity:0}}
+    @keyframes line-1-glyph-17 {0%{opacity:1} 65.47417%,100%{opacity:0}}
+    @keyframes line-1-glyph-18 {0%{opacity:1} 64.90778%,100%{opacity:0}}
+    @keyframes line-1-glyph-19 {0%{opacity:1} 64.34139%,100%{opacity:0}}
+    @keyframes line-1-glyph-20 {0%{opacity:1} 63.77500%,100%{opacity:0}}
+    @keyframes exit-0 {0%{opacity:0} 1.05263%,100%{opacity:1}}
+    @keyframes exit-1 {0%{opacity:0} 2.10526%,100%{opacity:1}}
+    @keyframes exit-2 {0%{opacity:0} 3.15789%,100%{opacity:1}}
+    @keyframes exit-3 {0%{opacity:0} 4.21053%,100%{opacity:1}}
+    .chase-glyph { animation:var(--eat) 19s step-end infinite; }
+    .chase-actor { animation:chase-track 19s linear infinite, chase-gate 19s step-end infinite; }
+    .chase-facing { animation:chase-facing 19s step-end infinite; }
+    .chase-mouth { animation:chase-bite .36s ease-in-out infinite; }
+    .game-over { animation:game-over 19s steps(8,end) infinite; }
+    @keyframes chase-track { 0%,25.78947%{transform:translate(24px,84px)} 56.31579%{transform:translate(810px,84px)} 59.73684%{transform:translate(810px,127px)} 84.21053%,100%{transform:translate(110px,127px)} }
+    @keyframes chase-gate {0%{opacity:0} 25.78947%{opacity:1} 84.21053%,100%{opacity:0}}
+    @keyframes chase-facing {0%{transform:rotate(0deg)} 56.31579%{transform:rotate(90deg)} 59.73684%,100%{transform:rotate(180deg)}}
+    @keyframes chase-bite {0%,100%{transform:scaleY(1)}50%{transform:scaleY(0)}}
+    @keyframes game-over {0%,85.00000%{opacity:0;clip-path:inset(0 100% 0 0)} 86.84211%{opacity:1;clip-path:inset(0);transform:translateX(5px)} 87.78947%,100%{opacity:1;clip-path:inset(0);transform:translateX(0)}}
+    @media (prefers-reduced-motion: reduce) { .chase-glyph,.chase-actor,.chase-facing,.chase-mouth,.game-over { animation:none; } .game-over,.chase-actor { display:none; } }
+  </style>
+
+  <defs>
+    <clipPath id="screen"><rect x="10" y="9" width="940" height="162"/></clipPath>
+    <pattern id="scanlines" width="1" height="6" patternUnits="userSpaceOnUse">
+      <rect width="1" height="1.5" fill="#E4E4E7" opacity=".055"/>
+    </pattern>
+    <radialGradient id="vignette" r=".72">
+      <stop offset=".55" stop-color="#080808" stop-opacity="0"/>
+      <stop offset="1" stop-color="#080808" stop-opacity=".32"/>
+    </radialGradient>
+    <linearGradient id="scan" x2="0" y2="1">
+      <stop stop-color="#A3FF12" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#A3FF12" stop-opacity=".065"/>
+      <stop offset="1" stop-color="#A3FF12" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="phosphor" x="-100%" y="-100%" width="300%" height="300%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="2" result="blur"/>
+      <feComponentTransfer in="blur"><feFuncA type="linear" slope=".28"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <!-- Terminal bitmap glyphs on the hero's original 15-unit advance. -->
+    <path id="glyph-102" d="M4.8 0h4.8v3h-4.8z M2.4 3h2.4v3h-2.4z M2.4 6h2.4v3h-2.4z M0 9h9.6v3h-9.6z M2.4 12h2.4v3h-2.4z M2.4 15h2.4v3h-2.4z M2.4 18h2.4v3h-2.4z"/>
+    <path id="glyph-100" d="M9.6 0h2.4v3h-2.4z M9.6 3h2.4v3h-2.4z M2.4 6h4.8v3h-4.8z M9.6 6h2.4v3h-2.4z M0 9h2.4v3h-2.4z M7.2 9h4.8v3h-4.8z M0 12h2.4v3h-2.4z M9.6 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M9.6 15h2.4v3h-2.4z M2.4 18h9.6v3h-9.6z"/>
+    <path id="glyph-104" d="M0 0h2.4v3h-2.4z M0 3h2.4v3h-2.4z M0 6h2.4v3h-2.4z M4.8 6h4.8v3h-4.8z M0 9h4.8v3h-4.8z M9.6 9h2.4v3h-2.4z M0 12h2.4v3h-2.4z M9.6 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M9.6 15h2.4v3h-2.4z M0 18h2.4v3h-2.4z M9.6 18h2.4v3h-2.4z"/>
+    <path id="glyph-105" d="M4.8 0h2.4v3h-2.4z M2.4 6h4.8v3h-4.8z M4.8 9h2.4v3h-2.4z M4.8 12h2.4v3h-2.4z M4.8 15h2.4v3h-2.4z M2.4 18h7.2v3h-7.2z"/>
+    <path id="glyph-108" d="M2.4 0h4.8v3h-4.8z M4.8 3h2.4v3h-2.4z M4.8 6h2.4v3h-2.4z M4.8 9h2.4v3h-2.4z M4.8 12h2.4v3h-2.4z M4.8 15h2.4v3h-2.4z M2.4 18h7.2v3h-7.2z"/>
+    <path id="glyph-49" transform="scale(.4 .5)" d="M12 0h6v6h-6z M6 6h12v6h-12z M12 12h6v6h-6z M12 18h6v6h-6z M12 24h6v6h-6z M12 30h6v6h-6z M6 36h18v6h-18z"/>
+    <path id="glyph-55" d="M0 0h12v3h-12z M9.6 3h2.4v3h-2.4z M7.2 6h2.4v3h-2.4z M4.8 9h2.4v3h-2.4z M2.4 12h2.4v3h-2.4z M2.4 15h2.4v3h-2.4z M2.4 18h2.4v3h-2.4z"/>
+    <path id="glyph-64" transform="scale(.4 .5)" d="M6 0h18v6h-18z M0 6h6v6h-6z M24 6h6v6h-6z M0 12h6v6h-6z M12 12h18v6h-18z M0 18h6v6h-6z M12 18h18v6h-18z M0 24h6v6h-6z M0 30h6v6h-6z M6 36h24v6h-24z"/>
+    <path id="glyph-97" d="M2.4 6h7.2v3h-7.2z M9.6 9h2.4v3h-2.4z M2.4 12h9.6v3h-9.6z M0 15h2.4v3h-2.4z M9.6 15h2.4v3h-2.4z M2.4 18h9.6v3h-9.6z"/>
+    <path id="glyph-114" d="M0 6h2.4v3h-2.4z M4.8 6h4.8v3h-4.8z M0 9h4.8v3h-4.8z M9.6 9h2.4v3h-2.4z M0 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M0 18h2.4v3h-2.4z"/>
+    <path id="glyph-99" d="M2.4 6h9.6v3h-9.6z M0 9h2.4v3h-2.4z M0 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M2.4 18h9.6v3h-9.6z"/>
+    <path id="glyph-101" d="M2.4 6h7.2v3h-7.2z M0 9h2.4v3h-2.4z M9.6 9h2.4v3h-2.4z M0 12h12v3h-12z M0 15h2.4v3h-2.4z M2.4 18h9.6v3h-9.6z"/>
+    <path id="glyph-58" d="M2.4 3h4.8v3h-4.8z M2.4 6h4.8v3h-4.8z M2.4 12h4.8v3h-4.8z M2.4 15h4.8v3h-4.8z"/>
+    <path id="glyph-126" d="M2.4 6h2.4v3h-2.4z M9.6 6h2.4v3h-2.4z M0 9h2.4v3h-2.4z M4.8 9h4.8v3h-4.8z"/>
+    <path id="glyph-36" transform="scale(.4 .5)" d="M12 0h6v6h-6z M0 6h30v6h-30z M0 12h6v6h-6z M12 12h6v6h-6z M0 18h30v6h-30z M12 24h6v6h-6z M24 24h6v6h-6z M0 30h30v6h-30z M12 36h6v6h-6z"/>
+    <path id="glyph-120" d="M0 6h2.4v3h-2.4z M9.6 6h2.4v3h-2.4z M2.4 9h2.4v3h-2.4z M7.2 9h2.4v3h-2.4z M4.8 12h2.4v3h-2.4z M2.4 15h2.4v3h-2.4z M7.2 15h2.4v3h-2.4z M0 18h2.4v3h-2.4z M9.6 18h2.4v3h-2.4z"/>
+    <path id="glyph-116" d="M2.4 0h2.4v3h-2.4z M2.4 3h2.4v3h-2.4z M0 6h9.6v3h-9.6z M2.4 9h2.4v3h-2.4z M2.4 12h2.4v3h-2.4z M2.4 15h2.4v3h-2.4z M4.8 18h4.8v3h-4.8z"/>
+    <path id="glyph-48" transform="scale(.4 .5)" d="M6 0h18v6h-18z M0 6h6v6h-6z M24 6h6v6h-6z M0 12h6v6h-6z M18 12h12v6h-12z M0 18h6v6h-6z M12 18h6v6h-6z M24 18h6v6h-6z M0 24h12v6h-12z M24 24h6v6h-6z M0 30h6v6h-6z M24 30h6v6h-6z M6 36h18v6h-18z"/>
+    <path id="glyph-54" d="M2.4 0h9.6v3H2.4z M0 3h2.4v15H0z M2.4 9h7.2v3H2.4z M9.6 12h2.4v6H9.6z M2.4 18h7.2v3H2.4z"/>
+    <path id="glyph-84" d="M0 0h12v3h-12z M4.8 3h2.4v3h-2.4z M4.8 6h2.4v3h-2.4z M4.8 9h2.4v3h-2.4z M4.8 12h2.4v3h-2.4z M4.8 15h2.4v3h-2.4z M4.8 18h2.4v3h-2.4z"/>
+    <path id="glyph-72" transform="scale(.4 .5)" d="M0 0h6v6h-6z M24 0h6v6h-6z M0 6h6v6h-6z M24 6h6v6h-6z M0 12h6v6h-6z M24 12h6v6h-6z M0 18h30v6h-30z M0 24h6v6h-6z M24 24h6v6h-6z M0 30h6v6h-6z M24 30h6v6h-6z M0 36h6v6h-6z M24 36h6v6h-6z"/>
+    <path id="glyph-65" transform="scale(.4 .5)" d="M6 0h18v6h-18z M0 6h6v6h-6z M24 6h6v6h-6z M0 12h6v6h-6z M24 12h6v6h-6z M0 18h30v6h-30z M0 24h6v6h-6z M24 24h6v6h-6z M0 30h6v6h-6z M24 30h6v6h-6z M0 36h6v6h-6z M24 36h6v6h-6z"/>
+    <path id="glyph-78" transform="scale(.4 .5)" d="M0 0h6v6h-6z M24 0h6v6h-6z M0 6h12v6h-12z M24 6h6v6h-6z M0 12h12v6h-12z M24 12h6v6h-6z M0 18h6v6h-6z M12 18h6v6h-6z M24 18h6v6h-6z M0 24h6v6h-6z M18 24h12v6h-12z M0 30h6v6h-6z M18 30h12v6h-12z M0 36h6v6h-6z M24 36h6v6h-6z"/>
+    <path id="glyph-75" d="M0 0h2.4v3h-2.4z M9.6 0h2.4v3h-2.4z M0 3h2.4v3h-2.4z M7.2 3h2.4v3h-2.4z M0 6h2.4v3h-2.4z M4.8 6h2.4v3h-2.4z M0 9h4.8v3h-4.8z M0 12h2.4v3h-2.4z M4.8 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M7.2 15h2.4v3h-2.4z M0 18h2.4v3h-2.4z M9.6 18h2.4v3h-2.4z"/>
+    <path id="glyph-83" d="M2.4 0h9.6v3h-9.6z M0 3h2.4v3h-2.4z M0 6h2.4v3h-2.4z M2.4 9h7.2v3h-7.2z M9.6 12h2.4v3h-2.4z M9.6 15h2.4v3h-2.4z M0 18h9.6v3h-9.6z"/>
+    <path id="glyph-70" transform="scale(.4 .5)" d="M0 0h30v6h-30z M0 6h6v6h-6z M0 12h6v6h-6z M0 18h24v6h-24z M0 24h6v6h-6z M0 30h6v6h-6z M0 36h6v6h-6z"/>
+    <path id="glyph-79" d="M2.4 0h7.2v3h-7.2z M0 3h2.4v3h-2.4z M9.6 3h2.4v3h-2.4z M0 6h2.4v3h-2.4z M9.6 6h2.4v3h-2.4z M0 9h2.4v3h-2.4z M9.6 9h2.4v3h-2.4z M0 12h2.4v3h-2.4z M9.6 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M9.6 15h2.4v3h-2.4z M2.4 18h7.2v3h-7.2z"/>
+    <path id="glyph-82" transform="scale(.4 .5)" d="M0 0h24v6h-24z M0 6h6v6h-6z M24 6h6v6h-6z M0 12h6v6h-6z M24 12h6v6h-6z M0 18h24v6h-24z M0 24h6v6h-6z M12 24h6v6h-6z M0 30h6v6h-6z M18 30h6v6h-6z M0 36h6v6h-6z M24 36h6v6h-6z"/>
+    <path id="glyph-80" d="M0 0h9.6v3h-9.6z M0 3h2.4v3h-2.4z M9.6 3h2.4v3h-2.4z M0 6h2.4v3h-2.4z M9.6 6h2.4v3h-2.4z M0 9h9.6v3h-9.6z M0 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M0 18h2.4v3h-2.4z"/>
+    <path id="glyph-76" transform="scale(.4 .5)" d="M0 0h6v6h-6z M0 6h6v6h-6z M0 12h6v6h-6z M0 18h6v6h-6z M0 24h6v6h-6z M0 30h6v6h-6z M0 36h30v6h-30z"/>
+    <path id="glyph-89" d="M0 0h2.4v3h-2.4z M9.6 0h2.4v3h-2.4z M0 3h2.4v3h-2.4z M9.6 3h2.4v3h-2.4z M2.4 6h2.4v3h-2.4z M7.2 6h2.4v3h-2.4z M4.8 9h2.4v3h-2.4z M4.8 12h2.4v3h-2.4z M4.8 15h2.4v3h-2.4z M4.8 18h2.4v3h-2.4z"/>
+    <path id="glyph-73" transform="scale(.4 .5)" d="M0 0h30v6h-30z M12 6h6v6h-6z M12 12h6v6h-6z M12 18h6v6h-6z M12 24h6v6h-6z M12 30h6v6h-6z M0 36h30v6h-30z"/>
+    <path id="glyph-71" d="M2.4 0h2.4v3h-2.4z M4.8 0h2.4v3h-2.4z M7.2 0h2.4v3h-2.4z M9.6 0h2.4v3h-2.4z M0 3h2.4v3h-2.4z M0 6h2.4v3h-2.4z M0 9h2.4v3h-2.4z M7.2 9h2.4v3h-2.4z M9.6 9h2.4v3h-2.4z M0 12h2.4v3h-2.4z M9.6 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M9.6 15h2.4v3h-2.4z M2.4 18h2.4v3h-2.4z M4.8 18h2.4v3h-2.4z M7.2 18h2.4v3h-2.4z M9.6 18h2.4v3h-2.4z"/>
+    <path id="glyph-69" d="M0 0h12v3h-12z M0 3h2.4v3h-2.4z M0 6h2.4v3h-2.4z M0 9h9.6v3h-9.6z M0 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M0 18h12v3h-12z"/>
+    <path id="glyph-85" transform="scale(.4 .5)" d="M0 0h6v6h-6z M24 0h6v6h-6z M0 6h6v6h-6z M24 6h6v6h-6z M0 12h6v6h-6z M24 12h6v6h-6z M0 18h6v6h-6z M24 18h6v6h-6z M0 24h6v6h-6z M24 24h6v6h-6z M0 30h6v6h-6z M24 30h6v6h-6z M6 36h18v6h-18z"/>
+    <path id="glyph-88" transform="scale(.4 .5)" d="M0 0h6v6h-6z M24 0h6v6h-6z M0 6h6v6h-6z M24 6h6v6h-6z M6 12h6v6h-6z M18 12h6v6h-6z M12 18h6v6h-6z M6 24h6v6h-6z M18 24h6v6h-6z M0 30h6v6h-6z M24 30h6v6h-6z M0 36h6v6h-6z M24 36h6v6h-6z"/>
+    <path id="glyph-66" d="M0 0h9.6v3h-9.6z M0 3h2.4v3h-2.4z M9.6 3h2.4v3h-2.4z M0 6h2.4v3h-2.4z M9.6 6h2.4v3h-2.4z M0 9h9.6v3h-9.6z M0 12h2.4v3h-2.4z M9.6 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M9.6 15h2.4v3h-2.4z M0 18h9.6v3h-9.6z"/>
+    <path id="glyph-68" transform="scale(.4 .5)" d="M0 0h24v6h-24z M0 6h6v6h-6z M24 6h6v6h-6z M0 12h6v6h-6z M24 12h6v6h-6z M0 18h6v6h-6z M24 18h6v6h-6z M0 24h6v6h-6z M24 24h6v6h-6z M0 30h6v6h-6z M24 30h6v6h-6z M0 36h24v6h-24z"/>
+    <path id="glyph-46" d="M2.4 15h4.8v3h-4.8z M2.4 18h4.8v3h-4.8z"/>
+    <path id="glyph-47" d="M9.6 0h2.4v3h-2.4z M9.6 3h2.4v3h-2.4z M7.2 6h2.4v3h-2.4z M4.8 9h2.4v3h-2.4z M2.4 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M0 18h2.4v3h-2.4z"/>
+    <path id="glyph-86" d="M0 0h2.4v3h-2.4z M9.6 0h2.4v3h-2.4z M0 3h2.4v3h-2.4z M9.6 3h2.4v3h-2.4z M0 6h2.4v3h-2.4z M9.6 6h2.4v3h-2.4z M0 9h2.4v3h-2.4z M9.6 9h2.4v3h-2.4z M0 12h2.4v3h-2.4z M9.6 12h2.4v3h-2.4z M2.4 15h2.4v3h-2.4z M7.2 15h2.4v3h-2.4z M4.8 18h2.4v3h-2.4z"/>
+    <path id="glyph-77" transform="scale(.4 .5)" d="M0 0h6v6h-6z M24 0h6v6h-6z M0 6h12v6h-12z M18 6h12v6h-12z M0 12h6v6h-6z M12 12h6v6h-6z M24 12h6v6h-6z M0 18h6v6h-6z M12 18h6v6h-6z M24 18h6v6h-6z M0 24h6v6h-6z M24 24h6v6h-6z M0 30h6v6h-6z M24 30h6v6h-6z M0 36h6v6h-6z M24 36h6v6h-6z"/>
+  </defs>
+  <style>
+    .signal-sweep { animation: signal-sweep 13.68s linear 2s infinite; }
+    .signal-slice { animation: signal-gate 19s step-end 2s infinite; }
+    .signal-copy { animation: signal-shift 19s step-end 2s infinite; }
+    @keyframes signal-gate { 0%,75%,76.7%,100% { opacity:0 } 75.1%,76.55% { opacity:1 } }
+    @keyframes signal-shift {
+      0%,75%,76.7%,100% { transform:translate(0,0); }
+      75.1% { transform:translate(7px,-1px); }
+      75.7% { transform:translate(-5px,1px); }
+      76.1% { transform:translate(3px,0); }
+    }
+    @keyframes signal-sweep {
+      0%,50% { transform:translateY(0); opacity:0; }
+      56%,83% { opacity:.52; }
+      94%,100% { transform:translateY(204px); opacity:0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .signal-slice, .signal-copy, .signal-sweep { animation:none; }
+      .signal-slice, .signal-sweep { display:none; }
+    }
+  </style>
+  <defs><linearGradient id="fdhil-crt-sweep" x2="0" y2="1"><stop stop-color="#A3FF12" stop-opacity="0"/><stop offset=".52" stop-color="#A3FF12" stop-opacity=".045"/><stop offset="1" stop-color="#A3FF12" stop-opacity="0"/></linearGradient><clipPath id="fdhil-crt-screen"><rect x="11" y="11" width="938" height="158"/></clipPath><clipPath id="fdhil-crt-bands"><rect x="11" y="56" width="938" height="5"/><rect x="11" y="106" width="938" height="5"/><rect x="11" y="137" width="938" height="5"/></clipPath></defs>
+  <g id="fdhil-crt-image">
+
+  <rect width="960" height="180" fill="#080808"/>
+  <g fill="none" stroke="#2A2A2A">
+    <rect x="3.5" y="3.5" width="953" height="173"/>
+    <rect x="9.5" y="8.5" width="941" height="163"/>
+    <path d="M28 49.5h904 M28 145.5h904"/>
+  </g>
+  <path d="M4 15V4h15 M941 4h15v11 M4 165v11h15 M941 176h15v-11"
+        fill="none" stroke="#A3FF12" stroke-width="1.5" opacity=".85"/>
+
+  <g clip-path="url(#screen)" aria-hidden="true">
+    <rect x="10" y="9" width="940" height="162" fill="url(#scanlines)"/>
+    <rect x="10" y="9" width="940" height="162" fill="url(#vignette)"/>
+    <rect class="sweep" x="10" y="-32" width="940" height="40" fill="url(#scan)" opacity="0"/>
+  </g>
+
+  <g transform="translate(28 19) scale(1.12)" fill="#A3FF12" aria-hidden="true">
+    <use href="#glyph-102" x="0"/> <use href="#glyph-100" x="15"/> <use href="#glyph-104" x="30"/>
+    <use href="#glyph-105" x="45"/> <use href="#glyph-108" x="60"/> <use href="#glyph-49" x="75"/>
+    <use href="#glyph-55" x="90"/> <use href="#glyph-64" x="105"/> <use href="#glyph-97" x="120"/>
+    <use href="#glyph-114" x="135"/> <use href="#glyph-99" x="150"/> <use href="#glyph-97" x="165"/>
+    <use href="#glyph-100" x="180"/> <use href="#glyph-101" x="195"/> <use href="#glyph-58" x="210"/>
+    <use href="#glyph-126" x="225"/> <use href="#glyph-36" x="240"/>
+  </g>
+  <g transform="translate(330.4 19) scale(1.12)" fill="#E4E4E7" aria-hidden="true">
+    <use href="#glyph-101" x="0" class="exit-letter" style="--exit:exit-0"/> <use href="#glyph-120" x="15" class="exit-letter" style="--exit:exit-1"/> <use href="#glyph-105" x="30" class="exit-letter" style="--exit:exit-2"/>
+    <use href="#glyph-116" x="45" class="exit-letter" style="--exit:exit-3"/>
+  </g>
+  <g transform="translate(900 19) scale(1.12)" fill="#8A8A8A" aria-hidden="true">
+    <use href="#glyph-48" x="0"/> <use href="#glyph-54" x="15"/>
+  </g>
+  <g class="cursor-ready" aria-hidden="true">
+    <rect class="cursor" x="402" y="38" width="10" height="3" fill="#A3FF12" opacity=".72" filter="url(#phosphor)"/>
+  </g>
+
+  <g transform="translate(199.65 62) scale(2.1)" fill="#E4E4E7" aria-hidden="true">
+    <use href="#glyph-84" x="0" class="chase-glyph" data-bite="6.20057" data-center="212.25000" style="--eat:line-0-glyph-0"/> <use href="#glyph-72" x="15" class="chase-glyph" data-bite="6.43302" data-center="243.75000" style="--eat:line-0-glyph-1"/> <use href="#glyph-65" x="30" class="chase-glyph" data-bite="6.66546" data-center="275.25000" style="--eat:line-0-glyph-2"/>
+    <use href="#glyph-78" x="45" class="chase-glyph" data-bite="6.89790" data-center="306.75000" style="--eat:line-0-glyph-3"/> <use href="#glyph-75" x="60" class="chase-glyph" data-bite="7.13034" data-center="338.25000" style="--eat:line-0-glyph-4"/> <use href="#glyph-83" x="75" class="chase-glyph" data-bite="7.36279" data-center="369.75000" style="--eat:line-0-glyph-5"/>
+    <use href="#glyph-70" x="105" class="chase-glyph" data-bite="7.82767" data-center="432.75000" style="--eat:line-0-glyph-6"/> <use href="#glyph-79" x="120" class="chase-glyph" data-bite="8.06011" data-center="464.25000" style="--eat:line-0-glyph-7"/> <use href="#glyph-82" x="135" class="chase-glyph" data-bite="8.29256" data-center="495.75000" style="--eat:line-0-glyph-8"/>
+    <use href="#glyph-80" x="165" class="chase-glyph" data-bite="8.75744" data-center="558.75000" style="--eat:line-0-glyph-9"/> <use href="#glyph-76" x="180" class="chase-glyph" data-bite="8.98989" data-center="590.25000" style="--eat:line-0-glyph-10"/> <use href="#glyph-65" x="195" class="chase-glyph" data-bite="9.22233" data-center="621.75000" style="--eat:line-0-glyph-11"/>
+    <use href="#glyph-89" x="210" class="chase-glyph" data-bite="9.45477" data-center="653.25000" style="--eat:line-0-glyph-12"/> <use href="#glyph-73" x="225" class="chase-glyph" data-bite="9.68721" data-center="684.75000" style="--eat:line-0-glyph-13"/> <use href="#glyph-78" x="240" class="chase-glyph" data-bite="9.91966" data-center="716.25000" style="--eat:line-0-glyph-14"/>
+    <use href="#glyph-71" x="255" class="chase-glyph" data-bite="10.15210" data-center="747.75000" style="--eat:line-0-glyph-15"/>
+  </g>
+  <g transform="translate(271.02 116) scale(1.08)" fill="#A3FF12" aria-hidden="true">
+    <use href="#glyph-83" x="0" class="chase-glyph" data-bite="14.80761" data-center="277.50000" style="--eat:line-1-glyph-0"/> <use href="#glyph-69" x="15" class="chase-glyph" data-bite="14.69999" data-center="293.70000" style="--eat:line-1-glyph-1"/> <use href="#glyph-69" x="30" class="chase-glyph" data-bite="14.59238" data-center="309.90000" style="--eat:line-1-glyph-2"/>
+    <use href="#glyph-89" x="60" class="chase-glyph" data-bite="14.37715" data-center="342.30000" style="--eat:line-1-glyph-3"/> <use href="#glyph-79" x="75" class="chase-glyph" data-bite="14.26954" data-center="358.50000" style="--eat:line-1-glyph-4"/> <use href="#glyph-85" x="90" class="chase-glyph" data-bite="14.16192" data-center="374.70000" style="--eat:line-1-glyph-5"/>
+    <use href="#glyph-73" x="120" class="chase-glyph" data-bite="13.94669" data-center="407.10000" style="--eat:line-1-glyph-6"/> <use href="#glyph-78" x="135" class="chase-glyph" data-bite="13.83908" data-center="423.30000" style="--eat:line-1-glyph-7"/> <use href="#glyph-84" x="165" class="chase-glyph" data-bite="13.62385" data-center="455.70000" style="--eat:line-1-glyph-8"/>
+    <use href="#glyph-72" x="180" class="chase-glyph" data-bite="13.51624" data-center="471.90000" style="--eat:line-1-glyph-9"/> <use href="#glyph-69" x="195" class="chase-glyph" data-bite="13.40862" data-center="488.10000" style="--eat:line-1-glyph-10"/> <use href="#glyph-78" x="225" class="chase-glyph" data-bite="13.19339" data-center="520.50000" style="--eat:line-1-glyph-11"/>
+    <use href="#glyph-69" x="240" class="chase-glyph" data-bite="13.08578" data-center="536.70000" style="--eat:line-1-glyph-12"/> <use href="#glyph-88" x="255" class="chase-glyph" data-bite="12.97816" data-center="552.90000" style="--eat:line-1-glyph-13"/> <use href="#glyph-84" x="270" class="chase-glyph" data-bite="12.87055" data-center="569.10000" style="--eat:line-1-glyph-14"/>
+    <use href="#glyph-66" x="300" class="chase-glyph" data-bite="12.65532" data-center="601.50000" style="--eat:line-1-glyph-15"/> <use href="#glyph-85" x="315" class="chase-glyph" data-bite="12.54771" data-center="617.70000" style="--eat:line-1-glyph-16"/> <use href="#glyph-73" x="330" class="chase-glyph" data-bite="12.44009" data-center="633.90000" style="--eat:line-1-glyph-17"/>
+    <use href="#glyph-76" x="345" class="chase-glyph" data-bite="12.33248" data-center="650.10000" style="--eat:line-1-glyph-18"/> <use href="#glyph-68" x="360" class="chase-glyph" data-bite="12.22486" data-center="666.30000" style="--eat:line-1-glyph-19"/> <use href="#glyph-46" x="375" class="chase-glyph" data-bite="12.11725" data-center="682.50000" style="--eat:line-1-glyph-20"/>
+  </g>
+
+  <rect class="led" x="28" y="158" width="7" height="7" fill="#A3FF12" opacity=".58" filter="url(#phosphor)" aria-hidden="true"/>
+  <g transform="translate(46 153) scale(0.76)" fill="#8A8A8A" aria-hidden="true">
+    <use href="#glyph-83" x="0"/> <use href="#glyph-69" x="15"/> <use href="#glyph-83" x="30"/>
+    <use href="#glyph-83" x="45"/> <use href="#glyph-73" x="60"/> <use href="#glyph-79" x="75"/>
+    <use href="#glyph-78" x="90"/> <use href="#glyph-69" x="120"/> <use href="#glyph-78" x="135"/>
+    <use href="#glyph-68" x="150"/> <use href="#glyph-69" x="165"/> <use href="#glyph-68" x="180"/>
+  </g>
+  <g transform="translate(729.08 153) scale(0.76)" fill="#8A8A8A" aria-hidden="true">
+    <use href="#glyph-70" x="0"/> <use href="#glyph-68" x="15"/> <use href="#glyph-72" x="30"/>
+    <use href="#glyph-73" x="45"/> <use href="#glyph-76" x="60"/> <use href="#glyph-49" x="75"/>
+    <use href="#glyph-55" x="90"/> <use href="#glyph-47" x="120"/> <use href="#glyph-80" x="150"/>
+    <use href="#glyph-76" x="165"/> <use href="#glyph-65" x="180"/> <use href="#glyph-89" x="195"/>
+    <use href="#glyph-69" x="210"/> <use href="#glyph-82" x="225"/> <use href="#glyph-49" x="255"/>
+  </g>
+  <g class="chase-actor" opacity="0" aria-hidden="true">
+    <g class="chase-facing">
+      <g transform="scale(2)">
+        <path d="M-3 -7h6v1h2v2h2v8H5v2H3v1h-6V6h-2V4h-2v-8h2v-2h2z" fill="#A3FF12"/>
+        <path class="chase-mouth" d="M0 0h1v-1h2v-1h2v-1h2v6H5V2H3V1H1v-1z" fill="#080808"/>
+        <path d="M0 -5h2v2H0z" fill="#080808"/><path d="M-5 -3h1v4h-1z" fill="#E4E4E7" opacity=".65"/>
+      </g>
+    </g>
+  </g>
+  <g class="game-over" opacity="0" aria-hidden="true"><g transform="translate(315 79) scale(2.5)" fill="#A3FF12"><use href="#glyph-71" x="0"/><use href="#glyph-65" x="15"/><use href="#glyph-77" x="30"/><use href="#glyph-69" x="45"/><use href="#glyph-79" x="75"/><use href="#glyph-86" x="90"/><use href="#glyph-69" x="105"/><use href="#glyph-82" x="120"/></g></g>
+  </g>
+  <g clip-path="url(#fdhil-crt-screen)" aria-hidden="true"><rect class="signal-sweep" x="11" y="-24" width="938" height="24" opacity="0" fill="url(#fdhil-crt-sweep)"/></g>
+  <g class="signal-slice" clip-path="url(#fdhil-crt-bands)" opacity="0" aria-hidden="true" pointer-events="none">
+    <use href="#fdhil-crt-image" x="-3" opacity=".46"/>
+    <use class="signal-copy" href="#fdhil-crt-image"/>
+    <g fill="#A3FF12" opacity=".16"><rect x="11" y="56" width="938" height="1"/><rect x="11" y="106" width="938" height="1"/><rect x="11" y="137" width="938" height="1"/></g>
+    <rect x="98" y="56" width="2" height="1" fill="#E4E4E7" opacity=".64"/><rect x="262" y="107" width="3" height="1" fill="#A3FF12" opacity=".64"/><rect x="427" y="137" width="4" height="1" fill="#E4E4E7" opacity=".64"/><rect x="591" y="57" width="5" height="1" fill="#A3FF12" opacity=".64"/><rect x="756" y="106" width="6" height="1" fill="#E4E4E7" opacity=".64"/><rect x="920" y="138" width="2" height="1" fill="#A3FF12" opacity=".64"/><rect x="146" y="56" width="3" height="1" fill="#E4E4E7" opacity=".64"/><rect x="311" y="107" width="4" height="1" fill="#A3FF12" opacity=".64"/><rect x="475" y="137" width="5" height="1" fill="#E4E4E7" opacity=".64"/>
+  </g>
+</svg>

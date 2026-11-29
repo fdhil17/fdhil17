@@ -1,0 +1,621 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 380" width="960" height="380" role="img" aria-labelledby="title description">
+  <title id="title">FDHIL17 — Arcade Terminal</title>
+  <desc id="description">Player 1. The whoami command identifies Muhammad Fadhil Al Munawwar, specializing in backend, DevOps, and cloud. A pixel ghost accompanies the terminal.</desc>
+
+  <style>
+    .dim { fill: #8A8A8A; }
+    .accent, .cursor { fill: #A3FF12; }
+    .cursor { filter: url(#glow); animation: blink 1s step-end 2.02s infinite; }
+    .identity { animation: identity-cycle 18s step-end infinite; }
+    .scramble { visibility:hidden; animation: var(--decode) 18s step-end infinite; }
+    .fallback { animation: resolve-output 2.02s step-end forwards; }
+    .output-marker { animation: resolve 2.02s step-end; }
+    .message { opacity:0; animation-duration:16.5s; animation-delay:2.02s; animation-iteration-count:infinite; }
+    .type { animation-duration:16.5s; animation-delay:2.02s; animation-iteration-count:infinite; }
+    .ghost { animation: drift 3.6s ease-in-out infinite; }
+    .eyes { animation: glance 9s step-end infinite; }
+    .eyes path { transform-box:fill-box; transform-origin:center; animation: expression 11s step-end infinite; }
+    @keyframes expression { 0%,80%,85%,100% { transform:scaleY(1); } 82% { transform:scaleY(.18); } }
+    @media (prefers-reduced-motion: reduce) { .eyes path { animation:none; } }
+    .sweep { opacity:0; animation: sweep 7s linear infinite; }
+    .flicker { animation: flicker 11s ease-in-out infinite; }
+    .led { animation: blink 3.3s step-end infinite; }
+
+    @keyframes resolve { from { visibility:hidden; } to { visibility:visible; } }
+    @keyframes resolve-output { from, to { visibility:hidden; } }
+    @keyframes identity-cycle { 0% { visibility:hidden; } 11.22222%,100% { visibility:visible; } }
+    @keyframes decode-0 { 0% { visibility:hidden; } 1.11111% { visibility:visible; } 2.05556%,100% { visibility:hidden; } }
+    @keyframes decode-1 { 0% { visibility:hidden; } 2.05556% { visibility:visible; } 3.05556%,100% { visibility:hidden; } }
+    @keyframes decode-2 { 0% { visibility:hidden; } 3.05556% { visibility:visible; } 4.16667%,100% { visibility:hidden; } }
+    @keyframes decode-3 { 0% { visibility:hidden; } 4.16667% { visibility:visible; } 5.38889%,100% { visibility:hidden; } }
+    @keyframes decode-4 { 0% { visibility:hidden; } 5.38889% { visibility:visible; } 6.72222%,100% { visibility:hidden; } }
+    @keyframes decode-5 { 0% { visibility:hidden; } 6.72222% { visibility:visible; } 8.16667%,100% { visibility:hidden; } }
+    @keyframes decode-6 { 0% { visibility:hidden; } 8.16667% { visibility:visible; } 9.72222%,100% { visibility:hidden; } }
+    @keyframes decode-7 { 0% { visibility:hidden; } 9.72222% { visibility:visible; } 11.22222%,100% { visibility:hidden; } }
+    @keyframes blink { 0%, 64% { opacity:1; } 65%, 100% { opacity:.3; } }
+    @keyframes drift { 0%, 100% { transform:translateY(0); } 50% { transform:translateY(-5px) scaleY(.96); } }
+    @keyframes glance { 0%, 57%, 76% { transform:translateX(0); } 58% { transform:translateX(-3px); } 68% { transform:translateX(3px); } }
+    @keyframes sweep { from { opacity:1; transform:translateY(-42px); } to { opacity:1; transform:translateY(346px); } }
+    @keyframes flicker { 0%, 100% { opacity:.015; } 36% { opacity:.027; } 68% { opacity:.009; } }
+    
+    @keyframes type-0 {
+      0%, 0.000000% { transform:translateX(0); animation-timing-function:steps(30, end); }
+      10.000000%, 100% { transform:translateX(450px); }
+    }
+    @keyframes message-0 {
+      0.000000% { opacity:1; }
+      31.500000% { opacity:1; }
+      33.333333% { opacity:0; }
+    }
+    @keyframes type-1 {
+      0%, 33.333333% { transform:translateX(0); animation-timing-function:steps(32, end); }
+      43.333333%, 100% { transform:translateX(480px); }
+    }
+    @keyframes message-1 {
+      0%, 33.333332% { opacity:0; }
+      33.333333% { opacity:1; }
+      64.833333% { opacity:1; }
+      66.666666% { opacity:0; }
+    }
+    @keyframes type-2 {
+      0%, 66.666666% { transform:translateX(0); animation-timing-function:steps(31, end); }
+      76.666666%, 100% { transform:translateX(465px); }
+    }
+    @keyframes message-2 {
+      0%, 66.666665% { opacity:0; }
+      66.666666% { opacity:1; }
+      98.166666% { opacity:1; }
+      99.999999% { opacity:0; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .motion { animation:none; }
+    }
+  </style>
+
+  <defs>
+    <clipPath id="screen"><rect x="23" y="22" width="914" height="336"/></clipPath>
+    <pattern id="scanlines" width="1" height="6" patternUnits="userSpaceOnUse">
+      <rect width="1" height="1.5" fill="#E4E4E7" opacity=".055"/>
+    </pattern>
+    <radialGradient id="vignette" cx=".5" cy=".48" r=".69">
+      <stop offset=".52" stop-color="#080808" stop-opacity="0"/>
+      <stop offset="1" stop-color="#080808" stop-opacity=".30"/>
+    </radialGradient>
+    <linearGradient id="scan-light" x2="0" y2="1">
+      <stop stop-color="#A3FF12" stop-opacity="0"/>
+      <stop offset=".7" stop-color="#A3FF12" stop-opacity=".047"/>
+      <stop offset="1" stop-color="#A3FF12" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-.5" y="-.5" width="2" height="2">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="2.5" result="blur"/>
+      <feFlood flood-color="#A3FF12" flood-opacity=".28"/>
+      <feComposite in2="blur" operator="in"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <!-- Name glyphs share a 5 x 7 grid and a 36-unit advance. -->
+    <path id="glyph-35" d="M6 0h6v6h-6z M18 0h6v6h-6z M6 6h6v6h-6z M18 6h6v6h-6z M0 12h30v6h-30z M6 18h6v6h-6z M18 18h6v6h-6z M0 24h30v6h-30z M6 30h6v6h-6z M18 30h6v6h-6z M6 36h6v6h-6z M18 36h6v6h-6z"/>
+    <path id="glyph-36" d="M12 0h6v6h-6z M0 6h30v6h-30z M0 12h6v6h-6z M12 12h6v6h-6z M0 18h30v6h-30z M12 24h6v6h-6z M24 24h6v6h-6z M0 30h30v6h-30z M12 36h6v6h-6z"/>
+    <path id="glyph-37" d="M0 0h12v6h-12z M24 0h6v6h-6z M0 6h12v6h-12z M24 6h6v6h-6z M18 12h6v6h-6z M12 18h6v6h-6z M6 24h6v6h-6z M0 30h6v6h-6z M18 30h12v6h-12z M0 36h6v6h-6z M18 36h12v6h-12z"/>
+    <path id="glyph-48" d="M6 0h18v6h-18z M0 6h6v6h-6z M24 6h6v6h-6z M0 12h6v6h-6z M18 12h12v6h-12z M0 18h6v6h-6z M12 18h6v6h-6z M24 18h6v6h-6z M0 24h12v6h-12z M24 24h6v6h-6z M0 30h6v6h-6z M24 30h6v6h-6z M6 36h18v6h-18z"/>
+    <path id="glyph-49" d="M12 0h6v6h-6z M6 6h12v6h-12z M12 12h6v6h-6z M12 18h6v6h-6z M12 24h6v6h-6z M12 30h6v6h-6z M6 36h18v6h-18z"/>
+    <path id="glyph-64" d="M6 0h18v6h-18z M0 6h6v6h-6z M24 6h6v6h-6z M0 12h6v6h-6z M12 12h18v6h-18z M0 18h6v6h-6z M12 18h18v6h-18z M0 24h6v6h-6z M0 30h6v6h-6z M6 36h24v6h-24z"/>
+    <path id="glyph-65" d="M6 0h18v6h-18z M0 6h6v6h-6z M24 6h6v6h-6z M0 12h6v6h-6z M24 12h6v6h-6z M0 18h30v6h-30z M0 24h6v6h-6z M24 24h6v6h-6z M0 30h6v6h-6z M24 30h6v6h-6z M0 36h6v6h-6z M24 36h6v6h-6z"/>
+    <path id="glyph-68" d="M0 0h24v6h-24z M0 6h6v6h-6z M24 6h6v6h-6z M0 12h6v6h-6z M24 12h6v6h-6z M0 18h6v6h-6z M24 18h6v6h-6z M0 24h6v6h-6z M24 24h6v6h-6z M0 30h6v6h-6z M24 30h6v6h-6z M0 36h24v6h-24z"/>
+    <path id="glyph-70" d="M0 0h30v6h-30z M0 6h6v6h-6z M0 12h6v6h-6z M0 18h24v6h-24z M0 24h6v6h-6z M0 30h6v6h-6z M0 36h6v6h-6z"/>
+    <path id="glyph-72" d="M0 0h6v6h-6z M24 0h6v6h-6z M0 6h6v6h-6z M24 6h6v6h-6z M0 12h6v6h-6z M24 12h6v6h-6z M0 18h30v6h-30z M0 24h6v6h-6z M24 24h6v6h-6z M0 30h6v6h-6z M24 30h6v6h-6z M0 36h6v6h-6z M24 36h6v6h-6z"/>
+    <path id="glyph-73" d="M0 0h30v6h-30z M12 6h6v6h-6z M12 12h6v6h-6z M12 18h6v6h-6z M12 24h6v6h-6z M12 30h6v6h-6z M0 36h30v6h-30z"/>
+    <path id="glyph-76" d="M0 0h6v6h-6z M0 6h6v6h-6z M0 12h6v6h-6z M0 18h6v6h-6z M0 24h6v6h-6z M0 30h6v6h-6z M0 36h30v6h-30z"/>
+    <path id="glyph-77" d="M0 0h6v6h-6z M24 0h6v6h-6z M0 6h12v6h-12z M18 6h12v6h-12z M0 12h6v6h-6z M12 12h6v6h-6z M24 12h6v6h-6z M0 18h6v6h-6z M12 18h6v6h-6z M24 18h6v6h-6z M0 24h6v6h-6z M24 24h6v6h-6z M0 30h6v6h-6z M24 30h6v6h-6z M0 36h6v6h-6z M24 36h6v6h-6z"/>
+    <path id="glyph-78" d="M0 0h6v6h-6z M24 0h6v6h-6z M0 6h12v6h-12z M24 6h6v6h-6z M0 12h12v6h-12z M24 12h6v6h-6z M0 18h6v6h-6z M12 18h6v6h-6z M24 18h6v6h-6z M0 24h6v6h-6z M18 24h12v6h-12z M0 30h6v6h-6z M18 30h12v6h-12z M0 36h6v6h-6z M24 36h6v6h-6z"/>
+    <path id="glyph-82" d="M0 0h24v6h-24z M0 6h6v6h-6z M24 6h6v6h-6z M0 12h6v6h-6z M24 12h6v6h-6z M0 18h24v6h-24z M0 24h6v6h-6z M12 24h6v6h-6z M0 30h6v6h-6z M18 30h6v6h-6z M0 36h6v6h-6z M24 36h6v6h-6z"/>
+    <path id="glyph-85" d="M0 0h6v6h-6z M24 0h6v6h-6z M0 6h6v6h-6z M24 6h6v6h-6z M0 12h6v6h-6z M24 12h6v6h-6z M0 18h6v6h-6z M24 18h6v6h-6z M0 24h6v6h-6z M24 24h6v6h-6z M0 30h6v6h-6z M24 30h6v6h-6z M6 36h18v6h-18z"/>
+    <path id="glyph-87" d="M0 0h6v6h-6z M24 0h6v6h-6z M0 6h6v6h-6z M24 6h6v6h-6z M0 12h6v6h-6z M24 12h6v6h-6z M0 18h6v6h-6z M12 18h6v6h-6z M24 18h6v6h-6z M0 24h6v6h-6z M12 24h6v6h-6z M24 24h6v6h-6z M0 30h12v6h-12z M18 30h12v6h-12z M0 36h6v6h-6z M24 36h6v6h-6z"/>
+    <path id="glyph-88" d="M0 0h6v6h-6z M24 0h6v6h-6z M0 6h6v6h-6z M24 6h6v6h-6z M6 12h6v6h-6z M18 12h6v6h-6z M12 18h6v6h-6z M6 24h6v6h-6z M18 24h6v6h-6z M0 30h6v6h-6z M24 30h6v6h-6z M0 36h6v6h-6z M24 36h6v6h-6z"/>
+    <!-- Terminal glyphs use a narrower grid and a 15-unit advance. -->
+    <g id="terminal-36"><use href="#glyph-36" transform="scale(.4 .5)"/></g>
+    <path id="terminal-46" d="M2.4 15h4.8v3h-4.8z M2.4 18h4.8v3h-4.8z"/>
+    <path id="terminal-47" d="M9.6 0h2.4v3h-2.4z M9.6 3h2.4v3h-2.4z M7.2 6h2.4v3h-2.4z M4.8 9h2.4v3h-2.4z M2.4 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M0 18h2.4v3h-2.4z"/>
+    <g id="terminal-48"><use href="#glyph-48" transform="scale(.4 .5)"/></g>
+    <g id="terminal-49"><use href="#glyph-49" transform="scale(.4 .5)"/></g>
+    <path id="terminal-55" d="M0 0h12v3h-12z M9.6 3h2.4v3h-2.4z M7.2 6h2.4v3h-2.4z M4.8 9h2.4v3h-2.4z M2.4 12h2.4v3h-2.4z M2.4 15h2.4v3h-2.4z M2.4 18h2.4v3h-2.4z"/>
+    <path id="terminal-58" d="M2.4 3h4.8v3h-4.8z M2.4 6h4.8v3h-4.8z M2.4 12h4.8v3h-4.8z M2.4 15h4.8v3h-4.8z"/>
+    <path id="terminal-62" d="M0 0h2.4v3h-2.4z M2.4 3h2.4v3h-2.4z M4.8 6h2.4v3h-2.4z M7.2 9h2.4v3h-2.4z M4.8 12h2.4v3h-2.4z M2.4 15h2.4v3h-2.4z M0 18h2.4v3h-2.4z"/>
+    <g id="terminal-64"><use href="#glyph-64" transform="scale(.4 .5)"/></g>
+    <g id="terminal-65"><use href="#glyph-65" transform="scale(.4 .5)"/></g>
+    <path id="terminal-66" d="M0 0h9.6v3h-9.6z M0 3h2.4v3h-2.4z M9.6 3h2.4v3h-2.4z M0 6h2.4v3h-2.4z M9.6 6h2.4v3h-2.4z M0 9h9.6v3h-9.6z M0 12h2.4v3h-2.4z M9.6 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M9.6 15h2.4v3h-2.4z M0 18h9.6v3h-9.6z"/>
+    <path id="terminal-67" d="M2.4 0h9.6v3h-9.6z M0 3h2.4v3h-2.4z M0 6h2.4v3h-2.4z M0 9h2.4v3h-2.4z M0 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M2.4 18h9.6v3h-9.6z"/>
+    <g id="terminal-68"><use href="#glyph-68" transform="scale(.4 .5)"/></g>
+    <path id="terminal-69" d="M0 0h12v3h-12z M0 3h2.4v3h-2.4z M0 6h2.4v3h-2.4z M0 9h9.6v3h-9.6z M0 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M0 18h12v3h-12z"/>
+    <g id="terminal-70"><use href="#glyph-70" transform="scale(.4 .5)"/></g>
+    <g id="terminal-72"><use href="#glyph-72" transform="scale(.4 .5)"/></g>
+    <g id="terminal-73"><use href="#glyph-73" transform="scale(.4 .5)"/></g>
+    <path id="terminal-75" d="M0 0h2.4v3h-2.4z M9.6 0h2.4v3h-2.4z M0 3h2.4v3h-2.4z M7.2 3h2.4v3h-2.4z M0 6h2.4v3h-2.4z M4.8 6h2.4v3h-2.4z M0 9h4.8v3h-4.8z M0 12h2.4v3h-2.4z M4.8 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M7.2 15h2.4v3h-2.4z M0 18h2.4v3h-2.4z M9.6 18h2.4v3h-2.4z"/>
+    <g id="terminal-76"><use href="#glyph-76" transform="scale(.4 .5)"/></g>
+    <g id="terminal-77"><use href="#glyph-77" transform="scale(.4 .5)"/></g>
+    <g id="terminal-78"><use href="#glyph-78" transform="scale(.4 .5)"/></g>
+    <path id="terminal-79" d="M2.4 0h7.2v3h-7.2z M0 3h2.4v3h-2.4z M9.6 3h2.4v3h-2.4z M0 6h2.4v3h-2.4z M9.6 6h2.4v3h-2.4z M0 9h2.4v3h-2.4z M9.6 9h2.4v3h-2.4z M0 12h2.4v3h-2.4z M9.6 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M9.6 15h2.4v3h-2.4z M2.4 18h7.2v3h-7.2z"/>
+    <path id="terminal-80" d="M0 0h9.6v3h-9.6z M0 3h2.4v3h-2.4z M9.6 3h2.4v3h-2.4z M0 6h2.4v3h-2.4z M9.6 6h2.4v3h-2.4z M0 9h9.6v3h-9.6z M0 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M0 18h2.4v3h-2.4z"/>
+    <g id="terminal-82"><use href="#glyph-82" transform="scale(.4 .5)"/></g>
+    <path id="terminal-83" d="M2.4 0h9.6v3h-9.6z M0 3h2.4v3h-2.4z M0 6h2.4v3h-2.4z M2.4 9h7.2v3h-7.2z M9.6 12h2.4v3h-2.4z M9.6 15h2.4v3h-2.4z M0 18h9.6v3h-9.6z"/>
+    <path id="terminal-84" d="M0 0h12v3h-12z M4.8 3h2.4v3h-2.4z M4.8 6h2.4v3h-2.4z M4.8 9h2.4v3h-2.4z M4.8 12h2.4v3h-2.4z M4.8 15h2.4v3h-2.4z M4.8 18h2.4v3h-2.4z"/>
+    <g id="terminal-85"><use href="#glyph-85" transform="scale(.4 .5)"/></g>
+    <path id="terminal-86" d="M0 0h2.4v3h-2.4z M9.6 0h2.4v3h-2.4z M0 3h2.4v3h-2.4z M9.6 3h2.4v3h-2.4z M0 6h2.4v3h-2.4z M9.6 6h2.4v3h-2.4z M0 9h2.4v3h-2.4z M9.6 9h2.4v3h-2.4z M0 12h2.4v3h-2.4z M9.6 12h2.4v3h-2.4z M2.4 15h2.4v3h-2.4z M7.2 15h2.4v3h-2.4z M4.8 18h2.4v3h-2.4z"/>
+    <path id="terminal-89" d="M0 0h2.4v3h-2.4z M9.6 0h2.4v3h-2.4z M0 3h2.4v3h-2.4z M9.6 3h2.4v3h-2.4z M2.4 6h2.4v3h-2.4z M7.2 6h2.4v3h-2.4z M4.8 9h2.4v3h-2.4z M4.8 12h2.4v3h-2.4z M4.8 15h2.4v3h-2.4z M4.8 18h2.4v3h-2.4z"/>
+    <path id="terminal-97" d="M2.4 6h7.2v3h-7.2z M9.6 9h2.4v3h-2.4z M2.4 12h9.6v3h-9.6z M0 15h2.4v3h-2.4z M9.6 15h2.4v3h-2.4z M2.4 18h9.6v3h-9.6z"/>
+    <path id="terminal-98" d="M0 0h2.4v3h-2.4z M0 3h2.4v3h-2.4z M0 6h2.4v3h-2.4z M4.8 6h4.8v3h-4.8z M0 9h4.8v3h-4.8z M9.6 9h2.4v3h-2.4z M0 12h2.4v3h-2.4z M9.6 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M9.6 15h2.4v3h-2.4z M0 18h9.6v3h-9.6z"/>
+    <path id="terminal-99" d="M2.4 6h9.6v3h-9.6z M0 9h2.4v3h-2.4z M0 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M2.4 18h9.6v3h-9.6z"/>
+    <path id="terminal-100" d="M9.6 0h2.4v3h-2.4z M9.6 3h2.4v3h-2.4z M2.4 6h4.8v3h-4.8z M9.6 6h2.4v3h-2.4z M0 9h2.4v3h-2.4z M7.2 9h4.8v3h-4.8z M0 12h2.4v3h-2.4z M9.6 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M9.6 15h2.4v3h-2.4z M2.4 18h9.6v3h-9.6z"/>
+    <path id="terminal-101" d="M2.4 6h7.2v3h-7.2z M0 9h2.4v3h-2.4z M9.6 9h2.4v3h-2.4z M0 12h12v3h-12z M0 15h2.4v3h-2.4z M2.4 18h9.6v3h-9.6z"/>
+    <path id="terminal-102" d="M4.8 0h4.8v3h-4.8z M2.4 3h2.4v3h-2.4z M2.4 6h2.4v3h-2.4z M0 9h9.6v3h-9.6z M2.4 12h2.4v3h-2.4z M2.4 15h2.4v3h-2.4z M2.4 18h2.4v3h-2.4z"/>
+    <path id="terminal-103" d="M2.4 6h9.6v3h-9.6z M0 9h2.4v3h-2.4z M9.6 9h2.4v3h-2.4z M0 12h2.4v3h-2.4z M9.6 12h2.4v3h-2.4z M2.4 15h9.6v3h-9.6z M9.6 18h2.4v3h-2.4z M9.6 21h2.4v3h-2.4z M2.4 24h7.2v3h-7.2z"/>
+    <path id="terminal-104" d="M0 0h2.4v3h-2.4z M0 3h2.4v3h-2.4z M0 6h2.4v3h-2.4z M4.8 6h4.8v3h-4.8z M0 9h4.8v3h-4.8z M9.6 9h2.4v3h-2.4z M0 12h2.4v3h-2.4z M9.6 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M9.6 15h2.4v3h-2.4z M0 18h2.4v3h-2.4z M9.6 18h2.4v3h-2.4z"/>
+    <path id="terminal-105" d="M4.8 0h2.4v3h-2.4z M2.4 6h4.8v3h-4.8z M4.8 9h2.4v3h-2.4z M4.8 12h2.4v3h-2.4z M4.8 15h2.4v3h-2.4z M2.4 18h7.2v3h-7.2z"/>
+    <path id="terminal-107" d="M0 0h2.4v3h-2.4z M0 3h2.4v3h-2.4z M0 6h2.4v3h-2.4z M9.6 6h2.4v3h-2.4z M0 9h2.4v3h-2.4z M7.2 9h2.4v3h-2.4z M0 12h7.2v3h-7.2z M0 15h2.4v3h-2.4z M7.2 15h2.4v3h-2.4z M0 18h2.4v3h-2.4z M9.6 18h2.4v3h-2.4z"/>
+    <path id="terminal-108" d="M2.4 0h4.8v3h-4.8z M4.8 3h2.4v3h-2.4z M4.8 6h2.4v3h-2.4z M4.8 9h2.4v3h-2.4z M4.8 12h2.4v3h-2.4z M4.8 15h2.4v3h-2.4z M2.4 18h7.2v3h-7.2z"/>
+    <path id="terminal-109" d="M0 6h4.8v3h-4.8z M7.2 6h2.4v3h-2.4z M0 9h2.4v3h-2.4z M4.8 9h2.4v3h-2.4z M9.6 9h2.4v3h-2.4z M0 12h2.4v3h-2.4z M4.8 12h2.4v3h-2.4z M9.6 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M4.8 15h2.4v3h-2.4z M9.6 15h2.4v3h-2.4z M0 18h2.4v3h-2.4z M4.8 18h2.4v3h-2.4z M9.6 18h2.4v3h-2.4z"/>
+    <path id="terminal-110" d="M0 6h2.4v3h-2.4z M4.8 6h4.8v3h-4.8z M0 9h4.8v3h-4.8z M9.6 9h2.4v3h-2.4z M0 12h2.4v3h-2.4z M9.6 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M9.6 15h2.4v3h-2.4z M0 18h2.4v3h-2.4z M9.6 18h2.4v3h-2.4z"/>
+    <path id="terminal-111" d="M2.4 6h7.2v3h-7.2z M0 9h2.4v3h-2.4z M9.6 9h2.4v3h-2.4z M0 12h2.4v3h-2.4z M9.6 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M9.6 15h2.4v3h-2.4z M2.4 18h7.2v3h-7.2z"/>
+    <path id="terminal-112" d="M0 6h9.6v3h-9.6z M0 9h2.4v3h-2.4z M9.6 9h2.4v3h-2.4z M0 12h2.4v3h-2.4z M9.6 12h2.4v3h-2.4z M0 15h9.6v3h-9.6z M0 18h2.4v3h-2.4z M0 21h2.4v3h-2.4z M0 24h2.4v3h-2.4z"/>
+    <path id="terminal-114" d="M0 6h2.4v3h-2.4z M4.8 6h4.8v3h-4.8z M0 9h4.8v3h-4.8z M9.6 9h2.4v3h-2.4z M0 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M0 18h2.4v3h-2.4z"/>
+    <path id="terminal-115" d="M2.4 6h9.6v3h-9.6z M0 9h2.4v3h-2.4z M2.4 12h7.2v3h-7.2z M9.6 15h2.4v3h-2.4z M0 18h9.6v3h-9.6z"/>
+    <path id="terminal-116" d="M2.4 0h2.4v3h-2.4z M2.4 3h2.4v3h-2.4z M0 6h9.6v3h-9.6z M2.4 9h2.4v3h-2.4z M2.4 12h2.4v3h-2.4z M2.4 15h2.4v3h-2.4z M4.8 18h4.8v3h-4.8z"/>
+    <path id="terminal-117" d="M0 6h2.4v3h-2.4z M9.6 6h2.4v3h-2.4z M0 9h2.4v3h-2.4z M9.6 9h2.4v3h-2.4z M0 12h2.4v3h-2.4z M9.6 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M9.6 15h2.4v3h-2.4z M2.4 18h9.6v3h-9.6z"/>
+    <path id="terminal-119" d="M0 6h2.4v3h-2.4z M9.6 6h2.4v3h-2.4z M0 9h2.4v3h-2.4z M9.6 9h2.4v3h-2.4z M0 12h2.4v3h-2.4z M4.8 12h2.4v3h-2.4z M9.6 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M4.8 15h2.4v3h-2.4z M9.6 15h2.4v3h-2.4z M2.4 18h2.4v3h-2.4z M7.2 18h2.4v3h-2.4z"/>
+    <path id="terminal-120" d="M0 6h2.4v3h-2.4z M9.6 6h2.4v3h-2.4z M2.4 9h2.4v3h-2.4z M7.2 9h2.4v3h-2.4z M4.8 12h2.4v3h-2.4z M2.4 15h2.4v3h-2.4z M7.2 15h2.4v3h-2.4z M0 18h2.4v3h-2.4z M9.6 18h2.4v3h-2.4z"/>
+    <path id="terminal-121" d="M0 6h2.4v3h-2.4z M9.6 6h2.4v3h-2.4z M0 9h2.4v3h-2.4z M9.6 9h2.4v3h-2.4z M0 12h2.4v3h-2.4z M9.6 12h2.4v3h-2.4z M2.4 15h9.6v3h-9.6z M9.6 18h2.4v3h-2.4z M9.6 21h2.4v3h-2.4z M2.4 24h7.2v3h-7.2z"/>
+    <path id="terminal-126" d="M2.4 6h2.4v3h-2.4z M9.6 6h2.4v3h-2.4z M0 9h2.4v3h-2.4z M4.8 9h4.8v3h-4.8z"/>
+    <path id="ghost-body" d="M42 7h28v7h-28z M28 14h56v7h-56z M21 21h70v7h-70z M14 28h84v7h-84z M14 35h84v7h-84z M7 42h98v7h-98z M7 49h98v7h-98z M7 56h98v7h-98z M7 63h98v7h-98z M7 70h98v7h-98z M7 77h98v7h-98z M7 84h98v7h-98z M7 91h98v7h-98z M7 98h21v7h-21z M42 98h28v7h-28z M84 98h21v7h-21z M7 105h14v7h-14z M49 105h14v7h-14z M91 105h14v7h-14z"/>
+    <clipPath id="message-0-bounds"><rect x="82" y="277" width="450" height="35"/></clipPath>
+    <clipPath id="message-0-reveal">
+      <rect class="type motion" style="animation-name:type-0" x="-368" y="277" width="450" height="35"/>
+    </clipPath>
+    <clipPath id="message-1-bounds"><rect x="82" y="277" width="480" height="35"/></clipPath>
+    <clipPath id="message-1-reveal">
+      <rect class="type motion" style="animation-name:type-1" x="-398" y="277" width="480" height="35"/>
+    </clipPath>
+    <clipPath id="message-2-bounds"><rect x="82" y="277" width="465" height="35"/></clipPath>
+    <clipPath id="message-2-reveal">
+      <rect class="type motion" style="animation-name:type-2" x="-383" y="277" width="465" height="35"/>
+    </clipPath>
+  </defs>
+  <style>
+    .signal-sweep { animation: signal-sweep 12.959999999999999s linear -3.8s infinite; }
+    .signal-slice { animation: signal-gate 18s step-end -3.8s infinite; }
+    .signal-copy { animation: signal-shift 18s step-end -3.8s infinite; }
+    @keyframes signal-gate { 0%,75%,76.7%,100% { opacity:0 } 75.1%,76.55% { opacity:1 } }
+    @keyframes signal-shift {
+      0%,75%,76.7%,100% { transform:translate(0,0); }
+      75.1% { transform:translate(7px,-1px); }
+      75.7% { transform:translate(-5px,1px); }
+      76.1% { transform:translate(3px,0); }
+    }
+    @keyframes signal-sweep {
+      0%,50% { transform:translateY(0); opacity:0; }
+      56%,83% { opacity:.52; }
+      94%,100% { transform:translateY(404px); opacity:0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .signal-slice, .signal-copy, .signal-sweep { animation:none; }
+      .signal-slice, .signal-sweep { display:none; }
+    }
+  </style>
+  <defs><linearGradient id="fdhil-crt-sweep" x2="0" y2="1"><stop stop-color="#A3FF12" stop-opacity="0"/><stop offset=".52" stop-color="#A3FF12" stop-opacity=".045"/><stop offset="1" stop-color="#A3FF12" stop-opacity="0"/></linearGradient><clipPath id="fdhil-crt-screen"><rect x="11" y="11" width="938" height="358"/></clipPath><clipPath id="fdhil-crt-bands"><rect x="11" y="118" width="938" height="10"/><rect x="11" y="224" width="938" height="10"/><rect x="11" y="289" width="938" height="10"/></clipPath></defs>
+  <g id="fdhil-crt-image">
+
+  <rect width="960" height="380" fill="#080808"/>
+  <g fill="none" stroke="#2A2A2A">
+    <rect x="10" y="10" width="940" height="360" stroke-width="2"/>
+    <rect x="20.5" y="20.5" width="919" height="339"/>
+    <path d="M54 75H906M54 321H906"/>
+  </g>
+  <path d="M10 34V10H34 M926 10H950V34 M10 346V370H34 M926 370H950V346"
+        fill="none" stroke="#A3FF12" stroke-width="2"/>
+
+  <g clip-path="url(#screen)" fill="#E4E4E7">
+    <g class="dim" aria-label="FDHIL17">
+      <g transform="translate(54 38)">
+        <use href="#terminal-70" x="0"/> <use href="#terminal-68" x="15"/> <use href="#terminal-72" x="30"/> <use href="#terminal-73" x="45"/>
+        <use href="#terminal-76" x="60"/> <use href="#terminal-49" x="75"/> <use href="#terminal-55" x="90"/>
+      </g>
+    </g>
+    <g class="dim" aria-label="PLAYER 1">
+      <g transform="translate(789 38)">
+        <use href="#terminal-80" x="0"/> <use href="#terminal-76" x="15"/> <use href="#terminal-65" x="30"/> <use href="#terminal-89" x="45"/>
+        <use href="#terminal-69" x="60"/> <use href="#terminal-82" x="75"/> <use href="#terminal-49" x="105"/>
+      </g>
+    </g>
+    <g class="accent" aria-label="fdhil17@arcade:~$">
+      <g transform="translate(54 90)">
+        <use href="#terminal-102" x="0"/> <use href="#terminal-100" x="15"/> <use href="#terminal-104" x="30"/> <use href="#terminal-105" x="45"/>
+        <use href="#terminal-108" x="60"/> <use href="#terminal-49" x="75"/> <use href="#terminal-55" x="90"/> <use href="#terminal-64" x="105"/>
+        <use href="#terminal-97" x="120"/> <use href="#terminal-114" x="135"/> <use href="#terminal-99" x="150"/> <use href="#terminal-97" x="165"/>
+        <use href="#terminal-100" x="180"/> <use href="#terminal-101" x="195"/> <use href="#terminal-58" x="210"/> <use href="#terminal-126" x="225"/>
+        <use href="#terminal-36" x="240"/>
+      </g>
+    </g>
+    <g aria-label="whoami">
+      <g transform="translate(324 90)">
+        <use href="#terminal-119" x="0"/> <use href="#terminal-104" x="15"/> <use href="#terminal-111" x="30"/> <use href="#terminal-97" x="45"/>
+        <use href="#terminal-109" x="60"/> <use href="#terminal-105" x="75"/>
+      </g>
+    </g>
+
+    <!-- The resolved name is the default. The short overlay sequence replaces it during playback. -->
+    <g class="identity motion" shape-rendering="crispEdges">
+        <use href="#glyph-77" x="54" y="132"/>
+        <use href="#glyph-85" x="90" y="132"/>
+        <use href="#glyph-72" x="126" y="132"/>
+        <use href="#glyph-65" x="162" y="132"/>
+        <use href="#glyph-77" x="198" y="132"/>
+        <use href="#glyph-77" x="234" y="132"/>
+        <use href="#glyph-65" x="270" y="132"/>
+        <use href="#glyph-68" x="306" y="132"/>
+        <use href="#glyph-70" x="378" y="132"/>
+        <use href="#glyph-65" x="414" y="132"/>
+        <use href="#glyph-68" x="450" y="132"/>
+        <use href="#glyph-72" x="486" y="132"/>
+        <use href="#glyph-73" x="522" y="132"/>
+        <use href="#glyph-76" x="558" y="132"/>
+        <use href="#glyph-65" x="54" y="190"/>
+        <use href="#glyph-76" x="90" y="190"/>
+        <use href="#glyph-77" x="162" y="190"/>
+        <use href="#glyph-85" x="198" y="190"/>
+        <use href="#glyph-78" x="234" y="190"/>
+        <use href="#glyph-65" x="270" y="190"/>
+        <use href="#glyph-87" x="306" y="190"/>
+        <use href="#glyph-87" x="342" y="190"/>
+        <use href="#glyph-65" x="378" y="190"/>
+        <use href="#glyph-82" x="414" y="190"/>
+    </g>
+    <g fill="#8A8A8A" shape-rendering="crispEdges" aria-hidden="true">
+      <g class="scramble motion" style="--decode:decode-0">
+        <use href="#glyph-48" x="54" y="132"/>
+        <use href="#glyph-37" x="90" y="132"/>
+        <use href="#glyph-49" x="126" y="132"/>
+        <use href="#glyph-64" x="162" y="132"/>
+        <use href="#glyph-35" x="198" y="132"/>
+        <use href="#glyph-48" x="234" y="132"/>
+        <use href="#glyph-36" x="270" y="132"/>
+        <use href="#glyph-88" x="306" y="132"/>
+        <use href="#glyph-37" x="378" y="132"/>
+        <use href="#glyph-49" x="414" y="132"/>
+        <use href="#glyph-36" x="450" y="132"/>
+        <use href="#glyph-35" x="486" y="132"/>
+        <use href="#glyph-48" x="522" y="132"/>
+        <use href="#glyph-37" x="558" y="132"/>
+        <use href="#glyph-88" x="54" y="190"/>
+        <use href="#glyph-64" x="90" y="190"/>
+        <use href="#glyph-49" x="162" y="190"/>
+        <use href="#glyph-36" x="198" y="190"/>
+        <use href="#glyph-88" x="234" y="190"/>
+        <use href="#glyph-48" x="270" y="190"/>
+        <use href="#glyph-37" x="306" y="190"/>
+        <use href="#glyph-49" x="342" y="190"/>
+        <use href="#glyph-64" x="378" y="190"/>
+        <use href="#glyph-35" x="414" y="190"/>
+      </g>
+      <g class="scramble motion" style="--decode:decode-1">
+        <use href="#glyph-77" x="54" y="132"/>
+        <use href="#glyph-85" x="90" y="132"/>
+        <use href="#glyph-37" x="126" y="132"/>
+        <use href="#glyph-88" x="162" y="132"/>
+        <use href="#glyph-64" x="198" y="132"/>
+        <use href="#glyph-35" x="234" y="132"/>
+        <use href="#glyph-49" x="270" y="132"/>
+        <use href="#glyph-36" x="306" y="132"/>
+        <use href="#glyph-48" x="378" y="132"/>
+        <use href="#glyph-37" x="414" y="132"/>
+        <use href="#glyph-49" x="450" y="132"/>
+        <use href="#glyph-64" x="486" y="132"/>
+        <use href="#glyph-35" x="522" y="132"/>
+        <use href="#glyph-48" x="558" y="132"/>
+        <use href="#glyph-36" x="54" y="190"/>
+        <use href="#glyph-88" x="90" y="190"/>
+        <use href="#glyph-37" x="162" y="190"/>
+        <use href="#glyph-49" x="198" y="190"/>
+        <use href="#glyph-36" x="234" y="190"/>
+        <use href="#glyph-35" x="270" y="190"/>
+        <use href="#glyph-48" x="306" y="190"/>
+        <use href="#glyph-37" x="342" y="190"/>
+        <use href="#glyph-88" x="378" y="190"/>
+        <use href="#glyph-64" x="414" y="190"/>
+      </g>
+      <g class="scramble motion" style="--decode:decode-2">
+        <use href="#glyph-77" x="54" y="132"/>
+        <use href="#glyph-85" x="90" y="132"/>
+        <use href="#glyph-72" x="126" y="132"/>
+        <use href="#glyph-65" x="162" y="132"/>
+        <use href="#glyph-88" x="198" y="132"/>
+        <use href="#glyph-64" x="234" y="132"/>
+        <use href="#glyph-37" x="270" y="132"/>
+        <use href="#glyph-49" x="306" y="132"/>
+        <use href="#glyph-35" x="378" y="132"/>
+        <use href="#glyph-48" x="414" y="132"/>
+        <use href="#glyph-37" x="450" y="132"/>
+        <use href="#glyph-88" x="486" y="132"/>
+        <use href="#glyph-64" x="522" y="132"/>
+        <use href="#glyph-35" x="558" y="132"/>
+        <use href="#glyph-65" x="54" y="190"/>
+        <use href="#glyph-36" x="90" y="190"/>
+        <use href="#glyph-48" x="162" y="190"/>
+        <use href="#glyph-37" x="198" y="190"/>
+        <use href="#glyph-49" x="234" y="190"/>
+        <use href="#glyph-64" x="270" y="190"/>
+        <use href="#glyph-35" x="306" y="190"/>
+        <use href="#glyph-48" x="342" y="190"/>
+        <use href="#glyph-36" x="378" y="190"/>
+        <use href="#glyph-88" x="414" y="190"/>
+      </g>
+      <g class="scramble motion" style="--decode:decode-3">
+        <use href="#glyph-77" x="54" y="132"/>
+        <use href="#glyph-85" x="90" y="132"/>
+        <use href="#glyph-72" x="126" y="132"/>
+        <use href="#glyph-65" x="162" y="132"/>
+        <use href="#glyph-77" x="198" y="132"/>
+        <use href="#glyph-88" x="234" y="132"/>
+        <use href="#glyph-48" x="270" y="132"/>
+        <use href="#glyph-37" x="306" y="132"/>
+        <use href="#glyph-70" x="378" y="132"/>
+        <use href="#glyph-35" x="414" y="132"/>
+        <use href="#glyph-48" x="450" y="132"/>
+        <use href="#glyph-36" x="486" y="132"/>
+        <use href="#glyph-88" x="522" y="132"/>
+        <use href="#glyph-64" x="558" y="132"/>
+        <use href="#glyph-65" x="54" y="190"/>
+        <use href="#glyph-76" x="90" y="190"/>
+        <use href="#glyph-77" x="162" y="190"/>
+        <use href="#glyph-48" x="198" y="190"/>
+        <use href="#glyph-37" x="234" y="190"/>
+        <use href="#glyph-88" x="270" y="190"/>
+        <use href="#glyph-64" x="306" y="190"/>
+        <use href="#glyph-35" x="342" y="190"/>
+        <use href="#glyph-49" x="378" y="190"/>
+        <use href="#glyph-36" x="414" y="190"/>
+      </g>
+      <g class="scramble motion" style="--decode:decode-4">
+        <use href="#glyph-77" x="54" y="132"/>
+        <use href="#glyph-85" x="90" y="132"/>
+        <use href="#glyph-72" x="126" y="132"/>
+        <use href="#glyph-65" x="162" y="132"/>
+        <use href="#glyph-77" x="198" y="132"/>
+        <use href="#glyph-77" x="234" y="132"/>
+        <use href="#glyph-35" x="270" y="132"/>
+        <use href="#glyph-48" x="306" y="132"/>
+        <use href="#glyph-70" x="378" y="132"/>
+        <use href="#glyph-65" x="414" y="132"/>
+        <use href="#glyph-35" x="450" y="132"/>
+        <use href="#glyph-49" x="486" y="132"/>
+        <use href="#glyph-36" x="522" y="132"/>
+        <use href="#glyph-88" x="558" y="132"/>
+        <use href="#glyph-65" x="54" y="190"/>
+        <use href="#glyph-76" x="90" y="190"/>
+        <use href="#glyph-77" x="162" y="190"/>
+        <use href="#glyph-85" x="198" y="190"/>
+        <use href="#glyph-78" x="234" y="190"/>
+        <use href="#glyph-36" x="270" y="190"/>
+        <use href="#glyph-88" x="306" y="190"/>
+        <use href="#glyph-64" x="342" y="190"/>
+        <use href="#glyph-37" x="378" y="190"/>
+        <use href="#glyph-49" x="414" y="190"/>
+      </g>
+      <g class="scramble motion" style="--decode:decode-5">
+        <use href="#glyph-77" x="54" y="132"/>
+        <use href="#glyph-85" x="90" y="132"/>
+        <use href="#glyph-72" x="126" y="132"/>
+        <use href="#glyph-65" x="162" y="132"/>
+        <use href="#glyph-77" x="198" y="132"/>
+        <use href="#glyph-77" x="234" y="132"/>
+        <use href="#glyph-65" x="270" y="132"/>
+        <use href="#glyph-35" x="306" y="132"/>
+        <use href="#glyph-70" x="378" y="132"/>
+        <use href="#glyph-65" x="414" y="132"/>
+        <use href="#glyph-68" x="450" y="132"/>
+        <use href="#glyph-37" x="486" y="132"/>
+        <use href="#glyph-49" x="522" y="132"/>
+        <use href="#glyph-36" x="558" y="132"/>
+        <use href="#glyph-65" x="54" y="190"/>
+        <use href="#glyph-76" x="90" y="190"/>
+        <use href="#glyph-77" x="162" y="190"/>
+        <use href="#glyph-85" x="198" y="190"/>
+        <use href="#glyph-78" x="234" y="190"/>
+        <use href="#glyph-65" x="270" y="190"/>
+        <use href="#glyph-87" x="306" y="190"/>
+        <use href="#glyph-88" x="342" y="190"/>
+        <use href="#glyph-48" x="378" y="190"/>
+        <use href="#glyph-37" x="414" y="190"/>
+      </g>
+      <g class="scramble motion" style="--decode:decode-6">
+        <use href="#glyph-77" x="54" y="132"/>
+        <use href="#glyph-85" x="90" y="132"/>
+        <use href="#glyph-72" x="126" y="132"/>
+        <use href="#glyph-65" x="162" y="132"/>
+        <use href="#glyph-77" x="198" y="132"/>
+        <use href="#glyph-77" x="234" y="132"/>
+        <use href="#glyph-65" x="270" y="132"/>
+        <use href="#glyph-68" x="306" y="132"/>
+        <use href="#glyph-70" x="378" y="132"/>
+        <use href="#glyph-65" x="414" y="132"/>
+        <use href="#glyph-68" x="450" y="132"/>
+        <use href="#glyph-72" x="486" y="132"/>
+        <use href="#glyph-37" x="522" y="132"/>
+        <use href="#glyph-49" x="558" y="132"/>
+        <use href="#glyph-65" x="54" y="190"/>
+        <use href="#glyph-76" x="90" y="190"/>
+        <use href="#glyph-77" x="162" y="190"/>
+        <use href="#glyph-85" x="198" y="190"/>
+        <use href="#glyph-78" x="234" y="190"/>
+        <use href="#glyph-65" x="270" y="190"/>
+        <use href="#glyph-87" x="306" y="190"/>
+        <use href="#glyph-87" x="342" y="190"/>
+        <use href="#glyph-35" x="378" y="190"/>
+        <use href="#glyph-48" x="414" y="190"/>
+      </g>
+      <g class="scramble motion" style="--decode:decode-7">
+        <use href="#glyph-77" x="54" y="132"/>
+        <use href="#glyph-85" x="90" y="132"/>
+        <use href="#glyph-72" x="126" y="132"/>
+        <use href="#glyph-65" x="162" y="132"/>
+        <use href="#glyph-77" x="198" y="132"/>
+        <use href="#glyph-77" x="234" y="132"/>
+        <use href="#glyph-65" x="270" y="132"/>
+        <use href="#glyph-68" x="306" y="132"/>
+        <use href="#glyph-70" x="378" y="132"/>
+        <use href="#glyph-65" x="414" y="132"/>
+        <use href="#glyph-68" x="450" y="132"/>
+        <use href="#glyph-72" x="486" y="132"/>
+        <use href="#glyph-73" x="522" y="132"/>
+        <use href="#glyph-76" x="558" y="132"/>
+        <use href="#glyph-65" x="54" y="190"/>
+        <use href="#glyph-76" x="90" y="190"/>
+        <use href="#glyph-77" x="162" y="190"/>
+        <use href="#glyph-85" x="198" y="190"/>
+        <use href="#glyph-78" x="234" y="190"/>
+        <use href="#glyph-65" x="270" y="190"/>
+        <use href="#glyph-87" x="306" y="190"/>
+        <use href="#glyph-87" x="342" y="190"/>
+        <use href="#glyph-65" x="378" y="190"/>
+        <use href="#glyph-35" x="414" y="190"/>
+      </g>
+    </g>
+    <g aria-label="BACKEND / DEVOPS / CLOUD">
+      <g transform="translate(54 242)">
+        <use href="#terminal-66" x="0"/> <use href="#terminal-65" x="15"/> <use href="#terminal-67" x="30"/> <use href="#terminal-75" x="45"/>
+        <use href="#terminal-69" x="60"/> <use href="#terminal-78" x="75"/> <use href="#terminal-68" x="90"/> <use href="#terminal-47" x="120"/>
+        <use href="#terminal-68" x="150"/> <use href="#terminal-69" x="165"/> <use href="#terminal-86" x="180"/> <use href="#terminal-79" x="195"/>
+        <use href="#terminal-80" x="210"/> <use href="#terminal-83" x="225"/> <use href="#terminal-47" x="255"/> <use href="#terminal-67" x="285"/>
+        <use href="#terminal-76" x="300"/> <use href="#terminal-79" x="315"/> <use href="#terminal-85" x="330"/> <use href="#terminal-68" x="345"/>
+      </g>
+    </g>
+
+    <g transform="translate(722 125)">
+      <g class="ghost motion">
+        <use class="accent" href="#ghost-body" filter="url(#glow)" opacity=".38"/>
+        <use class="accent" href="#ghost-body" shape-rendering="crispEdges"/>
+        <g class="eyes motion" fill="#080808" shape-rendering="crispEdges">
+          <path d="M28 47h14v21H28z M63 47h14v21H63z"/>
+        </g>
+      </g>
+    </g>
+    <g class="dim" aria-label="FDHIL17">
+      <g transform="translate(727 243)">
+        <use href="#terminal-70" x="0"/> <use href="#terminal-68" x="15"/> <use href="#terminal-72" x="30"/> <use href="#terminal-73" x="45"/>
+        <use href="#terminal-76" x="60"/> <use href="#terminal-49" x="75"/> <use href="#terminal-55" x="90"/>
+      </g>
+    </g>
+
+    <!-- Each message uses the same origin and a clip window which advances one cell per step. -->
+    <g class="dim">
+      <g class="output-marker motion accent" aria-label="&gt;">
+        <g transform="translate(54 282)">
+          <use href="#terminal-62" x="0"/>
+        </g>
+      </g>
+      <g class="fallback motion">
+        <g aria-label="Building backend applications.">
+          <g transform="translate(82 282)">
+            <use href="#terminal-66" x="0"/> <use href="#terminal-117" x="15"/> <use href="#terminal-105" x="30"/> <use href="#terminal-108" x="45"/>
+            <use href="#terminal-100" x="60"/> <use href="#terminal-105" x="75"/> <use href="#terminal-110" x="90"/> <use href="#terminal-103" x="105"/>
+            <use href="#terminal-98" x="135"/> <use href="#terminal-97" x="150"/> <use href="#terminal-99" x="165"/> <use href="#terminal-107" x="180"/>
+            <use href="#terminal-101" x="195"/> <use href="#terminal-110" x="210"/> <use href="#terminal-100" x="225"/> <use href="#terminal-97" x="255"/>
+            <use href="#terminal-112" x="270"/> <use href="#terminal-112" x="285"/> <use href="#terminal-108" x="300"/> <use href="#terminal-105" x="315"/>
+            <use href="#terminal-99" x="330"/> <use href="#terminal-97" x="345"/> <use href="#terminal-116" x="360"/> <use href="#terminal-105" x="375"/>
+            <use href="#terminal-111" x="390"/> <use href="#terminal-110" x="405"/> <use href="#terminal-115" x="420"/> <use href="#terminal-46" x="435"/>
+          </g>
+        </g>
+        <rect class="accent" x="534" y="288" width="10" height="16" rx="1"/>
+      </g>
+      <g class="message motion" style="animation-name:message-0">
+        <g clip-path="url(#message-0-bounds)">
+          <g clip-path="url(#message-0-reveal)">
+            <g aria-label="Building backend applications.">
+              <g transform="translate(82 282)">
+                <use href="#terminal-66" x="0"/> <use href="#terminal-117" x="15"/> <use href="#terminal-105" x="30"/> <use href="#terminal-108" x="45"/>
+                <use href="#terminal-100" x="60"/> <use href="#terminal-105" x="75"/> <use href="#terminal-110" x="90"/> <use href="#terminal-103" x="105"/>
+                <use href="#terminal-98" x="135"/> <use href="#terminal-97" x="150"/> <use href="#terminal-99" x="165"/> <use href="#terminal-107" x="180"/>
+                <use href="#terminal-101" x="195"/> <use href="#terminal-110" x="210"/> <use href="#terminal-100" x="225"/> <use href="#terminal-97" x="255"/>
+                <use href="#terminal-112" x="270"/> <use href="#terminal-112" x="285"/> <use href="#terminal-108" x="300"/> <use href="#terminal-105" x="315"/>
+                <use href="#terminal-99" x="330"/> <use href="#terminal-97" x="345"/> <use href="#terminal-116" x="360"/> <use href="#terminal-105" x="375"/>
+                <use href="#terminal-111" x="390"/> <use href="#terminal-110" x="405"/> <use href="#terminal-115" x="420"/> <use href="#terminal-46" x="435"/>
+              </g>
+            </g>
+          </g>
+        </g>
+        <g class="type motion" style="animation-name:type-0">
+          <rect class="cursor motion" x="84" y="288" width="10" height="16" rx="1"/>
+        </g>
+      </g>
+      <g class="message motion" style="animation-name:message-1">
+        <g clip-path="url(#message-1-bounds)">
+          <g clip-path="url(#message-1-reveal)">
+            <g aria-label="Automating deployment pipelines.">
+              <g transform="translate(82 282)">
+                <use href="#terminal-65" x="0"/> <use href="#terminal-117" x="15"/> <use href="#terminal-116" x="30"/> <use href="#terminal-111" x="45"/>
+                <use href="#terminal-109" x="60"/> <use href="#terminal-97" x="75"/> <use href="#terminal-116" x="90"/> <use href="#terminal-105" x="105"/>
+                <use href="#terminal-110" x="120"/> <use href="#terminal-103" x="135"/> <use href="#terminal-100" x="165"/> <use href="#terminal-101" x="180"/>
+                <use href="#terminal-112" x="195"/> <use href="#terminal-108" x="210"/> <use href="#terminal-111" x="225"/> <use href="#terminal-121" x="240"/>
+                <use href="#terminal-109" x="255"/> <use href="#terminal-101" x="270"/> <use href="#terminal-110" x="285"/> <use href="#terminal-116" x="300"/>
+                <use href="#terminal-112" x="330"/> <use href="#terminal-105" x="345"/> <use href="#terminal-112" x="360"/> <use href="#terminal-101" x="375"/>
+                <use href="#terminal-108" x="390"/> <use href="#terminal-105" x="405"/> <use href="#terminal-110" x="420"/> <use href="#terminal-101" x="435"/>
+                <use href="#terminal-115" x="450"/> <use href="#terminal-46" x="465"/>
+              </g>
+            </g>
+          </g>
+        </g>
+        <g class="type motion" style="animation-name:type-1">
+          <rect class="cursor motion" x="84" y="288" width="10" height="16" rx="1"/>
+        </g>
+      </g>
+      <g class="message motion" style="animation-name:message-2">
+        <g clip-path="url(#message-2-bounds)">
+          <g clip-path="url(#message-2-reveal)">
+            <g aria-label="Exploring cloud infrastructure.">
+              <g transform="translate(82 282)">
+                <use href="#terminal-69" x="0"/> <use href="#terminal-120" x="15"/> <use href="#terminal-112" x="30"/> <use href="#terminal-108" x="45"/>
+                <use href="#terminal-111" x="60"/> <use href="#terminal-114" x="75"/> <use href="#terminal-105" x="90"/> <use href="#terminal-110" x="105"/>
+                <use href="#terminal-103" x="120"/> <use href="#terminal-99" x="150"/> <use href="#terminal-108" x="165"/> <use href="#terminal-111" x="180"/>
+                <use href="#terminal-117" x="195"/> <use href="#terminal-100" x="210"/> <use href="#terminal-105" x="240"/> <use href="#terminal-110" x="255"/>
+                <use href="#terminal-102" x="270"/> <use href="#terminal-114" x="285"/> <use href="#terminal-97" x="300"/> <use href="#terminal-115" x="315"/>
+                <use href="#terminal-116" x="330"/> <use href="#terminal-114" x="345"/> <use href="#terminal-117" x="360"/> <use href="#terminal-99" x="375"/>
+                <use href="#terminal-116" x="390"/> <use href="#terminal-117" x="405"/> <use href="#terminal-114" x="420"/> <use href="#terminal-101" x="435"/>
+                <use href="#terminal-46" x="450"/>
+              </g>
+            </g>
+          </g>
+        </g>
+        <g class="type motion" style="animation-name:type-2">
+          <rect class="cursor motion" x="84" y="288" width="10" height="16" rx="1"/>
+        </g>
+      </g>
+    </g>
+    <g class="dim" aria-label="ARCADE TERMINAL / 01">
+      <g transform="translate(54 328)">
+        <use href="#terminal-65" x="0"/> <use href="#terminal-82" x="15"/> <use href="#terminal-67" x="30"/> <use href="#terminal-65" x="45"/>
+        <use href="#terminal-68" x="60"/> <use href="#terminal-69" x="75"/> <use href="#terminal-84" x="105"/> <use href="#terminal-69" x="120"/>
+        <use href="#terminal-82" x="135"/> <use href="#terminal-77" x="150"/> <use href="#terminal-73" x="165"/> <use href="#terminal-78" x="180"/>
+        <use href="#terminal-65" x="195"/> <use href="#terminal-76" x="210"/> <use href="#terminal-47" x="240"/> <use href="#terminal-48" x="270"/>
+        <use href="#terminal-49" x="285"/>
+      </g>
+    </g>
+    <g fill="#A3FF12" aria-hidden="true">
+      <rect x="863" y="338" width="7" height="7" opacity=".32"/>
+      <rect class="led motion" x="880" y="338" width="7" height="7"/>
+      <rect x="897" y="338" width="7" height="7" opacity=".52"/>
+    </g>
+
+    <g aria-hidden="true">
+      <rect x="23" y="22" width="914" height="336" fill="url(#scanlines)"/>
+      <rect x="23" y="22" width="914" height="336" fill="url(#vignette)"/>
+      <rect class="sweep motion" x="23" y="22" width="914" height="42" fill="url(#scan-light)"/>
+      <rect class="flicker motion" x="23" y="22" width="914" height="336" fill="#080808" opacity=".015"/>
+    </g>
+  </g>
+  </g>
+  <g clip-path="url(#fdhil-crt-screen)" aria-hidden="true"><rect class="signal-sweep" x="11" y="-24" width="938" height="24" opacity="0" fill="url(#fdhil-crt-sweep)"/></g>
+  <g class="signal-slice" clip-path="url(#fdhil-crt-bands)" opacity="0" aria-hidden="true" pointer-events="none">
+    <use href="#fdhil-crt-image" x="-3" opacity=".46"/>
+    <use class="signal-copy" href="#fdhil-crt-image"/>
+    <g fill="#A3FF12" opacity=".16"><rect x="11" y="118" width="938" height="1"/><rect x="11" y="224" width="938" height="1"/><rect x="11" y="289" width="938" height="1"/></g>
+    <rect x="98" y="118" width="2" height="1" fill="#E4E4E7" opacity=".64"/><rect x="262" y="225" width="3" height="1" fill="#A3FF12" opacity=".64"/><rect x="427" y="289" width="4" height="1" fill="#E4E4E7" opacity=".64"/><rect x="591" y="119" width="5" height="1" fill="#A3FF12" opacity=".64"/><rect x="756" y="224" width="6" height="1" fill="#E4E4E7" opacity=".64"/><rect x="920" y="290" width="2" height="1" fill="#A3FF12" opacity=".64"/><rect x="146" y="118" width="3" height="1" fill="#E4E4E7" opacity=".64"/><rect x="311" y="225" width="4" height="1" fill="#A3FF12" opacity=".64"/><rect x="475" y="289" width="5" height="1" fill="#E4E4E7" opacity=".64"/>
+  </g>
+</svg>

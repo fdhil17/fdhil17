@@ -1,0 +1,266 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 340" width="480" height="340" role="img" aria-labelledby="title description">
+  <title id="title">LANGUAGE ANALYSIS</title>
+  <desc id="description">Language bytes across 11 eligible public owned repositories, excluding forks and the profile repository. Blade: 52.71%. PHP: 36.98%. Python: 5.18%. JavaScript: 1.85%. CSS: 1.31%. SCSS: 0.85%. Other: 1.13%</desc>
+  <style>
+    .metric-row { animation:row-in .52s ease-out var(--delay) backwards; }
+    .metric-value { animation:value-in .55s steps(5,end) calc(var(--delay) + .3s) backwards; }
+    .bar-pixel { animation:row-in .22s ease-out var(--delay) backwards; }
+    .row-indicator { animation:indicator 9s ease-in-out var(--delay) infinite; }
+    @keyframes row-in { from { opacity:0; } to { opacity:1; } }
+    @keyframes value-in { from { clip-path:inset(0 0 0 100%); opacity:0; } to { clip-path:inset(0); opacity:1; } }
+    @keyframes indicator { 0%,70%,100% { opacity:.35; } 77% { opacity:.88; } }
+    @media (prefers-reduced-motion: reduce) { .metric-row,.metric-value,.bar-pixel,.row-indicator { animation:none; } }
+  </style>
+  <defs>
+    <pattern id="scanlines" width="1" height="5" patternUnits="userSpaceOnUse">
+      <rect width="1" height="1" fill="#E4E4E7" opacity=".055"/>
+    </pattern>
+  </defs>
+  <style>
+    .signal-sweep { animation: signal-sweep 16.56s linear 0s infinite; }
+    .signal-slice { animation: signal-gate 23s step-end 0s infinite; }
+    .signal-copy { animation: signal-shift 23s step-end 0s infinite; }
+    @keyframes signal-gate { 0%,75%,76.7%,100% { opacity:0 } 75.1%,76.55% { opacity:1 } }
+    @keyframes signal-shift {
+      0%,75%,76.7%,100% { transform:translate(0,0); }
+      75.1% { transform:translate(7px,-1px); }
+      75.7% { transform:translate(-5px,1px); }
+      76.1% { transform:translate(3px,0); }
+    }
+    @keyframes signal-sweep {
+      0%,50% { transform:translateY(0); opacity:0; }
+      56%,83% { opacity:.52; }
+      94%,100% { transform:translateY(364px); opacity:0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .signal-slice, .signal-copy, .signal-sweep { animation:none; }
+      .signal-slice, .signal-sweep { display:none; }
+    }
+  </style>
+  <defs><linearGradient id="fdhil-crt-sweep" x2="0" y2="1"><stop stop-color="#A3FF12" stop-opacity="0"/><stop offset=".52" stop-color="#A3FF12" stop-opacity=".045"/><stop offset="1" stop-color="#A3FF12" stop-opacity="0"/></linearGradient><clipPath id="fdhil-crt-screen"><rect x="11" y="11" width="458" height="318"/></clipPath><clipPath id="fdhil-crt-bands"><rect x="11" y="105" width="458" height="9"/><rect x="11" y="201" width="458" height="9"/><rect x="11" y="258" width="458" height="9"/></clipPath></defs>
+  <g id="fdhil-crt-image">
+  <rect width="480" height="340" fill="#080808"/>
+  <g fill="none" stroke="#2A2A2A">
+    <rect x="3.5" y="3.5" width="473" height="333"/>
+    <rect x="9.5" y="8.5" width="461" height="323"/>
+    <path d="M25 59.5H455 M25 284.5H455"/>
+  </g>
+  <rect x="10" y="9" width="460" height="322" fill="url(#scanlines)"/>
+  <path d="M4 15V4h12 M464 4h12v11 M4 325v11h12 M464 336h12v-11" fill="none" stroke="#A3FF12" stroke-width="1.5"/>
+  <g transform="translate(26 24)" fill="#E4E4E7" aria-hidden="true">
+    <path d="M0 0h6v6h-6z M0 6h6v6h-6z M0 12h6v6h-6z M0 18h6v6h-6z M0 24h6v6h-6z M0 30h6v6h-6z M0 36h30v6h-30z" transform="translate(0 0) scale(.4 .5)"/>
+    <path d="M6 0h18v6h-18z M0 6h6v6h-6z M24 6h6v6h-6z M0 12h6v6h-6z M24 12h6v6h-6z M0 18h30v6h-30z M0 24h6v6h-6z M24 24h6v6h-6z M0 30h6v6h-6z M24 30h6v6h-6z M0 36h6v6h-6z M24 36h6v6h-6z" transform="translate(15 0) scale(.4 .5)"/>
+    <path d="M0 0h6v6h-6z M24 0h6v6h-6z M0 6h12v6h-12z M24 6h6v6h-6z M0 12h12v6h-12z M24 12h6v6h-6z M0 18h6v6h-6z M12 18h6v6h-6z M24 18h6v6h-6z M0 24h6v6h-6z M18 24h12v6h-12z M0 30h6v6h-6z M18 30h12v6h-12z M0 36h6v6h-6z M24 36h6v6h-6z" transform="translate(30 0) scale(.4 .5)"/>
+    <path d="M2.4 0h9.6v3H2.4z M0 3h2.4v15H0z M7.2 9h4.8v3H7.2z M9.6 12h2.4v6H9.6z M2.4 18h9.6v3H2.4z" transform="translate(45 0)"/>
+    <path d="M0 0h6v6h-6z M24 0h6v6h-6z M0 6h6v6h-6z M24 6h6v6h-6z M0 12h6v6h-6z M24 12h6v6h-6z M0 18h6v6h-6z M24 18h6v6h-6z M0 24h6v6h-6z M24 24h6v6h-6z M0 30h6v6h-6z M24 30h6v6h-6z M6 36h18v6h-18z" transform="translate(60 0) scale(.4 .5)"/>
+    <path d="M6 0h18v6h-18z M0 6h6v6h-6z M24 6h6v6h-6z M0 12h6v6h-6z M24 12h6v6h-6z M0 18h30v6h-30z M0 24h6v6h-6z M24 24h6v6h-6z M0 30h6v6h-6z M24 30h6v6h-6z M0 36h6v6h-6z M24 36h6v6h-6z" transform="translate(75 0) scale(.4 .5)"/>
+    <path d="M2.4 0h9.6v3H2.4z M0 3h2.4v15H0z M7.2 9h4.8v3H7.2z M9.6 12h2.4v6H9.6z M2.4 18h9.6v3H2.4z" transform="translate(90 0)"/>
+    <path d="M0 0h12v3h-12z M0 3h2.4v3h-2.4z M0 6h2.4v3h-2.4z M0 9h9.6v3h-9.6z M0 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M0 18h12v3h-12z" transform="translate(105 0)"/>
+    <path d="M6 0h18v6h-18z M0 6h6v6h-6z M24 6h6v6h-6z M0 12h6v6h-6z M24 12h6v6h-6z M0 18h30v6h-30z M0 24h6v6h-6z M24 24h6v6h-6z M0 30h6v6h-6z M24 30h6v6h-6z M0 36h6v6h-6z M24 36h6v6h-6z" transform="translate(135 0) scale(.4 .5)"/>
+    <path d="M0 0h6v6h-6z M24 0h6v6h-6z M0 6h12v6h-12z M24 6h6v6h-6z M0 12h12v6h-12z M24 12h6v6h-6z M0 18h6v6h-6z M12 18h6v6h-6z M24 18h6v6h-6z M0 24h6v6h-6z M18 24h12v6h-12z M0 30h6v6h-6z M18 30h12v6h-12z M0 36h6v6h-6z M24 36h6v6h-6z" transform="translate(150 0) scale(.4 .5)"/>
+    <path d="M6 0h18v6h-18z M0 6h6v6h-6z M24 6h6v6h-6z M0 12h6v6h-6z M24 12h6v6h-6z M0 18h30v6h-30z M0 24h6v6h-6z M24 24h6v6h-6z M0 30h6v6h-6z M24 30h6v6h-6z M0 36h6v6h-6z M24 36h6v6h-6z" transform="translate(165 0) scale(.4 .5)"/>
+    <path d="M0 0h6v6h-6z M0 6h6v6h-6z M0 12h6v6h-6z M0 18h6v6h-6z M0 24h6v6h-6z M0 30h6v6h-6z M0 36h30v6h-30z" transform="translate(180 0) scale(.4 .5)"/>
+    <path d="M0 0h2.4v3h-2.4z M9.6 0h2.4v3h-2.4z M0 3h2.4v3h-2.4z M9.6 3h2.4v3h-2.4z M2.4 6h2.4v3h-2.4z M7.2 6h2.4v3h-2.4z M4.8 9h2.4v3h-2.4z M4.8 12h2.4v3h-2.4z M4.8 15h2.4v3h-2.4z M4.8 18h2.4v3h-2.4z" transform="translate(195 0)"/>
+    <path d="M2.4 0h9.6v3h-9.6z M0 3h2.4v3h-2.4z M0 6h2.4v3h-2.4z M2.4 9h7.2v3h-7.2z M9.6 12h2.4v3h-2.4z M9.6 15h2.4v3h-2.4z M0 18h9.6v3h-9.6z" transform="translate(210 0)"/>
+    <path d="M0 0h30v6h-30z M12 6h6v6h-6z M12 12h6v6h-6z M12 18h6v6h-6z M12 24h6v6h-6z M12 30h6v6h-6z M0 36h30v6h-30z" transform="translate(225 0) scale(.4 .5)"/>
+    <path d="M2.4 0h9.6v3h-9.6z M0 3h2.4v3h-2.4z M0 6h2.4v3h-2.4z M2.4 9h7.2v3h-7.2z M9.6 12h2.4v3h-2.4z M9.6 15h2.4v3h-2.4z M0 18h9.6v3h-9.6z" transform="translate(240 0)"/>
+  </g>
+  <g fill="#E4E4E7" font-family="ui-monospace, Consolas, monospace">
+<g class="metric-row" style="--delay:0.00s">
+    <text x="26" y="86" fill="#E4E4E7" font-size="17">Blade</text>
+    <rect x="260" y="74" width="4" height="12" fill="#2A2A2A"/>
+    <rect class="bar-pixel" style="--delay:0.200s" x="260" y="74" width="4.000" height="12" fill="#f7523f"/>
+    <rect x="266" y="74" width="4" height="12" fill="#2A2A2A"/>
+    <rect class="bar-pixel" style="--delay:0.235s" x="266" y="74" width="4.000" height="12" fill="#f7523f"/>
+    <rect x="272" y="74" width="4" height="12" fill="#2A2A2A"/>
+    <rect class="bar-pixel" style="--delay:0.270s" x="272" y="74" width="4.000" height="12" fill="#f7523f"/>
+    <rect x="278" y="74" width="4" height="12" fill="#2A2A2A"/>
+    <rect class="bar-pixel" style="--delay:0.305s" x="278" y="74" width="4.000" height="12" fill="#f7523f"/>
+    <rect x="284" y="74" width="4" height="12" fill="#2A2A2A"/>
+    <rect class="bar-pixel" style="--delay:0.340s" x="284" y="74" width="4.000" height="12" fill="#f7523f"/>
+    <rect x="290" y="74" width="4" height="12" fill="#2A2A2A"/>
+    <rect class="bar-pixel" style="--delay:0.375s" x="290" y="74" width="4.000" height="12" fill="#f7523f"/>
+    <rect x="296" y="74" width="4" height="12" fill="#2A2A2A"/>
+    <rect class="bar-pixel" style="--delay:0.410s" x="296" y="74" width="4.000" height="12" fill="#f7523f"/>
+    <rect x="302" y="74" width="4" height="12" fill="#2A2A2A"/>
+    <rect class="bar-pixel" style="--delay:0.445s" x="302" y="74" width="4.000" height="12" fill="#f7523f"/>
+    <rect x="308" y="74" width="4" height="12" fill="#2A2A2A"/>
+    <rect class="bar-pixel" style="--delay:0.480s" x="308" y="74" width="4.000" height="12" fill="#f7523f"/>
+    <rect x="314" y="74" width="4" height="12" fill="#2A2A2A"/>
+    <rect class="bar-pixel" style="--delay:0.515s" x="314" y="74" width="4.000" height="12" fill="#f7523f"/>
+    <rect x="320" y="74" width="4" height="12" fill="#2A2A2A"/>
+    <rect class="bar-pixel" style="--delay:0.550s" x="320" y="74" width="2.164" height="12" fill="#f7523f"/>
+    <rect x="326" y="74" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="332" y="74" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="338" y="74" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="344" y="74" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="350" y="74" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="356" y="74" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="362" y="74" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="368" y="74" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="374" y="74" width="4" height="12" fill="#2A2A2A"/>
+<g class="metric-value">    <text x="454" y="86" fill="#E4E4E7" font-size="17" text-anchor="end">52.71%</text></g></g>
+<g class="metric-row" style="--delay:0.14s">
+    <text x="26" y="114" fill="#E4E4E7" font-size="17">PHP</text>
+    <rect x="260" y="102" width="4" height="12" fill="#2A2A2A"/>
+    <rect class="bar-pixel" style="--delay:0.340s" x="260" y="102" width="4.000" height="12" fill="#4F5D95"/>
+    <rect x="266" y="102" width="4" height="12" fill="#2A2A2A"/>
+    <rect class="bar-pixel" style="--delay:0.375s" x="266" y="102" width="4.000" height="12" fill="#4F5D95"/>
+    <rect x="272" y="102" width="4" height="12" fill="#2A2A2A"/>
+    <rect class="bar-pixel" style="--delay:0.410s" x="272" y="102" width="4.000" height="12" fill="#4F5D95"/>
+    <rect x="278" y="102" width="4" height="12" fill="#2A2A2A"/>
+    <rect class="bar-pixel" style="--delay:0.445s" x="278" y="102" width="4.000" height="12" fill="#4F5D95"/>
+    <rect x="284" y="102" width="4" height="12" fill="#2A2A2A"/>
+    <rect class="bar-pixel" style="--delay:0.480s" x="284" y="102" width="4.000" height="12" fill="#4F5D95"/>
+    <rect x="290" y="102" width="4" height="12" fill="#2A2A2A"/>
+    <rect class="bar-pixel" style="--delay:0.515s" x="290" y="102" width="4.000" height="12" fill="#4F5D95"/>
+    <rect x="296" y="102" width="4" height="12" fill="#2A2A2A"/>
+    <rect class="bar-pixel" style="--delay:0.550s" x="296" y="102" width="4.000" height="12" fill="#4F5D95"/>
+    <rect x="302" y="102" width="4" height="12" fill="#2A2A2A"/>
+    <rect class="bar-pixel" style="--delay:0.585s" x="302" y="102" width="1.583" height="12" fill="#4F5D95"/>
+    <rect x="308" y="102" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="314" y="102" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="320" y="102" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="326" y="102" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="332" y="102" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="338" y="102" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="344" y="102" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="350" y="102" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="356" y="102" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="362" y="102" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="368" y="102" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="374" y="102" width="4" height="12" fill="#2A2A2A"/>
+<g class="metric-value">    <text x="454" y="114" fill="#E4E4E7" font-size="17" text-anchor="end">36.98%</text></g></g>
+<g class="metric-row" style="--delay:0.28s">
+    <text x="26" y="142" fill="#E4E4E7" font-size="17">Python</text>
+    <rect x="260" y="130" width="4" height="12" fill="#2A2A2A"/>
+    <rect class="bar-pixel" style="--delay:0.480s" x="260" y="130" width="4.000" height="12" fill="#3572A5"/>
+    <rect x="266" y="130" width="4" height="12" fill="#2A2A2A"/>
+    <rect class="bar-pixel" style="--delay:0.515s" x="266" y="130" width="0.141" height="12" fill="#3572A5"/>
+    <rect x="272" y="130" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="278" y="130" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="284" y="130" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="290" y="130" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="296" y="130" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="302" y="130" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="308" y="130" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="314" y="130" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="320" y="130" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="326" y="130" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="332" y="130" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="338" y="130" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="344" y="130" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="350" y="130" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="356" y="130" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="362" y="130" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="368" y="130" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="374" y="130" width="4" height="12" fill="#2A2A2A"/>
+<g class="metric-value">    <text x="454" y="142" fill="#E4E4E7" font-size="17" text-anchor="end">5.18%</text></g></g>
+<g class="metric-row" style="--delay:0.42s">
+    <text x="26" y="170" fill="#E4E4E7" font-size="17">JavaScript</text>
+    <rect x="260" y="158" width="4" height="12" fill="#2A2A2A"/>
+    <rect class="bar-pixel" style="--delay:0.620s" x="260" y="158" width="1.480" height="12" fill="#f1e05a"/>
+    <rect x="266" y="158" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="272" y="158" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="278" y="158" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="284" y="158" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="290" y="158" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="296" y="158" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="302" y="158" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="308" y="158" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="314" y="158" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="320" y="158" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="326" y="158" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="332" y="158" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="338" y="158" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="344" y="158" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="350" y="158" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="356" y="158" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="362" y="158" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="368" y="158" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="374" y="158" width="4" height="12" fill="#2A2A2A"/>
+<g class="metric-value">    <text x="454" y="170" fill="#E4E4E7" font-size="17" text-anchor="end">1.85%</text></g></g>
+<g class="metric-row" style="--delay:0.56s">
+    <text x="26" y="198" fill="#E4E4E7" font-size="17">CSS</text>
+    <rect x="260" y="186" width="4" height="12" fill="#2A2A2A"/>
+    <rect class="bar-pixel" style="--delay:0.760s" x="260" y="186" width="1.045" height="12" fill="#663399"/>
+    <rect x="266" y="186" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="272" y="186" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="278" y="186" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="284" y="186" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="290" y="186" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="296" y="186" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="302" y="186" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="308" y="186" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="314" y="186" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="320" y="186" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="326" y="186" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="332" y="186" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="338" y="186" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="344" y="186" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="350" y="186" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="356" y="186" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="362" y="186" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="368" y="186" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="374" y="186" width="4" height="12" fill="#2A2A2A"/>
+<g class="metric-value">    <text x="454" y="198" fill="#E4E4E7" font-size="17" text-anchor="end">1.31%</text></g></g>
+<g class="metric-row" style="--delay:0.70s">
+    <text x="26" y="226" fill="#E4E4E7" font-size="17">SCSS</text>
+    <rect x="260" y="214" width="4" height="12" fill="#2A2A2A"/>
+    <rect class="bar-pixel" style="--delay:0.900s" x="260" y="214" width="0.682" height="12" fill="#c6538c"/>
+    <rect x="266" y="214" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="272" y="214" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="278" y="214" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="284" y="214" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="290" y="214" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="296" y="214" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="302" y="214" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="308" y="214" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="314" y="214" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="320" y="214" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="326" y="214" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="332" y="214" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="338" y="214" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="344" y="214" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="350" y="214" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="356" y="214" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="362" y="214" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="368" y="214" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="374" y="214" width="4" height="12" fill="#2A2A2A"/>
+<g class="metric-value">    <text x="454" y="226" fill="#E4E4E7" font-size="17" text-anchor="end">0.85%</text></g></g>
+<g class="metric-row" style="--delay:0.84s">
+    <text x="26" y="254" fill="#E4E4E7" font-size="17">Other</text>
+    <rect x="260" y="242" width="4" height="12" fill="#2A2A2A"/>
+    <rect class="bar-pixel" style="--delay:1.040s" x="260" y="242" width="0.905" height="12" fill="#8A8A8A"/>
+    <rect x="266" y="242" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="272" y="242" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="278" y="242" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="284" y="242" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="290" y="242" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="296" y="242" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="302" y="242" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="308" y="242" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="314" y="242" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="320" y="242" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="326" y="242" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="332" y="242" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="338" y="242" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="344" y="242" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="350" y="242" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="356" y="242" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="362" y="242" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="368" y="242" width="4" height="12" fill="#2A2A2A"/>
+    <rect x="374" y="242" width="4" height="12" fill="#2A2A2A"/>
+<g class="metric-value">    <text x="454" y="254" fill="#E4E4E7" font-size="17" text-anchor="end">1.13%</text></g></g>
+    <text x="26" y="304" fill="#8A8A8A" font-size="13">Language bytes in owned public repositories.</text>
+    <text x="26" y="321" fill="#8A8A8A" font-size="13">Excludes forks and the profile repository.</text>
+  </g>
+  </g>
+  <g clip-path="url(#fdhil-crt-screen)" aria-hidden="true"><rect class="signal-sweep" x="11" y="-24" width="458" height="24" opacity="0" fill="url(#fdhil-crt-sweep)"/></g>
+  <g class="signal-slice" clip-path="url(#fdhil-crt-bands)" opacity="0" aria-hidden="true" pointer-events="none">
+    <use href="#fdhil-crt-image" x="-3" opacity=".46"/>
+    <use class="signal-copy" href="#fdhil-crt-image"/>
+    <g fill="#A3FF12" opacity=".16"><rect x="11" y="105" width="458" height="1"/><rect x="11" y="201" width="458" height="1"/><rect x="11" y="258" width="458" height="1"/></g>
+    <rect x="53" y="105" width="2" height="1" fill="#E4E4E7" opacity=".64"/><rect x="134" y="202" width="3" height="1" fill="#A3FF12" opacity=".64"/><rect x="214" y="258" width="4" height="1" fill="#E4E4E7" opacity=".64"/><rect x="294" y="106" width="5" height="1" fill="#A3FF12" opacity=".64"/><rect x="375" y="201" width="6" height="1" fill="#E4E4E7" opacity=".64"/><rect x="455" y="259" width="2" height="1" fill="#A3FF12" opacity=".64"/><rect x="77" y="105" width="3" height="1" fill="#E4E4E7" opacity=".64"/><rect x="157" y="202" width="4" height="1" fill="#A3FF12" opacity=".64"/><rect x="238" y="258" width="5" height="1" fill="#E4E4E7" opacity=".64"/>
+  </g>
+</svg>

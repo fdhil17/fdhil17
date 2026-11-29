@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 176 64" width="176" height="64" role="img" aria-labelledby="title description">
+  <title id="title">FDHIL17 / Discord</title>
+  <desc id="description">Muhammad Fadhil Al Munawwar on Discord. An arcade terminal button.</desc>
+
+  <style>
+    .sweep { animation: sweep 8.4s linear -3.3s infinite; }
+    .led { animation: pulse 5.8s ease-in-out -2.1s infinite; }
+
+    @keyframes sweep {
+      0%, 59% { transform: translateX(0); opacity: 0; }
+      65%, 91% { opacity: .85; }
+      98%, 100% { transform: translateX(217px); opacity: 0; }
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: .52; }
+      50% { opacity: .78; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .sweep, .led { animation: none; }
+    }
+    .logo-signal { animation: logo-signal 8.7s step-end 0.00s infinite; }
+    @keyframes logo-signal {
+      0%,69%,72%,100% { transform:translateX(0) }
+      69.1% { transform:translateX(2px) }
+      70.4% { transform:translateX(-1px) }
+    }
+    @media (prefers-reduced-motion: reduce) { .logo-signal { animation:none; } }
+    .indicator-shift { animation: indicator-shift 4.80s ease-in-out infinite; }
+    @keyframes indicator-shift { 0%,55%,100% { transform:translateX(0); } 75% { transform:translateX(2px); } }
+    @media (prefers-reduced-motion: reduce) { .indicator-shift { animation:none; } }
+  </style>
+
+  <defs>
+    <clipPath id="screen"><rect x="6" y="6" width="164" height="52"/></clipPath>
+    <pattern id="scanlines" width="1" height="4" patternUnits="userSpaceOnUse">
+      <rect width="1" height="1" fill="#E4E4E7" opacity=".045"/>
+    </pattern>
+    <linearGradient id="sweep-light">
+      <stop stop-color="#A3FF12" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#A3FF12" stop-opacity=".1"/>
+      <stop offset="1" stop-color="#A3FF12" stop-opacity="0"/>
+    </linearGradient>
+    <!-- FDHIL17 bitmap capitals, scaled from the hero's shared pixel grid. -->
+    <path id="glyph-D" transform="scale(.3 .3)" d="M0 0h24v6h-24z M0 6h6v6h-6z M24 6h6v6h-6z M0 12h6v6h-6z M24 12h6v6h-6z M0 18h6v6h-6z M24 18h6v6h-6z M0 24h6v6h-6z M24 24h6v6h-6z M0 30h6v6h-6z M24 30h6v6h-6z M0 36h24v6h-24z"/>
+    <path id="glyph-I" transform="scale(.3 .3)" d="M0 0h30v6h-30z M12 6h6v6h-6z M12 12h6v6h-6z M12 18h6v6h-6z M12 24h6v6h-6z M12 30h6v6h-6z M0 36h30v6h-30z"/>
+    <path id="glyph-S" transform="scale(.75 .6)" d="M2.4 0h9.6v3h-9.6z M0 3h2.4v3h-2.4z M0 6h2.4v3h-2.4z M2.4 9h7.2v3h-7.2z M9.6 12h2.4v3h-2.4z M9.6 15h2.4v3h-2.4z M0 18h9.6v3h-9.6z"/>
+    <path id="glyph-C" transform="scale(.75 .6)" d="M2.4 0h9.6v3h-9.6z M0 3h2.4v3h-2.4z M0 6h2.4v3h-2.4z M0 9h2.4v3h-2.4z M0 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M2.4 18h9.6v3h-9.6z"/>
+    <path id="glyph-O" transform="scale(.75 .6)" d="M2.4 0h7.2v3h-7.2z M0 3h2.4v3h-2.4z M9.6 3h2.4v3h-2.4z M0 6h2.4v3h-2.4z M9.6 6h2.4v3h-2.4z M0 9h2.4v3h-2.4z M9.6 9h2.4v3h-2.4z M0 12h2.4v3h-2.4z M9.6 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M9.6 15h2.4v3h-2.4z M2.4 18h7.2v3h-7.2z"/>
+    <path id="glyph-R" transform="scale(.3 .3)" d="M0 0h24v6h-24z M0 6h6v6h-6z M24 6h6v6h-6z M0 12h6v6h-6z M24 12h6v6h-6z M0 18h24v6h-24z M0 24h6v6h-6z M12 24h6v6h-6z M0 30h6v6h-6z M18 30h6v6h-6z M0 36h6v6h-6z M24 36h6v6h-6z"/>
+  </defs>
+  <style>
+    .signal-sweep { animation: signal-sweep 13.4352s linear -1.16s infinite; }
+    .signal-slice { animation: signal-gate 18.66s step-end -1.16s infinite; }
+    .signal-copy { animation: signal-shift 18.66s step-end -1.16s infinite; }
+    @keyframes signal-gate { 0%,75%,76.7%,100% { opacity:0 } 75.1%,76.55% { opacity:1 } }
+    @keyframes signal-shift {
+      0%,75%,76.7%,100% { transform:translate(0,0); }
+      75.1% { transform:translate(7px,-1px); }
+      75.7% { transform:translate(-5px,1px); }
+      76.1% { transform:translate(3px,0); }
+    }
+    @keyframes signal-sweep {
+      0%,50% { transform:translateY(0); opacity:0; }
+      56%,83% { opacity:.52; }
+      94%,100% { transform:translateY(88px); opacity:0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .signal-slice, .signal-copy, .signal-sweep { animation:none; }
+      .signal-slice, .signal-sweep { display:none; }
+    }
+  </style>
+  <defs><linearGradient id="fdhil-crt-sweep" x2="0" y2="1"><stop stop-color="#A3FF12" stop-opacity="0"/><stop offset=".52" stop-color="#A3FF12" stop-opacity=".045"/><stop offset="1" stop-color="#A3FF12" stop-opacity="0"/></linearGradient><clipPath id="fdhil-crt-screen"><rect x="6" y="6" width="164" height="52"/></clipPath><clipPath id="fdhil-crt-bands"><rect x="6" y="20" width="164" height="2"/><rect x="6" y="38" width="164" height="2"/><rect x="6" y="49" width="164" height="2"/></clipPath></defs>
+  <g id="fdhil-crt-image">
+
+  <rect width="176" height="64" fill="#080808"/>
+  <g fill="none" stroke="#2A2A2A">
+    <rect x="1.5" y="1.5" width="173" height="61"/>
+    <rect x="5.5" y="5.5" width="165" height="53"/>
+    <path d="M44.5 19v26"/>
+  </g>
+  <path d="M2 11V2h9 M165 2h9v9 M2 53v9h9 M165 62h9v-9"
+        fill="none" stroke="#A3FF12" stroke-width="1.5" opacity=".85"/>
+
+  <g clip-path="url(#screen)">
+    <rect x="6" y="6" width="164" height="52" fill="url(#scanlines)"/>
+    <rect class="sweep" x="-43" y="6" width="43" height="52" fill="url(#sweep-light)" opacity="0"/>
+  </g>
+
+  <g class="logo-signal" aria-hidden="true">
+    <!-- Monochrome brand geometry from Simple Icons, icons/discord.svg. -->
+    <path fill="#E4E4E7" transform="translate(16 21) scale(.9166667)"
+          d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/>
+  </g>
+  <g transform="translate(52 25.7)" fill="#E4E4E7" aria-hidden="true">
+    <use href="#glyph-D" x="0"/>
+    <use href="#glyph-I" x="11"/>
+    <use href="#glyph-S" x="22"/>
+    <use href="#glyph-C" x="33"/>
+    <use href="#glyph-O" x="44"/>
+    <use href="#glyph-R" x="55"/>
+    <use href="#glyph-D" x="66"/>
+  </g>
+  <g aria-hidden="true">
+    <path class="indicator-shift" d="m158 28 4 4-4 4" fill="none" stroke="#8A8A8A" stroke-width="1.4"/>
+    <rect class="led" x="159" y="45" width="3" height="3" fill="#A3FF12" opacity=".56"/>
+  </g>
+  </g>
+  <g clip-path="url(#fdhil-crt-screen)" aria-hidden="true"><rect class="signal-sweep" x="6" y="-24" width="164" height="24" opacity="0" fill="url(#fdhil-crt-sweep)"/></g>
+  <g class="signal-slice" clip-path="url(#fdhil-crt-bands)" opacity="0" aria-hidden="true" pointer-events="none">
+    <use href="#fdhil-crt-image" x="-3" opacity=".46"/>
+    <use class="signal-copy" href="#fdhil-crt-image"/>
+    <g fill="#A3FF12" opacity=".16"><rect x="6" y="20" width="164" height="1"/><rect x="6" y="38" width="164" height="1"/><rect x="6" y="49" width="164" height="1"/></g>
+    <rect x="21" y="20" width="2" height="1" fill="#E4E4E7" opacity=".64"/><rect x="50" y="39" width="3" height="1" fill="#A3FF12" opacity=".64"/><rect x="79" y="49" width="4" height="1" fill="#E4E4E7" opacity=".64"/><rect x="107" y="21" width="5" height="1" fill="#A3FF12" opacity=".64"/><rect x="136" y="38" width="6" height="1" fill="#E4E4E7" opacity=".64"/><rect x="165" y="50" width="2" height="1" fill="#A3FF12" opacity=".64"/><rect x="30" y="20" width="3" height="1" fill="#E4E4E7" opacity=".64"/><rect x="58" y="39" width="4" height="1" fill="#A3FF12" opacity=".64"/><rect x="87" y="49" width="5" height="1" fill="#E4E4E7" opacity=".64"/>
+  </g>
+</svg>

@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 65" width="960" height="65" role="img" aria-labelledby="title description">
+  <title id="title">Contribution Arcade / 05</title>
+  <desc id="description">Arcade terminal prompt: fdhil17@arcade:~$ ./pacman --contributions</desc>
+
+  <style>
+    .scan-light { animation: scan 9s linear infinite; }
+
+    @keyframes scan {
+      0%, 57% { transform: translateY(0); opacity: 0; }
+      66%, 87% { opacity: .75; }
+      96%, 100% { transform: translateY(74px); opacity: 0; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .scan-light { animation: none; }
+    }
+  </style>
+
+  <defs>
+    <clipPath id="screen"><rect x="12" y="9" width="936" height="47"/></clipPath>
+    <pattern id="scanlines" width="1" height="6" patternUnits="userSpaceOnUse">
+      <rect width="1" height="1.5" fill="#E4E4E7" opacity=".055"/>
+    </pattern>
+    <linearGradient id="phosphor" x2="0" y2="1">
+      <stop stop-color="#A3FF12" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#A3FF12" stop-opacity=".07"/>
+      <stop offset="1" stop-color="#A3FF12" stop-opacity="0"/>
+    </linearGradient>
+    <!-- Terminal glyphs from the hero, with the same 15-unit advance. -->
+    <path id="glyph-102" d="M4.8 0h4.8v3h-4.8z M2.4 3h2.4v3h-2.4z M2.4 6h2.4v3h-2.4z M0 9h9.6v3h-9.6z M2.4 12h2.4v3h-2.4z M2.4 15h2.4v3h-2.4z M2.4 18h2.4v3h-2.4z"/>
+    <path id="glyph-100" d="M9.6 0h2.4v3h-2.4z M9.6 3h2.4v3h-2.4z M2.4 6h4.8v3h-4.8z M9.6 6h2.4v3h-2.4z M0 9h2.4v3h-2.4z M7.2 9h4.8v3h-4.8z M0 12h2.4v3h-2.4z M9.6 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M9.6 15h2.4v3h-2.4z M2.4 18h9.6v3h-9.6z"/>
+    <path id="glyph-104" d="M0 0h2.4v3h-2.4z M0 3h2.4v3h-2.4z M0 6h2.4v3h-2.4z M4.8 6h4.8v3h-4.8z M0 9h4.8v3h-4.8z M9.6 9h2.4v3h-2.4z M0 12h2.4v3h-2.4z M9.6 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M9.6 15h2.4v3h-2.4z M0 18h2.4v3h-2.4z M9.6 18h2.4v3h-2.4z"/>
+    <path id="glyph-105" d="M4.8 0h2.4v3h-2.4z M2.4 6h4.8v3h-4.8z M4.8 9h2.4v3h-2.4z M4.8 12h2.4v3h-2.4z M4.8 15h2.4v3h-2.4z M2.4 18h7.2v3h-7.2z"/>
+    <path id="glyph-108" d="M2.4 0h4.8v3h-4.8z M4.8 3h2.4v3h-2.4z M4.8 6h2.4v3h-2.4z M4.8 9h2.4v3h-2.4z M4.8 12h2.4v3h-2.4z M4.8 15h2.4v3h-2.4z M2.4 18h7.2v3h-7.2z"/>
+    <path id="glyph-49" transform="scale(.4 .5)" d="M12 0h6v6h-6z M6 6h12v6h-12z M12 12h6v6h-6z M12 18h6v6h-6z M12 24h6v6h-6z M12 30h6v6h-6z M6 36h18v6h-18z"/>
+    <path id="glyph-55" d="M0 0h12v3h-12z M9.6 3h2.4v3h-2.4z M7.2 6h2.4v3h-2.4z M4.8 9h2.4v3h-2.4z M2.4 12h2.4v3h-2.4z M2.4 15h2.4v3h-2.4z M2.4 18h2.4v3h-2.4z"/>
+    <path id="glyph-64" transform="scale(.4 .5)" d="M6 0h18v6h-18z M0 6h6v6h-6z M24 6h6v6h-6z M0 12h6v6h-6z M12 12h18v6h-18z M0 18h6v6h-6z M12 18h18v6h-18z M0 24h6v6h-6z M0 30h6v6h-6z M6 36h24v6h-24z"/>
+    <path id="glyph-97" d="M2.4 6h7.2v3h-7.2z M9.6 9h2.4v3h-2.4z M2.4 12h9.6v3h-9.6z M0 15h2.4v3h-2.4z M9.6 15h2.4v3h-2.4z M2.4 18h9.6v3h-9.6z"/>
+    <path id="glyph-114" d="M0 6h2.4v3h-2.4z M4.8 6h4.8v3h-4.8z M0 9h4.8v3h-4.8z M9.6 9h2.4v3h-2.4z M0 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M0 18h2.4v3h-2.4z"/>
+    <path id="glyph-99" d="M2.4 6h9.6v3h-9.6z M0 9h2.4v3h-2.4z M0 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M2.4 18h9.6v3h-9.6z"/>
+    <path id="glyph-101" d="M2.4 6h7.2v3h-7.2z M0 9h2.4v3h-2.4z M9.6 9h2.4v3h-2.4z M0 12h12v3h-12z M0 15h2.4v3h-2.4z M2.4 18h9.6v3h-9.6z"/>
+    <path id="glyph-58" d="M2.4 3h4.8v3h-4.8z M2.4 6h4.8v3h-4.8z M2.4 12h4.8v3h-4.8z M2.4 15h4.8v3h-4.8z"/>
+    <path id="glyph-126" d="M2.4 6h2.4v3h-2.4z M9.6 6h2.4v3h-2.4z M0 9h2.4v3h-2.4z M4.8 9h4.8v3h-4.8z"/>
+    <path id="glyph-36" transform="scale(.4 .5)" d="M12 0h6v6h-6z M0 6h30v6h-30z M0 12h6v6h-6z M12 12h6v6h-6z M0 18h30v6h-30z M12 24h6v6h-6z M24 24h6v6h-6z M0 30h30v6h-30z M12 36h6v6h-6z"/>
+    <path id="glyph-115" d="M2.4 6h9.6v3h-9.6z M0 9h2.4v3h-2.4z M2.4 12h7.2v3h-7.2z M9.6 15h2.4v3h-2.4z M0 18h9.6v3h-9.6z"/>
+    <path id="glyph-46" d="M2.4 15h4.8v3h-4.8z M2.4 18h4.8v3h-4.8z"/>
+    <path id="glyph-47" d="M9.6 0h2.4v3h-2.4z M9.6 3h2.4v3h-2.4z M7.2 6h2.4v3h-2.4z M4.8 9h2.4v3h-2.4z M2.4 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M0 18h2.4v3h-2.4z"/>
+    <path id="glyph-112" d="M0 6h9.6v3h-9.6z M0 9h2.4v3h-2.4z M9.6 9h2.4v3h-2.4z M0 12h2.4v3h-2.4z M9.6 12h2.4v3h-2.4z M0 15h9.6v3h-9.6z M0 18h2.4v3h-2.4z M0 21h2.4v3h-2.4z M0 24h2.4v3h-2.4z"/>
+    <path id="glyph-111" d="M2.4 6h7.2v3h-7.2z M0 9h2.4v3h-2.4z M9.6 9h2.4v3h-2.4z M0 12h2.4v3h-2.4z M9.6 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M9.6 15h2.4v3h-2.4z M2.4 18h7.2v3h-7.2z"/>
+    <path id="glyph-116" d="M2.4 0h2.4v3h-2.4z M2.4 3h2.4v3h-2.4z M0 6h9.6v3h-9.6z M2.4 9h2.4v3h-2.4z M2.4 12h2.4v3h-2.4z M2.4 15h2.4v3h-2.4z M4.8 18h4.8v3h-4.8z"/>
+    <path id="glyph-48" transform="scale(.4 .5)" d="M6 0h18v6h-18z M0 6h6v6h-6z M24 6h6v6h-6z M0 12h6v6h-6z M18 12h12v6h-12z M0 18h6v6h-6z M12 18h6v6h-6z M24 18h6v6h-6z M0 24h12v6h-12z M24 24h6v6h-6z M0 30h6v6h-6z M24 30h6v6h-6z M6 36h18v6h-18z"/>
+    <path id="glyph-109" d="M0 6h4.8v3h-4.8z M7.2 6h2.4v3h-2.4z M0 9h2.4v3h-2.4z M4.8 9h2.4v3h-2.4z M9.6 9h2.4v3h-2.4z M0 12h2.4v3h-2.4z M4.8 12h2.4v3h-2.4z M9.6 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M4.8 15h2.4v3h-2.4z M9.6 15h2.4v3h-2.4z M0 18h2.4v3h-2.4z M4.8 18h2.4v3h-2.4z M9.6 18h2.4v3h-2.4z"/>
+    <path id="glyph-110" d="M0 6h2.4v3h-2.4z M4.8 6h4.8v3h-4.8z M0 9h4.8v3h-4.8z M9.6 9h2.4v3h-2.4z M0 12h2.4v3h-2.4z M9.6 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M9.6 15h2.4v3h-2.4z M0 18h2.4v3h-2.4z M9.6 18h2.4v3h-2.4z"/>
+    <path id="glyph-117" d="M0 6h2.4v3h-2.4z M9.6 6h2.4v3h-2.4z M0 9h2.4v3h-2.4z M9.6 9h2.4v3h-2.4z M0 12h2.4v3h-2.4z M9.6 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M9.6 15h2.4v3h-2.4z M2.4 18h9.6v3h-9.6z"/>
+    <path id="glyph-45" d="M0 9h2.4v3h-2.4z M2.4 9h2.4v3h-2.4z M4.8 9h2.4v3h-2.4z M7.2 9h2.4v3h-2.4z M9.6 9h2.4v3h-2.4z"/>
+    <path id="glyph-53" d="M0 0h12v3H0z M0 3h2.4v6H0z M0 9h12v3H0z M9.6 12h2.4v6H9.6z M0 18h12v3H0z"/>
+    <path id="glyph-98" d="M0 0h2.4v3h-2.4z M0 3h2.4v3h-2.4z M0 6h2.4v3h-2.4z M4.8 6h4.8v3h-4.8z M0 9h4.8v3h-4.8z M9.6 9h2.4v3h-2.4z M0 12h2.4v3h-2.4z M9.6 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M9.6 15h2.4v3h-2.4z M0 18h9.6v3h-9.6z"/>
+  </defs>
+  <style>
+    .signal-sweep { animation: signal-sweep 17.0208s linear -1.7399999999999998s infinite; }
+    .signal-slice { animation: signal-gate 23.64s step-end -1.7399999999999998s infinite; }
+    .signal-copy { animation: signal-shift 23.64s step-end -1.7399999999999998s infinite; }
+    @keyframes signal-gate { 0%,75%,76.7%,100% { opacity:0 } 75.1%,76.55% { opacity:1 } }
+    @keyframes signal-shift {
+      0%,75%,76.7%,100% { transform:translate(0,0); }
+      75.1% { transform:translate(7px,-1px); }
+      75.7% { transform:translate(-5px,1px); }
+      76.1% { transform:translate(3px,0); }
+    }
+    @keyframes signal-sweep {
+      0%,50% { transform:translateY(0); opacity:0; }
+      56%,83% { opacity:.52; }
+      94%,100% { transform:translateY(89px); opacity:0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .signal-slice, .signal-copy, .signal-sweep { animation:none; }
+      .signal-slice, .signal-sweep { display:none; }
+    }
+  </style>
+  <defs><linearGradient id="fdhil-crt-sweep" x2="0" y2="1"><stop stop-color="#A3FF12" stop-opacity="0"/><stop offset=".52" stop-color="#A3FF12" stop-opacity=".045"/><stop offset="1" stop-color="#A3FF12" stop-opacity="0"/></linearGradient><clipPath id="fdhil-crt-screen"><rect x="11" y="11" width="938" height="43"/></clipPath><clipPath id="fdhil-crt-bands"><rect x="11" y="20" width="938" height="2"/><rect x="11" y="38" width="938" height="2"/><rect x="11" y="49" width="938" height="2"/></clipPath></defs>
+  <g id="fdhil-crt-image">
+
+  <rect width="960" height="65" fill="#080808"/>
+  <g fill="none" stroke="#2A2A2A">
+    <rect x="3.5" y="3.5" width="953" height="58"/>
+    <rect x="9.5" y="8.5" width="941" height="48"/>
+    <path d="M866.5 18v29"/>
+  </g>
+  <path d="M4 15V4h15 M941 4h15v11 M4 50v11h15 M941 61h15V50"
+        fill="none" stroke="#A3FF12" stroke-width="1.5" opacity=".85"/>
+
+  <g clip-path="url(#screen)">
+    <rect x="12" y="9" width="936" height="47" fill="url(#scanlines)"/>
+    <rect class="scan-light" x="12" y="-16" width="936" height="25" fill="url(#phosphor)" opacity="0"/>
+  </g>
+
+  <g transform="translate(28 16.75) scale(1.5)" fill="#A3FF12" aria-hidden="true">
+    <use href="#glyph-102" x="0"/> <use href="#glyph-100" x="15"/> <use href="#glyph-104" x="30"/>
+    <use href="#glyph-105" x="45"/> <use href="#glyph-108" x="60"/> <use href="#glyph-49" x="75"/>
+    <use href="#glyph-55" x="90"/> <use href="#glyph-64" x="105"/> <use href="#glyph-97" x="120"/>
+    <use href="#glyph-114" x="135"/> <use href="#glyph-99" x="150"/> <use href="#glyph-97" x="165"/>
+    <use href="#glyph-100" x="180"/> <use href="#glyph-101" x="195"/> <use href="#glyph-58" x="210"/>
+    <use href="#glyph-126" x="225"/> <use href="#glyph-36" x="240"/>
+  </g>
+  <g transform="translate(423 16.75) scale(1.18 1.5)" fill="#E4E4E7" aria-hidden="true">
+    <use href="#glyph-46" x="0"/> <use href="#glyph-47" x="15"/> <use href="#glyph-112" x="30"/>
+    <use href="#glyph-97" x="45"/> <use href="#glyph-99" x="60"/> <use href="#glyph-109" x="75"/>
+    <use href="#glyph-97" x="90"/> <use href="#glyph-110" x="105"/> <use href="#glyph-45" x="135"/>
+    <use href="#glyph-45" x="150"/> <use href="#glyph-99" x="165"/> <use href="#glyph-111" x="180"/>
+    <use href="#glyph-110" x="195"/> <use href="#glyph-116" x="210"/> <use href="#glyph-114" x="225"/>
+    <use href="#glyph-105" x="240"/> <use href="#glyph-98" x="255"/> <use href="#glyph-117" x="270"/>
+    <use href="#glyph-116" x="285"/> <use href="#glyph-105" x="300"/> <use href="#glyph-111" x="315"/>
+    <use href="#glyph-110" x="330"/> <use href="#glyph-115" x="345"/>
+  </g>
+  <g transform="translate(889 19.375) scale(1.25)" fill="#8A8A8A" aria-hidden="true">
+    <use href="#glyph-48" x="0"/> <use href="#glyph-53" x="15"/>
+  </g>
+  </g>
+  <g clip-path="url(#fdhil-crt-screen)" aria-hidden="true"><rect class="signal-sweep" x="11" y="-24" width="938" height="24" opacity="0" fill="url(#fdhil-crt-sweep)"/></g>
+  <g class="signal-slice" clip-path="url(#fdhil-crt-bands)" opacity="0" aria-hidden="true" pointer-events="none">
+    <use href="#fdhil-crt-image" x="-3" opacity=".46"/>
+    <use class="signal-copy" href="#fdhil-crt-image"/>
+    <g fill="#A3FF12" opacity=".16"><rect x="11" y="20" width="938" height="1"/><rect x="11" y="38" width="938" height="1"/><rect x="11" y="49" width="938" height="1"/></g>
+    <rect x="98" y="20" width="2" height="1" fill="#E4E4E7" opacity=".64"/><rect x="262" y="39" width="3" height="1" fill="#A3FF12" opacity=".64"/><rect x="427" y="49" width="4" height="1" fill="#E4E4E7" opacity=".64"/><rect x="591" y="21" width="5" height="1" fill="#A3FF12" opacity=".64"/><rect x="756" y="38" width="6" height="1" fill="#E4E4E7" opacity=".64"/><rect x="920" y="50" width="2" height="1" fill="#A3FF12" opacity=".64"/><rect x="146" y="20" width="3" height="1" fill="#E4E4E7" opacity=".64"/><rect x="311" y="39" width="4" height="1" fill="#A3FF12" opacity=".64"/><rect x="475" y="49" width="5" height="1" fill="#E4E4E7" opacity=".64"/>
+  </g>
+</svg>

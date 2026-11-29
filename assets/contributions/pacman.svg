@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 285" width="960" height="285" role="img" aria-labelledby="title description" data-calendar="awaiting">
+  <title id="title">CONTRIBUTION ARCADE</title>
+  <desc id="description">Awaiting GitHub contribution data for fdhil17.</desc>
+  <style>
+    .sweep { animation: sweep 10s linear infinite; }
+    .flicker { animation: flicker 13s ease-in-out infinite; }
+    .mouth { animation: bite .48s ease-in-out infinite; }
+    @keyframes bite { 0%,100% { transform:scaleY(1) } 50% { transform:scaleY(0) } }
+    @keyframes sweep { 0%,40% { transform:translateY(0); opacity:0 } 50%,90% { opacity:.45 } 100% { transform:translateY(310px); opacity:0 } }
+    @keyframes flicker { 0%,100% { opacity:.025 } 54% { opacity:.004 } }
+    
+    @media (prefers-reduced-motion: reduce) {
+      .motion, .motion *, .sweep, .flicker { animation:none !important; }
+      .motion, .sweep, .flicker { display:none; }
+    }
+  </style>
+  <defs>
+    <!-- The FDHIL17 hero mascot silhouette, reused on the calendar grid. -->
+    <path id="hero-ghost" d="M42 7h28v7h-28z M28 14h56v7h-56z M21 21h70v7h-70z M14 28h84v7h-84z M14 35h84v7h-84z M7 42h98v7h-98z M7 49h98v7h-98z M7 56h98v7h-98z M7 63h98v7h-98z M7 70h98v7h-98z M7 77h98v7h-98z M7 84h98v7h-98z M7 91h98v7h-98z M7 98h21v7h-21z M42 98h28v7h-28z M84 98h21v7h-21z M7 105h14v7h-14z M49 105h14v7h-14z M91 105h14v7h-14z"/>
+    <clipPath id="screen"><rect x="10" y="10" width="940" height="265"/></clipPath>
+    <pattern id="scanlines" width="1" height="5" patternUnits="userSpaceOnUse">
+      <rect width="1" height="1" fill="#E4E4E7" opacity=".053"/>
+    </pattern>
+    <linearGradient id="scan" x2="0" y2="1">
+      <stop stop-color="#A3FF12" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#A3FF12" stop-opacity=".13"/>
+      <stop offset="1" stop-color="#A3FF12" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="vignette" r=".73">
+      <stop offset=".55" stop-color="#080808" stop-opacity="0"/>
+      <stop offset="1" stop-color="#080808" stop-opacity=".32"/>
+    </radialGradient>
+    <filter id="glow" x="-.5" y="-.5" width="2" height="2">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="1.4" result="blur"/>
+      <feComponentTransfer in="blur"><feFuncA type="linear" slope=".32"/></feComponentTransfer>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <style>
+    .signal-sweep { animation: signal-sweep 22.32s linear -5s infinite; }
+    .signal-slice { animation: signal-gate 31s step-end -5s infinite; }
+    .signal-copy { animation: signal-shift 31s step-end -5s infinite; }
+    @keyframes signal-gate { 0%,75%,76.7%,100% { opacity:0 } 75.1%,76.55% { opacity:1 } }
+    @keyframes signal-shift {
+      0%,75%,76.7%,100% { transform:translate(0,0); }
+      75.1% { transform:translate(7px,-1px); }
+      75.7% { transform:translate(-5px,1px); }
+      76.1% { transform:translate(3px,0); }
+    }
+    @keyframes signal-sweep {
+      0%,50% { transform:translateY(0); opacity:0; }
+      56%,83% { opacity:.52; }
+      94%,100% { transform:translateY(309px); opacity:0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .signal-slice, .signal-copy, .signal-sweep { animation:none; }
+      .signal-slice, .signal-sweep { display:none; }
+    }
+  </style>
+  <defs><linearGradient id="fdhil-crt-sweep" x2="0" y2="1"><stop stop-color="#A3FF12" stop-opacity="0"/><stop offset=".52" stop-color="#A3FF12" stop-opacity=".045"/><stop offset="1" stop-color="#A3FF12" stop-opacity="0"/></linearGradient><clipPath id="fdhil-crt-screen"><rect x="11" y="11" width="938" height="263"/></clipPath><clipPath id="fdhil-crt-bands"><rect x="11" y="88" width="938" height="7"/><rect x="11" y="168" width="938" height="7"/><rect x="11" y="217" width="938" height="7"/></clipPath></defs>
+  <g id="fdhil-crt-image">
+  <rect width="960" height="285" fill="#080808"/>
+  <g fill="none" stroke="#2A2A2A">
+    <rect x="3.5" y="3.5" width="953" height="278"/>
+    <rect x="9.5" y="9.5" width="941" height="266"/>
+    <path d="M44 55.5h872 M44 228.5h872"/>
+  </g>
+  <g clip-path="url(#screen)" aria-hidden="true">
+    <rect x="10" y="10" width="940" height="265" fill="url(#vignette)"/>
+    <rect x="10" y="10" width="940" height="265" fill="url(#scanlines)"/>
+    <rect class="sweep" x="10" y="-38" width="940" height="38" fill="url(#scan)" opacity="0"/>
+    <rect class="flicker" x="10" y="10" width="940" height="265" fill="#E4E4E7" opacity="0"/>
+  </g>
+  <path d="M4 15V4h15 M941 4h15v11 M4 270v11h15 M941 281h15v-11"
+        fill="none" stroke="#A3FF12" stroke-width="1.5"/>
+  <g font-family="ui-monospace, Consolas, monospace">
+    <text x="44" y="41" font-size="25" fill="#E4E4E7" font-weight="bold" letter-spacing="1">CONTRIBUTION ARCADE</text>
+    <text x="916" y="41" font-size="20" fill="#A3FF12" text-anchor="end">PLAYER 1</text>
+    <text x="480" y="151" font-size="25" fill="#E4E4E7" text-anchor="middle">AWAITING GITHUB CONTRIBUTION DATA</text>
+    <text x="480" y="181" font-size="17" fill="#8A8A8A" text-anchor="middle">fdhil17 / PUBLIC CONTRIBUTION CALENDAR</text>
+  </g>
+  </g>
+  <g clip-path="url(#fdhil-crt-screen)" aria-hidden="true"><rect class="signal-sweep" x="11" y="-24" width="938" height="24" opacity="0" fill="url(#fdhil-crt-sweep)"/></g>
+  <g class="signal-slice" clip-path="url(#fdhil-crt-bands)" opacity="0" aria-hidden="true" pointer-events="none">
+    <use href="#fdhil-crt-image" x="-3" opacity=".46"/>
+    <use class="signal-copy" href="#fdhil-crt-image"/>
+    <g fill="#A3FF12" opacity=".16"><rect x="11" y="88" width="938" height="1"/><rect x="11" y="168" width="938" height="1"/><rect x="11" y="217" width="938" height="1"/></g>
+    <rect x="98" y="88" width="2" height="1" fill="#E4E4E7" opacity=".64"/><rect x="262" y="169" width="3" height="1" fill="#A3FF12" opacity=".64"/><rect x="427" y="217" width="4" height="1" fill="#E4E4E7" opacity=".64"/><rect x="591" y="89" width="5" height="1" fill="#A3FF12" opacity=".64"/><rect x="756" y="168" width="6" height="1" fill="#E4E4E7" opacity=".64"/><rect x="920" y="218" width="2" height="1" fill="#A3FF12" opacity=".64"/><rect x="146" y="88" width="3" height="1" fill="#E4E4E7" opacity=".64"/><rect x="311" y="169" width="4" height="1" fill="#A3FF12" opacity=".64"/><rect x="475" y="217" width="5" height="1" fill="#E4E4E7" opacity=".64"/>
+  </g>
+</svg>

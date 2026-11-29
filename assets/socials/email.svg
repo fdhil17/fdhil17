@@ -1,0 +1,113 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 176 64" width="176" height="64" role="img" aria-labelledby="title description">
+  <title id="title">FDHIL17 / Email</title>
+  <desc id="description">Email Muhammad Fadhil Al Munawwar. An arcade terminal button.</desc>
+
+  <style>
+    .sweep { animation: sweep 8.4s linear -1.1s infinite; }
+    .led { animation: pulse 5.8s ease-in-out -0.7s infinite; }
+
+    @keyframes sweep {
+      0%, 59% { transform: translateX(0); opacity: 0; }
+      65%, 91% { opacity: .85; }
+      98%, 100% { transform: translateX(217px); opacity: 0; }
+    }
+    @keyframes pulse {
+      0%, 100% { opacity: .52; }
+      50% { opacity: .78; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .sweep, .led { animation: none; }
+    }
+    .logo-signal { animation: logo-signal 9.8s step-end -0.53s infinite; }
+    @keyframes logo-signal {
+      0%,69%,72%,100% { transform:translateX(0) }
+      69.1% { transform:translateX(2px) }
+      70.4% { transform:translateX(-1px) }
+    }
+    @media (prefers-reduced-motion: reduce) { .logo-signal { animation:none; } }
+    .indicator-shift { animation: indicator-shift 5.25s ease-in-out infinite; }
+    @keyframes indicator-shift { 0%,55%,100% { transform:translateX(0); } 75% { transform:translateX(2px); } }
+    @media (prefers-reduced-motion: reduce) { .indicator-shift { animation:none; } }
+  </style>
+
+  <defs>
+    <clipPath id="screen"><rect x="6" y="6" width="164" height="52"/></clipPath>
+    <pattern id="scanlines" width="1" height="4" patternUnits="userSpaceOnUse">
+      <rect width="1" height="1" fill="#E4E4E7" opacity=".045"/>
+    </pattern>
+    <linearGradient id="sweep-light">
+      <stop stop-color="#A3FF12" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#A3FF12" stop-opacity=".1"/>
+      <stop offset="1" stop-color="#A3FF12" stop-opacity="0"/>
+    </linearGradient>
+    <!-- FDHIL17 bitmap capitals, scaled from the hero's shared pixel grid. -->
+    <path id="glyph-E" transform="scale(.75 .6)" d="M0 0h12v3h-12z M0 3h2.4v3h-2.4z M0 6h2.4v3h-2.4z M0 9h9.6v3h-9.6z M0 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M0 18h12v3h-12z"/>
+    <path id="glyph-M" transform="scale(.3 .3)" d="M0 0h6v6h-6z M24 0h6v6h-6z M0 6h12v6h-12z M18 6h12v6h-12z M0 12h6v6h-6z M12 12h6v6h-6z M24 12h6v6h-6z M0 18h6v6h-6z M12 18h6v6h-6z M24 18h6v6h-6z M0 24h6v6h-6z M24 24h6v6h-6z M0 30h6v6h-6z M24 30h6v6h-6z M0 36h6v6h-6z M24 36h6v6h-6z"/>
+    <path id="glyph-A" transform="scale(.3 .3)" d="M6 0h18v6h-18z M0 6h6v6h-6z M24 6h6v6h-6z M0 12h6v6h-6z M24 12h6v6h-6z M0 18h30v6h-30z M0 24h6v6h-6z M24 24h6v6h-6z M0 30h6v6h-6z M24 30h6v6h-6z M0 36h6v6h-6z M24 36h6v6h-6z"/>
+    <path id="glyph-I" transform="scale(.3 .3)" d="M0 0h30v6h-30z M12 6h6v6h-6z M12 12h6v6h-6z M12 18h6v6h-6z M12 24h6v6h-6z M12 30h6v6h-6z M0 36h30v6h-30z"/>
+    <path id="glyph-L" transform="scale(.3 .3)" d="M0 0h6v6h-6z M0 6h6v6h-6z M0 12h6v6h-6z M0 18h6v6h-6z M0 24h6v6h-6z M0 30h6v6h-6z M0 36h30v6h-30z"/>
+  </defs>
+  <style>
+    .signal-sweep { animation: signal-sweep 14.032799999999998s linear -1.7399999999999998s infinite; }
+    .signal-slice { animation: signal-gate 19.49s step-end -1.7399999999999998s infinite; }
+    .signal-copy { animation: signal-shift 19.49s step-end -1.7399999999999998s infinite; }
+    @keyframes signal-gate { 0%,75%,76.7%,100% { opacity:0 } 75.1%,76.55% { opacity:1 } }
+    @keyframes signal-shift {
+      0%,75%,76.7%,100% { transform:translate(0,0); }
+      75.1% { transform:translate(7px,-1px); }
+      75.7% { transform:translate(-5px,1px); }
+      76.1% { transform:translate(3px,0); }
+    }
+    @keyframes signal-sweep {
+      0%,50% { transform:translateY(0); opacity:0; }
+      56%,83% { opacity:.52; }
+      94%,100% { transform:translateY(88px); opacity:0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .signal-slice, .signal-copy, .signal-sweep { animation:none; }
+      .signal-slice, .signal-sweep { display:none; }
+    }
+  </style>
+  <defs><linearGradient id="fdhil-crt-sweep" x2="0" y2="1"><stop stop-color="#A3FF12" stop-opacity="0"/><stop offset=".52" stop-color="#A3FF12" stop-opacity=".045"/><stop offset="1" stop-color="#A3FF12" stop-opacity="0"/></linearGradient><clipPath id="fdhil-crt-screen"><rect x="6" y="6" width="164" height="52"/></clipPath><clipPath id="fdhil-crt-bands"><rect x="6" y="20" width="164" height="2"/><rect x="6" y="38" width="164" height="2"/><rect x="6" y="49" width="164" height="2"/></clipPath></defs>
+  <g id="fdhil-crt-image">
+
+  <rect width="176" height="64" fill="#080808"/>
+  <g fill="none" stroke="#2A2A2A">
+    <rect x="1.5" y="1.5" width="173" height="61"/>
+    <rect x="5.5" y="5.5" width="165" height="53"/>
+    <path d="M44.5 19v26"/>
+  </g>
+  <path d="M2 11V2h9 M165 2h9v9 M2 53v9h9 M165 62h9v-9"
+        fill="none" stroke="#A3FF12" stroke-width="1.5" opacity=".85"/>
+
+  <g clip-path="url(#screen)">
+    <rect x="6" y="6" width="164" height="52" fill="url(#scanlines)"/>
+    <rect class="sweep" x="-43" y="6" width="43" height="52" fill="url(#sweep-light)" opacity="0"/>
+  </g>
+
+  <g class="logo-signal" aria-hidden="true">
+    <g fill="none" stroke="#A3FF12" stroke-width="1.7" stroke-linejoin="round">
+      <rect x="16" y="24" width="22" height="16" rx="1"/>
+      <path d="m16.5 25 10.5 8 10.5-8"/>
+    </g>
+  </g>
+  <g transform="translate(52 25.7)" fill="#E4E4E7" aria-hidden="true">
+    <use href="#glyph-E" x="0"/>
+    <use href="#glyph-M" x="11"/>
+    <use href="#glyph-A" x="22"/>
+    <use href="#glyph-I" x="33"/>
+    <use href="#glyph-L" x="44"/>
+  </g>
+  <g aria-hidden="true">
+    <path class="indicator-shift" d="m158 28 4 4-4 4" fill="none" stroke="#8A8A8A" stroke-width="1.4"/>
+    <rect class="led" x="159" y="45" width="3" height="3" fill="#A3FF12" opacity=".56"/>
+  </g>
+  </g>
+  <g clip-path="url(#fdhil-crt-screen)" aria-hidden="true"><rect class="signal-sweep" x="6" y="-24" width="164" height="24" opacity="0" fill="url(#fdhil-crt-sweep)"/></g>
+  <g class="signal-slice" clip-path="url(#fdhil-crt-bands)" opacity="0" aria-hidden="true" pointer-events="none">
+    <use href="#fdhil-crt-image" x="-3" opacity=".46"/>
+    <use class="signal-copy" href="#fdhil-crt-image"/>
+    <g fill="#A3FF12" opacity=".16"><rect x="6" y="20" width="164" height="1"/><rect x="6" y="38" width="164" height="1"/><rect x="6" y="49" width="164" height="1"/></g>
+    <rect x="21" y="20" width="2" height="1" fill="#E4E4E7" opacity=".64"/><rect x="50" y="39" width="3" height="1" fill="#A3FF12" opacity=".64"/><rect x="79" y="49" width="4" height="1" fill="#E4E4E7" opacity=".64"/><rect x="107" y="21" width="5" height="1" fill="#A3FF12" opacity=".64"/><rect x="136" y="38" width="6" height="1" fill="#E4E4E7" opacity=".64"/><rect x="165" y="50" width="2" height="1" fill="#A3FF12" opacity=".64"/><rect x="30" y="20" width="3" height="1" fill="#E4E4E7" opacity=".64"/><rect x="58" y="39" width="4" height="1" fill="#A3FF12" opacity=".64"/><rect x="87" y="49" width="5" height="1" fill="#E4E4E7" opacity=".64"/>
+  </g>
+</svg>

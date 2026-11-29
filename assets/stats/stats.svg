@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 340" width="480" height="340" role="img" aria-labelledby="title description" data-key="74f104fe21ad907fc42200d6fceaea9d7cb88a5382e14a2314bdc4664bf2cf06" data-from="2025-11-29" data-to="2026-11-28" data-contributions="unavailable">
+  <title id="title">PLAYER STATISTICS</title>
+  <desc id="description">Total Contributions: unavailable. Public Repositories: 12. Stars Earned: 0. Pull Requests: 3. Issues Created: 0. Followers: 0. Activity period UTC: 2025-11-29 to 2026-11-28. Pull requests and issues are public; authenticated contributions may include private aggregate activity. Stars are from owned public non-forks.</desc>
+  <style>
+    .metric-row { animation:row-in .52s ease-out var(--delay) backwards; }
+    .metric-value { animation:value-in .55s steps(5,end) calc(var(--delay) + .3s) backwards; }
+    .bar-pixel { animation:row-in .22s ease-out var(--delay) backwards; }
+    .row-indicator { animation:indicator 9s ease-in-out var(--delay) infinite; }
+    @keyframes row-in { from { opacity:0; } to { opacity:1; } }
+    @keyframes value-in { from { clip-path:inset(0 0 0 100%); opacity:0; } to { clip-path:inset(0); opacity:1; } }
+    @keyframes indicator { 0%,70%,100% { opacity:.35; } 77% { opacity:.88; } }
+    @media (prefers-reduced-motion: reduce) { .metric-row,.metric-value,.bar-pixel,.row-indicator { animation:none; } }
+  </style>
+  <defs>
+    <pattern id="scanlines" width="1" height="5" patternUnits="userSpaceOnUse">
+      <rect width="1" height="1" fill="#E4E4E7" opacity=".055"/>
+    </pattern>
+  </defs>
+  <style>
+    .signal-sweep { animation: signal-sweep 13.68s linear 0s infinite; }
+    .signal-slice { animation: signal-gate 19s step-end 0s infinite; }
+    .signal-copy { animation: signal-shift 19s step-end 0s infinite; }
+    @keyframes signal-gate { 0%,75%,76.7%,100% { opacity:0 } 75.1%,76.55% { opacity:1 } }
+    @keyframes signal-shift {
+      0%,75%,76.7%,100% { transform:translate(0,0); }
+      75.1% { transform:translate(7px,-1px); }
+      75.7% { transform:translate(-5px,1px); }
+      76.1% { transform:translate(3px,0); }
+    }
+    @keyframes signal-sweep {
+      0%,50% { transform:translateY(0); opacity:0; }
+      56%,83% { opacity:.52; }
+      94%,100% { transform:translateY(364px); opacity:0; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .signal-slice, .signal-copy, .signal-sweep { animation:none; }
+      .signal-slice, .signal-sweep { display:none; }
+    }
+  </style>
+  <defs><linearGradient id="fdhil-crt-sweep" x2="0" y2="1"><stop stop-color="#A3FF12" stop-opacity="0"/><stop offset=".52" stop-color="#A3FF12" stop-opacity=".045"/><stop offset="1" stop-color="#A3FF12" stop-opacity="0"/></linearGradient><clipPath id="fdhil-crt-screen"><rect x="11" y="11" width="458" height="318"/></clipPath><clipPath id="fdhil-crt-bands"><rect x="11" y="105" width="458" height="9"/><rect x="11" y="201" width="458" height="9"/><rect x="11" y="258" width="458" height="9"/></clipPath></defs>
+  <g id="fdhil-crt-image">
+  <rect width="480" height="340" fill="#080808"/>
+  <g fill="none" stroke="#2A2A2A">
+    <rect x="3.5" y="3.5" width="473" height="333"/>
+    <rect x="9.5" y="8.5" width="461" height="323"/>
+    <path d="M25 59.5H455 M25 284.5H455"/>
+  </g>
+  <rect x="10" y="9" width="460" height="322" fill="url(#scanlines)"/>
+  <path d="M4 15V4h12 M464 4h12v11 M4 325v11h12 M464 336h12v-11" fill="none" stroke="#A3FF12" stroke-width="1.5"/>
+  <g transform="translate(26 24)" fill="#E4E4E7" aria-hidden="true">
+    <path d="M0 0h9.6v3h-9.6z M0 3h2.4v3h-2.4z M9.6 3h2.4v3h-2.4z M0 6h2.4v3h-2.4z M9.6 6h2.4v3h-2.4z M0 9h9.6v3h-9.6z M0 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M0 18h2.4v3h-2.4z" transform="translate(0 0)"/>
+    <path d="M0 0h6v6h-6z M0 6h6v6h-6z M0 12h6v6h-6z M0 18h6v6h-6z M0 24h6v6h-6z M0 30h6v6h-6z M0 36h30v6h-30z" transform="translate(15 0) scale(.4 .5)"/>
+    <path d="M6 0h18v6h-18z M0 6h6v6h-6z M24 6h6v6h-6z M0 12h6v6h-6z M24 12h6v6h-6z M0 18h30v6h-30z M0 24h6v6h-6z M24 24h6v6h-6z M0 30h6v6h-6z M24 30h6v6h-6z M0 36h6v6h-6z M24 36h6v6h-6z" transform="translate(30 0) scale(.4 .5)"/>
+    <path d="M0 0h2.4v3h-2.4z M9.6 0h2.4v3h-2.4z M0 3h2.4v3h-2.4z M9.6 3h2.4v3h-2.4z M2.4 6h2.4v3h-2.4z M7.2 6h2.4v3h-2.4z M4.8 9h2.4v3h-2.4z M4.8 12h2.4v3h-2.4z M4.8 15h2.4v3h-2.4z M4.8 18h2.4v3h-2.4z" transform="translate(45 0)"/>
+    <path d="M0 0h12v3h-12z M0 3h2.4v3h-2.4z M0 6h2.4v3h-2.4z M0 9h9.6v3h-9.6z M0 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M0 18h12v3h-12z" transform="translate(60 0)"/>
+    <path d="M0 0h24v6h-24z M0 6h6v6h-6z M24 6h6v6h-6z M0 12h6v6h-6z M24 12h6v6h-6z M0 18h24v6h-24z M0 24h6v6h-6z M12 24h6v6h-6z M0 30h6v6h-6z M18 30h6v6h-6z M0 36h6v6h-6z M24 36h6v6h-6z" transform="translate(75 0) scale(.4 .5)"/>
+    <path d="M2.4 0h9.6v3h-9.6z M0 3h2.4v3h-2.4z M0 6h2.4v3h-2.4z M2.4 9h7.2v3h-7.2z M9.6 12h2.4v3h-2.4z M9.6 15h2.4v3h-2.4z M0 18h9.6v3h-9.6z" transform="translate(105 0)"/>
+    <path d="M0 0h12v3h-12z M4.8 3h2.4v3h-2.4z M4.8 6h2.4v3h-2.4z M4.8 9h2.4v3h-2.4z M4.8 12h2.4v3h-2.4z M4.8 15h2.4v3h-2.4z M4.8 18h2.4v3h-2.4z" transform="translate(120 0)"/>
+    <path d="M6 0h18v6h-18z M0 6h6v6h-6z M24 6h6v6h-6z M0 12h6v6h-6z M24 12h6v6h-6z M0 18h30v6h-30z M0 24h6v6h-6z M24 24h6v6h-6z M0 30h6v6h-6z M24 30h6v6h-6z M0 36h6v6h-6z M24 36h6v6h-6z" transform="translate(135 0) scale(.4 .5)"/>
+    <path d="M0 0h12v3h-12z M4.8 3h2.4v3h-2.4z M4.8 6h2.4v3h-2.4z M4.8 9h2.4v3h-2.4z M4.8 12h2.4v3h-2.4z M4.8 15h2.4v3h-2.4z M4.8 18h2.4v3h-2.4z" transform="translate(150 0)"/>
+    <path d="M0 0h30v6h-30z M12 6h6v6h-6z M12 12h6v6h-6z M12 18h6v6h-6z M12 24h6v6h-6z M12 30h6v6h-6z M0 36h30v6h-30z" transform="translate(165 0) scale(.4 .5)"/>
+    <path d="M2.4 0h9.6v3h-9.6z M0 3h2.4v3h-2.4z M0 6h2.4v3h-2.4z M2.4 9h7.2v3h-7.2z M9.6 12h2.4v3h-2.4z M9.6 15h2.4v3h-2.4z M0 18h9.6v3h-9.6z" transform="translate(180 0)"/>
+    <path d="M0 0h12v3h-12z M4.8 3h2.4v3h-2.4z M4.8 6h2.4v3h-2.4z M4.8 9h2.4v3h-2.4z M4.8 12h2.4v3h-2.4z M4.8 15h2.4v3h-2.4z M4.8 18h2.4v3h-2.4z" transform="translate(195 0)"/>
+    <path d="M0 0h30v6h-30z M12 6h6v6h-6z M12 12h6v6h-6z M12 18h6v6h-6z M12 24h6v6h-6z M12 30h6v6h-6z M0 36h30v6h-30z" transform="translate(210 0) scale(.4 .5)"/>
+    <path d="M2.4 0h9.6v3h-9.6z M0 3h2.4v3h-2.4z M0 6h2.4v3h-2.4z M0 9h2.4v3h-2.4z M0 12h2.4v3h-2.4z M0 15h2.4v3h-2.4z M2.4 18h9.6v3h-9.6z" transform="translate(225 0)"/>
+    <path d="M2.4 0h9.6v3h-9.6z M0 3h2.4v3h-2.4z M0 6h2.4v3h-2.4z M2.4 9h7.2v3h-7.2z M9.6 12h2.4v3h-2.4z M9.6 15h2.4v3h-2.4z M0 18h9.6v3h-9.6z" transform="translate(240 0)"/>
+  </g>
+  <g fill="#E4E4E7" font-family="ui-monospace, Consolas, monospace">
+<g class="metric-row" style="--delay:0.00s"><rect class="row-indicator" x="18" y="84" width="4" height="4" fill="#A3FF12" opacity=".35"/>    <text x="29" y="93" fill="#E4E4E7" font-size="20">Total Contributions</text><g class="metric-value" fill="#A3FF12" aria-label="N/A">    <text x="454" y="93" fill="#8A8A8A" font-size="20" text-anchor="end">N/A</text></g></g>
+<g class="metric-row" style="--delay:0.15s"><rect class="row-indicator" x="18" y="116" width="4" height="4" fill="#A3FF12" opacity=".35"/>    <text x="29" y="125" fill="#E4E4E7" font-size="20">Public Repositories</text><g class="metric-value" fill="#A3FF12" aria-label="12"><g transform="translate(428 109)">    <path d="  M4.8 0h2.4v2.4h-2.4z    M2.4 2.4h2.4v2.4h-2.4z M4.8 2.4h2.4v2.4h-2.4z     M4.8 4.8h2.4v2.4h-2.4z     M4.8 7.199999999999999h2.4v2.4h-2.4z     M4.8 9.6h2.4v2.4h-2.4z     M4.8 12h2.4v2.4h-2.4z    M2.4 14.399999999999999h2.4v2.4h-2.4z M4.8 14.399999999999999h2.4v2.4h-2.4z M7.199999999999999 14.399999999999999h2.4v2.4h-2.4z " transform="translate(0 0)"/>
+    <path d=" M2.4 0h2.4v2.4h-2.4z M4.8 0h2.4v2.4h-2.4z M7.199999999999999 0h2.4v2.4h-2.4z  M0 2.4h2.4v2.4h-2.4z    M9.6 2.4h2.4v2.4h-2.4z     M9.6 4.8h2.4v2.4h-2.4z    M7.199999999999999 7.199999999999999h2.4v2.4h-2.4z    M4.8 9.6h2.4v2.4h-2.4z    M2.4 12h2.4v2.4h-2.4z    M0 14.399999999999999h2.4v2.4h-2.4z M2.4 14.399999999999999h2.4v2.4h-2.4z M4.8 14.399999999999999h2.4v2.4h-2.4z M7.199999999999999 14.399999999999999h2.4v2.4h-2.4z M9.6 14.399999999999999h2.4v2.4h-2.4z" transform="translate(13 0)"/></g></g></g>
+<g class="metric-row" style="--delay:0.30s"><rect class="row-indicator" x="18" y="148" width="4" height="4" fill="#A3FF12" opacity=".35"/>    <text x="29" y="157" fill="#E4E4E7" font-size="20">Stars Earned</text><g class="metric-value" fill="#A3FF12" aria-label="0"><g transform="translate(441 141)">    <path d=" M2.4 0h2.4v2.4h-2.4z M4.8 0h2.4v2.4h-2.4z M7.199999999999999 0h2.4v2.4h-2.4z  M0 2.4h2.4v2.4h-2.4z    M9.6 2.4h2.4v2.4h-2.4z M0 4.8h2.4v2.4h-2.4z   M7.199999999999999 4.8h2.4v2.4h-2.4z M9.6 4.8h2.4v2.4h-2.4z M0 7.199999999999999h2.4v2.4h-2.4z  M4.8 7.199999999999999h2.4v2.4h-2.4z  M9.6 7.199999999999999h2.4v2.4h-2.4z M0 9.6h2.4v2.4h-2.4z M2.4 9.6h2.4v2.4h-2.4z   M9.6 9.6h2.4v2.4h-2.4z M0 12h2.4v2.4h-2.4z    M9.6 12h2.4v2.4h-2.4z  M2.4 14.399999999999999h2.4v2.4h-2.4z M4.8 14.399999999999999h2.4v2.4h-2.4z M7.199999999999999 14.399999999999999h2.4v2.4h-2.4z " transform="translate(0 0)"/></g></g></g>
+<g class="metric-row" style="--delay:0.45s"><rect class="row-indicator" x="18" y="180" width="4" height="4" fill="#A3FF12" opacity=".35"/>    <text x="29" y="189" fill="#E4E4E7" font-size="20">Pull Requests</text><g class="metric-value" fill="#A3FF12" aria-label="3"><g transform="translate(441 173)">    <path d="M0 0h2.4v2.4h-2.4z M2.4 0h2.4v2.4h-2.4z M4.8 0h2.4v2.4h-2.4z M7.199999999999999 0h2.4v2.4h-2.4z M9.6 0h2.4v2.4h-2.4z     M9.6 2.4h2.4v2.4h-2.4z     M9.6 4.8h2.4v2.4h-2.4z  M2.4 7.199999999999999h2.4v2.4h-2.4z M4.8 7.199999999999999h2.4v2.4h-2.4z M7.199999999999999 7.199999999999999h2.4v2.4h-2.4z      M9.6 9.6h2.4v2.4h-2.4z     M9.6 12h2.4v2.4h-2.4z M0 14.399999999999999h2.4v2.4h-2.4z M2.4 14.399999999999999h2.4v2.4h-2.4z M4.8 14.399999999999999h2.4v2.4h-2.4z M7.199999999999999 14.399999999999999h2.4v2.4h-2.4z M9.6 14.399999999999999h2.4v2.4h-2.4z" transform="translate(0 0)"/></g></g></g>
+<g class="metric-row" style="--delay:0.60s"><rect class="row-indicator" x="18" y="212" width="4" height="4" fill="#A3FF12" opacity=".35"/>    <text x="29" y="221" fill="#E4E4E7" font-size="20">Issues Created</text><g class="metric-value" fill="#A3FF12" aria-label="0"><g transform="translate(441 205)">    <path d=" M2.4 0h2.4v2.4h-2.4z M4.8 0h2.4v2.4h-2.4z M7.199999999999999 0h2.4v2.4h-2.4z  M0 2.4h2.4v2.4h-2.4z    M9.6 2.4h2.4v2.4h-2.4z M0 4.8h2.4v2.4h-2.4z   M7.199999999999999 4.8h2.4v2.4h-2.4z M9.6 4.8h2.4v2.4h-2.4z M0 7.199999999999999h2.4v2.4h-2.4z  M4.8 7.199999999999999h2.4v2.4h-2.4z  M9.6 7.199999999999999h2.4v2.4h-2.4z M0 9.6h2.4v2.4h-2.4z M2.4 9.6h2.4v2.4h-2.4z   M9.6 9.6h2.4v2.4h-2.4z M0 12h2.4v2.4h-2.4z    M9.6 12h2.4v2.4h-2.4z  M2.4 14.399999999999999h2.4v2.4h-2.4z M4.8 14.399999999999999h2.4v2.4h-2.4z M7.199999999999999 14.399999999999999h2.4v2.4h-2.4z " transform="translate(0 0)"/></g></g></g>
+<g class="metric-row" style="--delay:0.75s"><rect class="row-indicator" x="18" y="244" width="4" height="4" fill="#A3FF12" opacity=".35"/>    <text x="29" y="253" fill="#E4E4E7" font-size="20">Followers</text><g class="metric-value" fill="#A3FF12" aria-label="0"><g transform="translate(441 237)">    <path d=" M2.4 0h2.4v2.4h-2.4z M4.8 0h2.4v2.4h-2.4z M7.199999999999999 0h2.4v2.4h-2.4z  M0 2.4h2.4v2.4h-2.4z    M9.6 2.4h2.4v2.4h-2.4z M0 4.8h2.4v2.4h-2.4z   M7.199999999999999 4.8h2.4v2.4h-2.4z M9.6 4.8h2.4v2.4h-2.4z M0 7.199999999999999h2.4v2.4h-2.4z  M4.8 7.199999999999999h2.4v2.4h-2.4z  M9.6 7.199999999999999h2.4v2.4h-2.4z M0 9.6h2.4v2.4h-2.4z M2.4 9.6h2.4v2.4h-2.4z   M9.6 9.6h2.4v2.4h-2.4z M0 12h2.4v2.4h-2.4z    M9.6 12h2.4v2.4h-2.4z  M2.4 14.399999999999999h2.4v2.4h-2.4z M4.8 14.399999999999999h2.4v2.4h-2.4z M7.199999999999999 14.399999999999999h2.4v2.4h-2.4z " transform="translate(0 0)"/></g></g></g>
+    <text x="26" y="300" fill="#8A8A8A" font-size="13">Activity UTC: 2025-11-29 to 2026-11-28</text>
+    <text x="26" y="314" fill="#8A8A8A" font-size="13">Public PRs/issues; total needs GraphQL auth.</text>
+    <text x="26" y="328" fill="#8A8A8A" font-size="13">Current public data; stars exclude forks.</text>
+  </g>
+  </g>
+  <g clip-path="url(#fdhil-crt-screen)" aria-hidden="true"><rect class="signal-sweep" x="11" y="-24" width="458" height="24" opacity="0" fill="url(#fdhil-crt-sweep)"/></g>
+  <g class="signal-slice" clip-path="url(#fdhil-crt-bands)" opacity="0" aria-hidden="true" pointer-events="none">
+    <use href="#fdhil-crt-image" x="-3" opacity=".46"/>
+    <use class="signal-copy" href="#fdhil-crt-image"/>
+    <g fill="#A3FF12" opacity=".16"><rect x="11" y="105" width="458" height="1"/><rect x="11" y="201" width="458" height="1"/><rect x="11" y="258" width="458" height="1"/></g>
+    <rect x="53" y="105" width="2" height="1" fill="#E4E4E7" opacity=".64"/><rect x="134" y="202" width="3" height="1" fill="#A3FF12" opacity=".64"/><rect x="214" y="258" width="4" height="1" fill="#E4E4E7" opacity=".64"/><rect x="294" y="106" width="5" height="1" fill="#A3FF12" opacity=".64"/><rect x="375" y="201" width="6" height="1" fill="#E4E4E7" opacity=".64"/><rect x="455" y="259" width="2" height="1" fill="#A3FF12" opacity=".64"/><rect x="77" y="105" width="3" height="1" fill="#E4E4E7" opacity=".64"/><rect x="157" y="202" width="4" height="1" fill="#A3FF12" opacity=".64"/><rect x="238" y="258" width="5" height="1" fill="#E4E4E7" opacity=".64"/>
+  </g>
+</svg>
